@@ -1,0 +1,596 @@
+[
+  {
+    "method": "evi_steer",
+    "dataset": "derma",
+    "shot": 4,
+    "seed": 11,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        19,
+        13,
+        2,
+        3,
+        5,
+        1,
+        0
+      ],
+      [
+        17,
+        41,
+        1,
+        16,
+        15,
+        1,
+        2
+      ],
+      [
+        30,
+        29,
+        31,
+        20,
+        93,
+        13,
+        1
+      ],
+      [
+        5,
+        9,
+        6,
+        19,
+        5,
+        0,
+        0
+      ],
+      [
+        12,
+        45,
+        27,
+        13,
+        71,
+        1,
+        2
+      ],
+      [
+        105,
+        94,
+        119,
+        113,
+        176,
+        288,
+        13
+      ],
+      [
+        0,
+        11,
+        0,
+        8,
+        2,
+        0,
+        14
+      ]
+    ]
+  },
+  {
+    "method": "evi_steer",
+    "dataset": "derma",
+    "shot": 4,
+    "seed": 22,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        19,
+        7,
+        0,
+        10,
+        6,
+        1,
+        0
+      ],
+      [
+        26,
+        40,
+        4,
+        11,
+        7,
+        2,
+        3
+      ],
+      [
+        20,
+        52,
+        45,
+        13,
+        55,
+        31,
+        1
+      ],
+      [
+        4,
+        11,
+        7,
+        17,
+        2,
+        1,
+        2
+      ],
+      [
+        17,
+        35,
+        54,
+        10,
+        36,
+        17,
+        2
+      ],
+      [
+        22,
+        73,
+        107,
+        26,
+        413,
+        221,
+        46
+      ],
+      [
+        3,
+        9,
+        1,
+        7,
+        1,
+        2,
+        12
+      ]
+    ]
+  },
+  {
+    "method": "evi_steer",
+    "dataset": "derma",
+    "shot": 4,
+    "seed": 33,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        6,
+        16,
+        4,
+        0,
+        17,
+        0,
+        0
+      ],
+      [
+        8,
+        42,
+        2,
+        7,
+        27,
+        2,
+        5
+      ],
+      [
+        21,
+        18,
+        43,
+        1,
+        98,
+        27,
+        9
+      ],
+      [
+        9,
+        7,
+        4,
+        10,
+        5,
+        0,
+        9
+      ],
+      [
+        8,
+        14,
+        22,
+        0,
+        90,
+        30,
+        7
+      ],
+      [
+        12,
+        38,
+        101,
+        18,
+        281,
+        349,
+        109
+      ],
+      [
+        1,
+        9,
+        1,
+        0,
+        2,
+        2,
+        20
+      ]
+    ]
+  },
+  {
+    "method": "evi_steer",
+    "dataset": "path",
+    "shot": 4,
+    "seed": 11,
+    "labels": [
+      "adipose",
+      "background",
+      "debris",
+      "lymphocytes",
+      "mucus",
+      "smooth muscle",
+      "normal colon mucosa",
+      "cancer-associated stroma",
+      "colorectal adenocarcinoma epithelium"
+    ],
+    "counts": [
+      [
+        1311,
+        0,
+        0,
+        0,
+        24,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        753,
+        69,
+        12,
+        1,
+        5,
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        0,
+        51,
+        151,
+        1,
+        106,
+        3,
+        11,
+        16
+      ],
+      [
+        0,
+        0,
+        0,
+        607,
+        0,
+        0,
+        14,
+        0,
+        13
+      ],
+      [
+        29,
+        1,
+        27,
+        47,
+        725,
+        55,
+        100,
+        42,
+        9
+      ],
+      [
+        1,
+        0,
+        13,
+        0,
+        3,
+        428,
+        12,
+        124,
+        11
+      ],
+      [
+        1,
+        0,
+        0,
+        15,
+        29,
+        0,
+        633,
+        1,
+        62
+      ],
+      [
+        0,
+        0,
+        3,
+        11,
+        3,
+        206,
+        24,
+        82,
+        92
+      ],
+      [
+        3,
+        0,
+        0,
+        76,
+        23,
+        4,
+        463,
+        13,
+        651
+      ]
+    ]
+  },
+  {
+    "method": "evi_steer",
+    "dataset": "path",
+    "shot": 4,
+    "seed": 22,
+    "labels": [
+      "adipose",
+      "background",
+      "debris",
+      "lymphocytes",
+      "mucus",
+      "smooth muscle",
+      "normal colon mucosa",
+      "cancer-associated stroma",
+      "colorectal adenocarcinoma epithelium"
+    ],
+    "counts": [
+      [
+        1282,
+        0,
+        0,
+        1,
+        55,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        722,
+        99,
+        0,
+        11,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        10,
+        103,
+        116,
+        0,
+        10,
+        2,
+        97,
+        1
+      ],
+      [
+        0,
+        0,
+        8,
+        607,
+        3,
+        1,
+        10,
+        1,
+        4
+      ],
+      [
+        24,
+        3,
+        24,
+        9,
+        933,
+        2,
+        4,
+        25,
+        11
+      ],
+      [
+        0,
+        1,
+        55,
+        0,
+        4,
+        371,
+        0,
+        159,
+        2
+      ],
+      [
+        0,
+        0,
+        22,
+        70,
+        197,
+        17,
+        235,
+        1,
+        199
+      ],
+      [
+        0,
+        0,
+        95,
+        22,
+        3,
+        53,
+        1,
+        212,
+        35
+      ],
+      [
+        1,
+        0,
+        126,
+        199,
+        68,
+        24,
+        130,
+        16,
+        669
+      ]
+    ]
+  },
+  {
+    "method": "evi_steer",
+    "dataset": "path",
+    "shot": 4,
+    "seed": 33,
+    "labels": [
+      "adipose",
+      "background",
+      "debris",
+      "lymphocytes",
+      "mucus",
+      "smooth muscle",
+      "normal colon mucosa",
+      "cancer-associated stroma",
+      "colorectal adenocarcinoma epithelium"
+    ],
+    "counts": [
+      [
+        1300,
+        0,
+        1,
+        2,
+        24,
+        6,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        786,
+        54,
+        1,
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        14,
+        2,
+        101,
+        1,
+        91,
+        25,
+        82,
+        23
+      ],
+      [
+        0,
+        0,
+        0,
+        543,
+        0,
+        0,
+        6,
+        28,
+        57
+      ],
+      [
+        44,
+        20,
+        2,
+        50,
+        471,
+        97,
+        235,
+        80,
+        36
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        526,
+        0,
+        28,
+        38
+      ],
+      [
+        1,
+        0,
+        0,
+        13,
+        10,
+        0,
+        418,
+        9,
+        290
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        126,
+        6,
+        134,
+        151
+      ],
+      [
+        1,
+        0,
+        2,
+        32,
+        3,
+        5,
+        146,
+        22,
+        1022
+      ]
+    ]
+  }
+]

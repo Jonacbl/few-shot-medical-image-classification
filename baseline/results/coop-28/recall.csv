@@ -1,0 +1,49 @@
+﻿method,dataset,shot,seed,label,recall
+coop,derma,4,11,actinic keratosis or intraepithelial carcinoma,0.20930232558139536
+coop,derma,4,11,basal cell carcinoma,0.43010752688172044
+coop,derma,4,11,benign keratosis-like lesion,0.576036866359447
+coop,derma,4,11,dermatofibroma,0.20454545454545456
+coop,derma,4,11,melanoma,0.08771929824561403
+coop,derma,4,11,melanocytic nevus,0.15969162995594713
+coop,derma,4,11,vascular lesion,0.5142857142857142
+coop,derma,4,22,actinic keratosis or intraepithelial carcinoma,0.5348837209302325
+coop,derma,4,22,basal cell carcinoma,0.1827956989247312
+coop,derma,4,22,benign keratosis-like lesion,0.33640552995391704
+coop,derma,4,22,dermatofibroma,0.18181818181818182
+coop,derma,4,22,melanoma,0.18128654970760233
+coop,derma,4,22,melanocytic nevus,0.12444933920704845
+coop,derma,4,22,vascular lesion,0.4
+coop,derma,4,33,actinic keratosis or intraepithelial carcinoma,0.2558139534883721
+coop,derma,4,33,basal cell carcinoma,0.3978494623655914
+coop,derma,4,33,benign keratosis-like lesion,0.2534562211981567
+coop,derma,4,33,dermatofibroma,0.36363636363636365
+coop,derma,4,33,melanoma,0.28654970760233917
+coop,derma,4,33,melanocytic nevus,0.2841409691629956
+coop,derma,4,33,vascular lesion,0.4
+coop,path,4,11,adipose,0.8796711509715994
+coop,path,4,11,background,0.9327036599763873
+coop,path,4,11,debris,0.15634218289085547
+coop,path,4,11,lymphocytes,0.944794952681388
+coop,path,4,11,mucus,0.37584541062801935
+coop,path,4,11,smooth muscle,0.8716216216216216
+coop,path,4,11,normal colon mucosa,0.5856950067476383
+coop,path,4,11,cancer-associated stroma,0.13539192399049882
+coop,path,4,11,colorectal adenocarcinoma epithelium,0.5020275750202757
+coop,path,4,22,adipose,0.8931240657698056
+coop,path,4,22,background,0.79456906729634
+coop,path,4,22,debris,0.1710914454277286
+coop,path,4,22,lymphocytes,0.9463722397476341
+coop,path,4,22,mucus,0.5642512077294686
+coop,path,4,22,smooth muscle,0.49324324324324326
+coop,path,4,22,normal colon mucosa,0.4642375168690958
+coop,path,4,22,cancer-associated stroma,0.5368171021377672
+coop,path,4,22,colorectal adenocarcinoma epithelium,0.43795620437956206
+coop,path,4,33,adipose,0.8923766816143498
+coop,path,4,33,background,0.9279811097992916
+coop,path,4,33,debris,0.038348082595870206
+coop,path,4,33,lymphocytes,0.919558359621451
+coop,path,4,33,mucus,0.34782608695652173
+coop,path,4,33,smooth muscle,0.7922297297297297
+coop,path,4,33,normal colon mucosa,0.7152496626180836
+coop,path,4,33,cancer-associated stroma,0.12351543942992874
+coop,path,4,33,colorectal adenocarcinoma epithelium,0.41038118410381186

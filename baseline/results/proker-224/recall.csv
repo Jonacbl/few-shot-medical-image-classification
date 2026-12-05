@@ -1,0 +1,106 @@
+﻿method,dataset,shot,seed,label,recall
+proker,derma,4,11,actinic keratosis or intraepithelial carcinoma,0.18604651162790697
+proker,derma,4,11,basal cell carcinoma,0.17204301075268819
+proker,derma,4,11,benign keratosis-like lesion,0.30414746543778803
+proker,derma,4,11,dermatofibroma,0.4318181818181818
+proker,derma,4,11,melanoma,0.2631578947368421
+proker,derma,4,11,melanocytic nevus,0.2643171806167401
+proker,derma,4,11,vascular lesion,0.7142857142857143
+proker,derma,4,22,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+proker,derma,4,22,basal cell carcinoma,0.25806451612903225
+proker,derma,4,22,benign keratosis-like lesion,0.3271889400921659
+proker,derma,4,22,dermatofibroma,0.5681818181818182
+proker,derma,4,22,melanoma,0.13450292397660818
+proker,derma,4,22,melanocytic nevus,0.1960352422907489
+proker,derma,4,22,vascular lesion,0.3142857142857143
+proker,derma,4,33,actinic keratosis or intraepithelial carcinoma,0.3953488372093023
+proker,derma,4,33,basal cell carcinoma,0.1935483870967742
+proker,derma,4,33,benign keratosis-like lesion,0.04608294930875576
+proker,derma,4,33,dermatofibroma,0.45454545454545453
+proker,derma,4,33,melanoma,0.5146198830409356
+proker,derma,4,33,melanocytic nevus,0.30506607929515417
+proker,derma,4,33,vascular lesion,0.7714285714285715
+proker,derma,4,44,actinic keratosis or intraepithelial carcinoma,0.13953488372093023
+proker,derma,4,44,basal cell carcinoma,0.4838709677419355
+proker,derma,4,44,benign keratosis-like lesion,0.2488479262672811
+proker,derma,4,44,dermatofibroma,0.29545454545454547
+proker,derma,4,44,melanoma,0.4678362573099415
+proker,derma,4,44,melanocytic nevus,0.5484581497797357
+proker,derma,4,44,vascular lesion,0.7142857142857143
+proker,derma,4,55,actinic keratosis or intraepithelial carcinoma,0.2558139534883721
+proker,derma,4,55,basal cell carcinoma,0.11827956989247312
+proker,derma,4,55,benign keratosis-like lesion,0.2672811059907834
+proker,derma,4,55,dermatofibroma,0.2727272727272727
+proker,derma,4,55,melanoma,0.38596491228070173
+proker,derma,4,55,melanocytic nevus,0.44933920704845814
+proker,derma,4,55,vascular lesion,0.2571428571428571
+proker,derma,8,11,actinic keratosis or intraepithelial carcinoma,0.5116279069767442
+proker,derma,8,11,basal cell carcinoma,0.3118279569892473
+proker,derma,8,11,benign keratosis-like lesion,0.3548387096774194
+proker,derma,8,11,dermatofibroma,0.38636363636363635
+proker,derma,8,11,melanoma,0.3684210526315789
+proker,derma,8,11,melanocytic nevus,0.45154185022026433
+proker,derma,8,11,vascular lesion,0.6285714285714286
+proker,derma,8,22,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+proker,derma,8,22,basal cell carcinoma,0.16129032258064516
+proker,derma,8,22,benign keratosis-like lesion,0.1382488479262673
+proker,derma,8,22,dermatofibroma,0.4090909090909091
+proker,derma,8,22,melanoma,0.543859649122807
+proker,derma,8,22,melanocytic nevus,0.43061674008810574
+proker,derma,8,22,vascular lesion,0.6
+proker,derma,8,33,actinic keratosis or intraepithelial carcinoma,0.37209302325581395
+proker,derma,8,33,basal cell carcinoma,0.3118279569892473
+proker,derma,8,33,benign keratosis-like lesion,0.11981566820276497
+proker,derma,8,33,dermatofibroma,0.6590909090909091
+proker,derma,8,33,melanoma,0.5964912280701754
+proker,derma,8,33,melanocytic nevus,0.43942731277533037
+proker,derma,8,33,vascular lesion,0.34285714285714286
+proker,derma,8,44,actinic keratosis or intraepithelial carcinoma,0.13953488372093023
+proker,derma,8,44,basal cell carcinoma,0.4946236559139785
+proker,derma,8,44,benign keratosis-like lesion,0.42857142857142855
+proker,derma,8,44,dermatofibroma,0.38636363636363635
+proker,derma,8,44,melanoma,0.543859649122807
+proker,derma,8,44,melanocytic nevus,0.45044052863436124
+proker,derma,8,44,vascular lesion,0.8857142857142857
+proker,derma,8,55,actinic keratosis or intraepithelial carcinoma,0.5813953488372093
+proker,derma,8,55,basal cell carcinoma,0.21505376344086022
+proker,derma,8,55,benign keratosis-like lesion,0.2119815668202765
+proker,derma,8,55,dermatofibroma,0.4090909090909091
+proker,derma,8,55,melanoma,0.5029239766081871
+proker,derma,8,55,melanocytic nevus,0.5341409691629956
+proker,derma,8,55,vascular lesion,0.6571428571428571
+proker,derma,16,11,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+proker,derma,16,11,basal cell carcinoma,0.27956989247311825
+proker,derma,16,11,benign keratosis-like lesion,0.3778801843317972
+proker,derma,16,11,dermatofibroma,0.6136363636363636
+proker,derma,16,11,melanoma,0.40350877192982454
+proker,derma,16,11,melanocytic nevus,0.5462555066079295
+proker,derma,16,11,vascular lesion,0.6
+proker,derma,16,22,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+proker,derma,16,22,basal cell carcinoma,0.27956989247311825
+proker,derma,16,22,benign keratosis-like lesion,0.33640552995391704
+proker,derma,16,22,dermatofibroma,0.36363636363636365
+proker,derma,16,22,melanoma,0.43859649122807015
+proker,derma,16,22,melanocytic nevus,0.6288546255506607
+proker,derma,16,22,vascular lesion,0.7428571428571429
+proker,derma,16,33,actinic keratosis or intraepithelial carcinoma,0.4883720930232558
+proker,derma,16,33,basal cell carcinoma,0.3010752688172043
+proker,derma,16,33,benign keratosis-like lesion,0.17050691244239632
+proker,derma,16,33,dermatofibroma,0.7045454545454546
+proker,derma,16,33,melanoma,0.6023391812865497
+proker,derma,16,33,melanocytic nevus,0.5759911894273128
+proker,derma,16,33,vascular lesion,0.5428571428571428
+proker,derma,16,44,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+proker,derma,16,44,basal cell carcinoma,0.5053763440860215
+proker,derma,16,44,benign keratosis-like lesion,0.4009216589861751
+proker,derma,16,44,dermatofibroma,0.5454545454545454
+proker,derma,16,44,melanoma,0.4619883040935672
+proker,derma,16,44,melanocytic nevus,0.513215859030837
+proker,derma,16,44,vascular lesion,0.5714285714285714
+proker,derma,16,55,actinic keratosis or intraepithelial carcinoma,0.37209302325581395
+proker,derma,16,55,basal cell carcinoma,0.21505376344086022
+proker,derma,16,55,benign keratosis-like lesion,0.28110599078341014
+proker,derma,16,55,dermatofibroma,0.4090909090909091
+proker,derma,16,55,melanoma,0.5906432748538012
+proker,derma,16,55,melanocytic nevus,0.5759911894273128
+proker,derma,16,55,vascular lesion,0.5714285714285714

@@ -1,0 +1,106 @@
+﻿method,dataset,shot,seed,label,recall
+gda,derma,4,11,actinic keratosis or intraepithelial carcinoma,0.13953488372093023
+gda,derma,4,11,basal cell carcinoma,0.21505376344086022
+gda,derma,4,11,benign keratosis-like lesion,0.3456221198156682
+gda,derma,4,11,dermatofibroma,0.36363636363636365
+gda,derma,4,11,melanoma,0.23391812865497075
+gda,derma,4,11,melanocytic nevus,0.2643171806167401
+gda,derma,4,11,vascular lesion,0.45714285714285713
+gda,derma,4,22,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+gda,derma,4,22,basal cell carcinoma,0.46236559139784944
+gda,derma,4,22,benign keratosis-like lesion,0.027649769585253458
+gda,derma,4,22,dermatofibroma,0.8181818181818182
+gda,derma,4,22,melanoma,0.5087719298245614
+gda,derma,4,22,melanocytic nevus,0.09911894273127753
+gda,derma,4,22,vascular lesion,0.34285714285714286
+gda,derma,4,33,actinic keratosis or intraepithelial carcinoma,0.2558139534883721
+gda,derma,4,33,basal cell carcinoma,0.26881720430107525
+gda,derma,4,33,benign keratosis-like lesion,0.07373271889400922
+gda,derma,4,33,dermatofibroma,0.4318181818181818
+gda,derma,4,33,melanoma,0.5380116959064327
+gda,derma,4,33,melanocytic nevus,0.32819383259911894
+gda,derma,4,33,vascular lesion,0.37142857142857144
+gda,derma,4,44,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+gda,derma,4,44,basal cell carcinoma,0.5806451612903226
+gda,derma,4,44,benign keratosis-like lesion,0.20276497695852536
+gda,derma,4,44,dermatofibroma,0.5454545454545454
+gda,derma,4,44,melanoma,0.5672514619883041
+gda,derma,4,44,melanocytic nevus,0.43392070484581496
+gda,derma,4,44,vascular lesion,0.5714285714285714
+gda,derma,4,55,actinic keratosis or intraepithelial carcinoma,0.27906976744186046
+gda,derma,4,55,basal cell carcinoma,0.15053763440860216
+gda,derma,4,55,benign keratosis-like lesion,0.15668202764976957
+gda,derma,4,55,dermatofibroma,0.6590909090909091
+gda,derma,4,55,melanoma,0.5029239766081871
+gda,derma,4,55,melanocytic nevus,0.3755506607929515
+gda,derma,4,55,vascular lesion,0.4
+gda,derma,8,11,actinic keratosis or intraepithelial carcinoma,0.4418604651162791
+gda,derma,8,11,basal cell carcinoma,0.27956989247311825
+gda,derma,8,11,benign keratosis-like lesion,0.4147465437788018
+gda,derma,8,11,dermatofibroma,0.4090909090909091
+gda,derma,8,11,melanoma,0.391812865497076
+gda,derma,8,11,melanocytic nevus,0.47687224669603523
+gda,derma,8,11,vascular lesion,0.4857142857142857
+gda,derma,8,22,actinic keratosis or intraepithelial carcinoma,0.6744186046511628
+gda,derma,8,22,basal cell carcinoma,0.15053763440860216
+gda,derma,8,22,benign keratosis-like lesion,0.2626728110599078
+gda,derma,8,22,dermatofibroma,0.4090909090909091
+gda,derma,8,22,melanoma,0.4269005847953216
+gda,derma,8,22,melanocytic nevus,0.473568281938326
+gda,derma,8,22,vascular lesion,0.34285714285714286
+gda,derma,8,33,actinic keratosis or intraepithelial carcinoma,0.3953488372093023
+gda,derma,8,33,basal cell carcinoma,0.3763440860215054
+gda,derma,8,33,benign keratosis-like lesion,0.10138248847926268
+gda,derma,8,33,dermatofibroma,0.6363636363636364
+gda,derma,8,33,melanoma,0.6783625730994152
+gda,derma,8,33,melanocytic nevus,0.43612334801762115
+gda,derma,8,33,vascular lesion,0.2857142857142857
+gda,derma,8,44,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+gda,derma,8,44,basal cell carcinoma,0.5161290322580645
+gda,derma,8,44,benign keratosis-like lesion,0.3225806451612903
+gda,derma,8,44,dermatofibroma,0.45454545454545453
+gda,derma,8,44,melanoma,0.5029239766081871
+gda,derma,8,44,melanocytic nevus,0.47577092511013214
+gda,derma,8,44,vascular lesion,0.6
+gda,derma,8,55,actinic keratosis or intraepithelial carcinoma,0.4418604651162791
+gda,derma,8,55,basal cell carcinoma,0.25806451612903225
+gda,derma,8,55,benign keratosis-like lesion,0.16129032258064516
+gda,derma,8,55,dermatofibroma,0.7045454545454546
+gda,derma,8,55,melanoma,0.6081871345029239
+gda,derma,8,55,melanocytic nevus,0.3656387665198238
+gda,derma,8,55,vascular lesion,0.5142857142857142
+gda,derma,16,11,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+gda,derma,16,11,basal cell carcinoma,0.27956989247311825
+gda,derma,16,11,benign keratosis-like lesion,0.4055299539170507
+gda,derma,16,11,dermatofibroma,0.6363636363636364
+gda,derma,16,11,melanoma,0.4619883040935672
+gda,derma,16,11,melanocytic nevus,0.5209251101321586
+gda,derma,16,11,vascular lesion,0.42857142857142855
+gda,derma,16,22,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+gda,derma,16,22,basal cell carcinoma,0.34408602150537637
+gda,derma,16,22,benign keratosis-like lesion,0.41013824884792627
+gda,derma,16,22,dermatofibroma,0.5
+gda,derma,16,22,melanoma,0.3508771929824561
+gda,derma,16,22,melanocytic nevus,0.5550660792951542
+gda,derma,16,22,vascular lesion,0.4
+gda,derma,16,33,actinic keratosis or intraepithelial carcinoma,0.4883720930232558
+gda,derma,16,33,basal cell carcinoma,0.34408602150537637
+gda,derma,16,33,benign keratosis-like lesion,0.17050691244239632
+gda,derma,16,33,dermatofibroma,0.7727272727272727
+gda,derma,16,33,melanoma,0.631578947368421
+gda,derma,16,33,melanocytic nevus,0.5330396475770925
+gda,derma,16,33,vascular lesion,0.4
+gda,derma,16,44,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+gda,derma,16,44,basal cell carcinoma,0.5268817204301075
+gda,derma,16,44,benign keratosis-like lesion,0.4009216589861751
+gda,derma,16,44,dermatofibroma,0.6818181818181818
+gda,derma,16,44,melanoma,0.5672514619883041
+gda,derma,16,44,melanocytic nevus,0.45484581497797355
+gda,derma,16,44,vascular lesion,0.4857142857142857
+gda,derma,16,55,actinic keratosis or intraepithelial carcinoma,0.32558139534883723
+gda,derma,16,55,basal cell carcinoma,0.1935483870967742
+gda,derma,16,55,benign keratosis-like lesion,0.34101382488479265
+gda,derma,16,55,dermatofibroma,0.4772727272727273
+gda,derma,16,55,melanoma,0.5789473684210527
+gda,derma,16,55,melanocytic nevus,0.5319383259911894
+gda,derma,16,55,vascular lesion,0.4857142857142857

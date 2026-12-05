@@ -1,21 +1,26 @@
 # 少样本医学图像分类 Baseline 候选
 
-## 本项目选型清单
+## 已实现并评估的基线
 
-课程要求在至少两套公开医学图像数据集上进行少样本评估，与至少五种已有方法比较，并检验能否达到或超过当前先进水平。项目已在 PathMNIST 和 DermaMNIST-E 上完成 BioDPP 的 4-shot 对照，新增候选沿用相同支持集索引和测试集。 [课程任务书](../task.txt) · [项目评估协议](../README.md)
+课程要求在至少两套公开医学图像数据集上进行少样本评估，与至少五种已有方法比较，并检验能否达到或超过当前先进水平。下表登记了 BioDPP 和本轮新增的八种基线。九种方法均已在 PathMNIST 和 DermaMNIST-E 的 28×28 源图上评估，按同一 shot 和种子复用项目支持集及完整测试集。 [课程任务书](../task.txt) · [项目评估协议](../README.md)
 
 | 编号 | 方法 | 项目状态 | 适合作为什么对照 | 接入成本 |
 | --- | --- | --- | --- | --- |
 | 已有 | **BioDPP（AAAI 2026）** | 已复刻，两套数据各跑 4-shot、5 个支持集种子，源图为 28×28。 | 冻结 BiomedCLIP，用分类和语义奖励训练文字提示，用来对比提示学习与按需检索。 [论文](https://doi.org/10.1609/aaai.v40i10.37751) · [作者代码](https://github.com/Miaopingyi/BioDPP) · [本项目结果](../baseline/README.md) | 已接入 |
-| A | **Evi-Steer（MICCAI 2026）** | 待选，作者提供少样本训练代码。 | 用不确定性调节视觉与文本证据，适合对比我们的按需检索。 [论文](https://papers.miccai.org/miccai-2026/0358-Paper2764.html) · [代码](https://github.com/HealthX-Lab/Evi-Steer) | 较高，需要接入训练器并适配数据 |
-| B | **CLIP-SVD（TMLR 2026）** | 待选，作者提供 BiomedCLIP 少样本实现。 | 微调骨干权重的奇异值，作为近期参数高效适配的性能对照。 [论文](https://openreview.net/forum?id=XYy8pwqwMR) · [代码](https://github.com/HealthX-Lab/CLIP-SVD) | 较高，需要改动骨干内部并训练 |
-| C | **ProKeR（CVPR 2025）** | 待选，作者提供实现。 | 用核方法结合支持集校正零样本预测，适合检验成对近邻规则的作用。 [代码](https://github.com/ybendou/ProKeR) | 较低，可复用图像和文本特征 |
-| D | **BiomedCoOp（CVPR 2025）** | 待选，作者提供医学训练器。 | 用医学描述指导提示学习，与 BioDPP 比较不同提示学习策略。 [论文](https://arxiv.org/abs/2411.15232) · [训练器](https://github.com/HealthX-Lab/BiomedCoOp/tree/main/trainers/BiomedCoOp) | 中，可复用提示编码和支持集读取 |
-| E | **CoCoOp（CVPR 2022）** | 待选，有 BiomedCLIP 适配入口。 | 为每张图生成与输入相关的提示，与按需检索比较逐图适配。 [论文](https://openaccess.thecvf.com/content/CVPR2022/html/Zhou_Conditional_Prompt_Learning_for_Vision-Language_Models_CVPR_2022_paper.html) · [医学训练器](https://github.com/HealthX-Lab/BiomedCoOp/tree/main/trainers/CoCoOp) | 中，需要训练图像条件化提示模块 |
+| A | **Evi-Steer（MICCAI 2026）** | 两套数据已完成 4-shot、3 个种子。 [实测结果](../baseline/results/evi_steer-28/summary.csv) | 用不确定性调节视觉与文本证据，适合对比我们的按需检索。 [论文](https://papers.miccai.org/miccai-2026/0358-Paper2764.html) · [代码](https://github.com/HealthX-Lab/Evi-Steer) | 已接入 |
+| B | **CLIP-SVD（TMLR 2026）** | 两套数据已完成 4-shot、3 个种子。 [实测结果](../baseline/results/clip_svd-28/summary.csv) | 微调骨干权重的奇异值，作为近期参数高效适配的性能对照。 [论文](https://openreview.net/forum?id=XYy8pwqwMR) · [代码](https://github.com/HealthX-Lab/CLIP-SVD) | 已接入 |
+| C | **ProKeR（CVPR 2025）** | 两套数据已完成 4/8/16-shot、5 个种子。 [实测结果](../baseline/results/proker-28/summary.csv) | 用核方法结合支持集校正零样本预测，适合检验成对近邻规则的作用。 [代码](https://github.com/ybendou/ProKeR) | 已接入 |
+| D | **BiomedCoOp（CVPR 2025）** | 两套数据已完成 4-shot、5 个种子。 [实测结果](../baseline/results/biomedcoop-28/summary.csv) | 用医学描述指导提示学习，与 BioDPP 比较不同提示学习策略。 [论文](https://arxiv.org/abs/2411.15232) · [训练器](https://github.com/HealthX-Lab/BiomedCoOp/tree/main/trainers/BiomedCoOp) | 已接入 |
+| E | **CoCoOp（CVPR 2022）** | 两套数据已完成 4-shot、5 个种子。 [实测结果](../baseline/results/cocoop-28/summary.csv) | 为每张图生成与输入相关的提示，与按需检索比较逐图适配。 [论文](https://openaccess.thecvf.com/content/CVPR2022/html/Zhou_Conditional_Prompt_Learning_for_Vision-Language_Models_CVPR_2022_paper.html) · [医学训练器](https://github.com/HealthX-Lab/BiomedCoOp/tree/main/trainers/CoCoOp) | 已接入 |
+| F | **GDA** | 两套数据已完成 4/8/16-shot、5 个种子。 [实测结果](../baseline/results/gda-28/summary.csv) | 用类均值和收缩共享协方差建模视觉特征，与零样本文本分数融合。 [参考实现](https://github.com/ybendou/ProKeR/blob/f2ecb3d2a0d7e0993f977e550286b34f06015edb/trainers/gda.py) | 已接入 |
+| G | **CLIP-Adapter** | 两套数据已完成 4/8/16-shot、5 个种子。 [实测结果](../baseline/results/clip_adapter-28/summary.csv) | 用轻量视觉适配器调整冻结的 BiomedCLIP 特征。项目采用固定融合系数和单视图支持特征。 [医学训练器](https://github.com/HealthX-Lab/BiomedCoOp/tree/main/trainers/ClipAdapter) | 已接入 |
+| H | **CoOp** | 两套数据已完成 4-shot、3 个种子。 [实测结果](../baseline/results/coop-28/summary.csv) | 为类别学习共享文本上下文，可与 CoCoOp 的逐图提示对照。 [作者代码](https://github.com/KaiyangZhou/CoOp) · [医学训练器](https://github.com/HealthX-Lab/BiomedCoOp/tree/main/trainers/CoOp) | 已接入 |
 
-BioDPP 的 4-shot 平均 Macro-F1 / Accuracy 在 PathMNIST 是 **49.99% / 56.11%**，在 DermaMNIST-E 是 **24.01% / 47.17%**。新增方法接入后也报告这两个指标，并沿用两个数据集各自的完整测试集。 [BioDPP 汇总 CSV](../baseline/results/full28-4shot/summary.csv)
+BioDPP 的 4-shot 平均 Macro-F1 / Accuracy 在 PathMNIST 是 **49.99% / 56.11%**，在 DermaMNIST-E 是 **24.01% / 47.17%**。 [BioDPP 汇总 CSV](../baseline/results/full28-4shot/summary.csv)
 
-若优先补近期强对照，可选 **A**；若优先补实现较快的检索相关对照，可选 **C**；若优先完善提示学习对照，可选 **D**。
+ProKeR、GDA 和 CLIP-Adapter 还完成了 DermaMNIST-E 原生 224×224 的 4/8/16-shot 评估，每个预算使用五个种子。 [ProKeR 224](../baseline/results/proker-224/summary.csv) · [GDA 224](../baseline/results/gda-224/summary.csv) · [CLIP-Adapter 224](../baseline/results/clip_adapter-224/summary.csv)
+
+各方法的 Macro-F1、Accuracy 和同种子 Agent 分数已汇总。原有线性探针、Tip-Adapter、LP++ 等对照仍可从主实验报告查阅。 [九种基线对照表](../baseline/results/comparison.md) · [汇总 CSV](../baseline/results/comparison.csv) · [复跑说明](../baseline/README.md) · [原有主实验结果](../results/full28/report.md)
 
 ## Kvasir 和 OCTMNIST 备选方案
 

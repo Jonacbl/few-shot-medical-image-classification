@@ -18,9 +18,10 @@ def token_batch(tokenizer, phrases, pad):
     return tokens[:, :int(tokens.ne(pad).sum(dim=1).max())].contiguous()
 
 
-def teacher_embeddings(model, tokenizer, data, device):
+def teacher_embeddings(model, tokenizer, data, device, overrides=None):
     asset = Path(__file__).with_name(f'{data.name}_teachers.json')
     bank = json.loads(asset.read_text(encoding='utf-8'))
+    bank.update(overrides or {})
     descriptions = [bank[label] for label in data.classes]
     if any(len(items) != 50 for items in descriptions):
         raise ValueError(f'Expected 50 teacher prompts per class in {asset}')

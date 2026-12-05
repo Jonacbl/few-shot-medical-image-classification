@@ -1,0 +1,106 @@
+﻿method,dataset,shot,seed,label,recall
+clip_adapter,derma,4,11,actinic keratosis or intraepithelial carcinoma,0.046511627906976744
+clip_adapter,derma,4,11,basal cell carcinoma,0.34408602150537637
+clip_adapter,derma,4,11,benign keratosis-like lesion,0.018433179723502304
+clip_adapter,derma,4,11,dermatofibroma,0.7727272727272727
+clip_adapter,derma,4,11,melanoma,0.4152046783625731
+clip_adapter,derma,4,11,melanocytic nevus,0.11563876651982379
+clip_adapter,derma,4,11,vascular lesion,0.4857142857142857
+clip_adapter,derma,4,22,actinic keratosis or intraepithelial carcinoma,0.046511627906976744
+clip_adapter,derma,4,22,basal cell carcinoma,0.3225806451612903
+clip_adapter,derma,4,22,benign keratosis-like lesion,0.009216589861751152
+clip_adapter,derma,4,22,dermatofibroma,0.7727272727272727
+clip_adapter,derma,4,22,melanoma,0.2807017543859649
+clip_adapter,derma,4,22,melanocytic nevus,0.21255506607929514
+clip_adapter,derma,4,22,vascular lesion,0.4857142857142857
+clip_adapter,derma,4,33,actinic keratosis or intraepithelial carcinoma,0.046511627906976744
+clip_adapter,derma,4,33,basal cell carcinoma,0.34408602150537637
+clip_adapter,derma,4,33,benign keratosis-like lesion,0.018433179723502304
+clip_adapter,derma,4,33,dermatofibroma,0.7954545454545454
+clip_adapter,derma,4,33,melanoma,0.38596491228070173
+clip_adapter,derma,4,33,melanocytic nevus,0.16409691629955947
+clip_adapter,derma,4,33,vascular lesion,0.42857142857142855
+clip_adapter,derma,4,44,actinic keratosis or intraepithelial carcinoma,0.046511627906976744
+clip_adapter,derma,4,44,basal cell carcinoma,0.3548387096774194
+clip_adapter,derma,4,44,benign keratosis-like lesion,0.004608294930875576
+clip_adapter,derma,4,44,dermatofibroma,0.75
+clip_adapter,derma,4,44,melanoma,0.40350877192982454
+clip_adapter,derma,4,44,melanocytic nevus,0.17070484581497797
+clip_adapter,derma,4,44,vascular lesion,0.5142857142857142
+clip_adapter,derma,4,55,actinic keratosis or intraepithelial carcinoma,0.06976744186046512
+clip_adapter,derma,4,55,basal cell carcinoma,0.2903225806451613
+clip_adapter,derma,4,55,benign keratosis-like lesion,0.02304147465437788
+clip_adapter,derma,4,55,dermatofibroma,0.7954545454545454
+clip_adapter,derma,4,55,melanoma,0.36257309941520466
+clip_adapter,derma,4,55,melanocytic nevus,0.09251101321585903
+clip_adapter,derma,4,55,vascular lesion,0.4857142857142857
+clip_adapter,derma,8,11,actinic keratosis or intraepithelial carcinoma,0.06976744186046512
+clip_adapter,derma,8,11,basal cell carcinoma,0.3655913978494624
+clip_adapter,derma,8,11,benign keratosis-like lesion,0.018433179723502304
+clip_adapter,derma,8,11,dermatofibroma,0.75
+clip_adapter,derma,8,11,melanoma,0.4093567251461988
+clip_adapter,derma,8,11,melanocytic nevus,0.13876651982378854
+clip_adapter,derma,8,11,vascular lesion,0.4857142857142857
+clip_adapter,derma,8,22,actinic keratosis or intraepithelial carcinoma,0.09302325581395349
+clip_adapter,derma,8,22,basal cell carcinoma,0.3225806451612903
+clip_adapter,derma,8,22,benign keratosis-like lesion,0.018433179723502304
+clip_adapter,derma,8,22,dermatofibroma,0.7727272727272727
+clip_adapter,derma,8,22,melanoma,0.22807017543859648
+clip_adapter,derma,8,22,melanocytic nevus,0.28744493392070486
+clip_adapter,derma,8,22,vascular lesion,0.4857142857142857
+clip_adapter,derma,8,33,actinic keratosis or intraepithelial carcinoma,0.046511627906976744
+clip_adapter,derma,8,33,basal cell carcinoma,0.3548387096774194
+clip_adapter,derma,8,33,benign keratosis-like lesion,0.02304147465437788
+clip_adapter,derma,8,33,dermatofibroma,0.7954545454545454
+clip_adapter,derma,8,33,melanoma,0.3333333333333333
+clip_adapter,derma,8,33,melanocytic nevus,0.20484581497797358
+clip_adapter,derma,8,33,vascular lesion,0.42857142857142855
+clip_adapter,derma,8,44,actinic keratosis or intraepithelial carcinoma,0.046511627906976744
+clip_adapter,derma,8,44,basal cell carcinoma,0.3655913978494624
+clip_adapter,derma,8,44,benign keratosis-like lesion,0.013824884792626729
+clip_adapter,derma,8,44,dermatofibroma,0.7272727272727273
+clip_adapter,derma,8,44,melanoma,0.36257309941520466
+clip_adapter,derma,8,44,melanocytic nevus,0.21475770925110133
+clip_adapter,derma,8,44,vascular lesion,0.4857142857142857
+clip_adapter,derma,8,55,actinic keratosis or intraepithelial carcinoma,0.06976744186046512
+clip_adapter,derma,8,55,basal cell carcinoma,0.3225806451612903
+clip_adapter,derma,8,55,benign keratosis-like lesion,0.03225806451612903
+clip_adapter,derma,8,55,dermatofibroma,0.7727272727272727
+clip_adapter,derma,8,55,melanoma,0.3684210526315789
+clip_adapter,derma,8,55,melanocytic nevus,0.13876651982378854
+clip_adapter,derma,8,55,vascular lesion,0.4857142857142857
+clip_adapter,derma,16,11,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+clip_adapter,derma,16,11,basal cell carcinoma,0.3763440860215054
+clip_adapter,derma,16,11,benign keratosis-like lesion,0.04608294930875576
+clip_adapter,derma,16,11,dermatofibroma,0.75
+clip_adapter,derma,16,11,melanoma,0.3333333333333333
+clip_adapter,derma,16,11,melanocytic nevus,0.20374449339207049
+clip_adapter,derma,16,11,vascular lesion,0.45714285714285713
+clip_adapter,derma,16,22,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+clip_adapter,derma,16,22,basal cell carcinoma,0.3118279569892473
+clip_adapter,derma,16,22,benign keratosis-like lesion,0.027649769585253458
+clip_adapter,derma,16,22,dermatofibroma,0.7727272727272727
+clip_adapter,derma,16,22,melanoma,0.21052631578947367
+clip_adapter,derma,16,22,melanocytic nevus,0.3854625550660793
+clip_adapter,derma,16,22,vascular lesion,0.45714285714285713
+clip_adapter,derma,16,33,actinic keratosis or intraepithelial carcinoma,0.11627906976744186
+clip_adapter,derma,16,33,basal cell carcinoma,0.3655913978494624
+clip_adapter,derma,16,33,benign keratosis-like lesion,0.041474654377880185
+clip_adapter,derma,16,33,dermatofibroma,0.7272727272727273
+clip_adapter,derma,16,33,melanoma,0.29239766081871343
+clip_adapter,derma,16,33,melanocytic nevus,0.27422907488986786
+clip_adapter,derma,16,33,vascular lesion,0.42857142857142855
+clip_adapter,derma,16,44,actinic keratosis or intraepithelial carcinoma,0.13953488372093023
+clip_adapter,derma,16,44,basal cell carcinoma,0.3978494623655914
+clip_adapter,derma,16,44,benign keratosis-like lesion,0.041474654377880185
+clip_adapter,derma,16,44,dermatofibroma,0.6590909090909091
+clip_adapter,derma,16,44,melanoma,0.23976608187134502
+clip_adapter,derma,16,44,melanocytic nevus,0.3656387665198238
+clip_adapter,derma,16,44,vascular lesion,0.45714285714285713
+clip_adapter,derma,16,55,actinic keratosis or intraepithelial carcinoma,0.09302325581395349
+clip_adapter,derma,16,55,basal cell carcinoma,0.3225806451612903
+clip_adapter,derma,16,55,benign keratosis-like lesion,0.06451612903225806
+clip_adapter,derma,16,55,dermatofibroma,0.75
+clip_adapter,derma,16,55,melanoma,0.32748538011695905
+clip_adapter,derma,16,55,melanocytic nevus,0.22136563876651982
+clip_adapter,derma,16,55,vascular lesion,0.45714285714285713

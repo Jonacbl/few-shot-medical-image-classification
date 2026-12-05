@@ -1,0 +1,241 @@
+﻿method,dataset,shot,seed,label,recall
+clip_adapter,derma,4,11,actinic keratosis or intraepithelial carcinoma,0.11627906976744186
+clip_adapter,derma,4,11,basal cell carcinoma,0.12903225806451613
+clip_adapter,derma,4,11,benign keratosis-like lesion,0.2488479262672811
+clip_adapter,derma,4,11,dermatofibroma,0.18181818181818182
+clip_adapter,derma,4,11,melanoma,0.05263157894736842
+clip_adapter,derma,4,11,melanocytic nevus,0.4052863436123348
+clip_adapter,derma,4,11,vascular lesion,0.6857142857142857
+clip_adapter,derma,4,22,actinic keratosis or intraepithelial carcinoma,0.046511627906976744
+clip_adapter,derma,4,22,basal cell carcinoma,0.11827956989247312
+clip_adapter,derma,4,22,benign keratosis-like lesion,0.22119815668202766
+clip_adapter,derma,4,22,dermatofibroma,0.13636363636363635
+clip_adapter,derma,4,22,melanoma,0.04678362573099415
+clip_adapter,derma,4,22,melanocytic nevus,0.46145374449339205
+clip_adapter,derma,4,22,vascular lesion,0.7142857142857143
+clip_adapter,derma,4,33,actinic keratosis or intraepithelial carcinoma,0.09302325581395349
+clip_adapter,derma,4,33,basal cell carcinoma,0.12903225806451613
+clip_adapter,derma,4,33,benign keratosis-like lesion,0.2534562211981567
+clip_adapter,derma,4,33,dermatofibroma,0.18181818181818182
+clip_adapter,derma,4,33,melanoma,0.07602339181286549
+clip_adapter,derma,4,33,melanocytic nevus,0.4581497797356828
+clip_adapter,derma,4,33,vascular lesion,0.7142857142857143
+clip_adapter,derma,4,44,actinic keratosis or intraepithelial carcinoma,0.11627906976744186
+clip_adapter,derma,4,44,basal cell carcinoma,0.1935483870967742
+clip_adapter,derma,4,44,benign keratosis-like lesion,0.30414746543778803
+clip_adapter,derma,4,44,dermatofibroma,0.09090909090909091
+clip_adapter,derma,4,44,melanoma,0.07017543859649122
+clip_adapter,derma,4,44,melanocytic nevus,0.4460352422907489
+clip_adapter,derma,4,44,vascular lesion,0.7714285714285715
+clip_adapter,derma,4,55,actinic keratosis or intraepithelial carcinoma,0.06976744186046512
+clip_adapter,derma,4,55,basal cell carcinoma,0.0967741935483871
+clip_adapter,derma,4,55,benign keratosis-like lesion,0.2857142857142857
+clip_adapter,derma,4,55,dermatofibroma,0.20454545454545456
+clip_adapter,derma,4,55,melanoma,0.04678362573099415
+clip_adapter,derma,4,55,melanocytic nevus,0.3535242290748899
+clip_adapter,derma,4,55,vascular lesion,0.8285714285714286
+clip_adapter,derma,8,11,actinic keratosis or intraepithelial carcinoma,0.11627906976744186
+clip_adapter,derma,8,11,basal cell carcinoma,0.15053763440860216
+clip_adapter,derma,8,11,benign keratosis-like lesion,0.2350230414746544
+clip_adapter,derma,8,11,dermatofibroma,0.18181818181818182
+clip_adapter,derma,8,11,melanoma,0.06432748538011696
+clip_adapter,derma,8,11,melanocytic nevus,0.42070484581497797
+clip_adapter,derma,8,11,vascular lesion,0.6857142857142857
+clip_adapter,derma,8,22,actinic keratosis or intraepithelial carcinoma,0.09302325581395349
+clip_adapter,derma,8,22,basal cell carcinoma,0.13978494623655913
+clip_adapter,derma,8,22,benign keratosis-like lesion,0.22119815668202766
+clip_adapter,derma,8,22,dermatofibroma,0.1590909090909091
+clip_adapter,derma,8,22,melanoma,0.06432748538011696
+clip_adapter,derma,8,22,melanocytic nevus,0.4647577092511013
+clip_adapter,derma,8,22,vascular lesion,0.7142857142857143
+clip_adapter,derma,8,33,actinic keratosis or intraepithelial carcinoma,0.11627906976744186
+clip_adapter,derma,8,33,basal cell carcinoma,0.16129032258064516
+clip_adapter,derma,8,33,benign keratosis-like lesion,0.22580645161290322
+clip_adapter,derma,8,33,dermatofibroma,0.18181818181818182
+clip_adapter,derma,8,33,melanoma,0.07602339181286549
+clip_adapter,derma,8,33,melanocytic nevus,0.5
+clip_adapter,derma,8,33,vascular lesion,0.7142857142857143
+clip_adapter,derma,8,44,actinic keratosis or intraepithelial carcinoma,0.13953488372093023
+clip_adapter,derma,8,44,basal cell carcinoma,0.21505376344086022
+clip_adapter,derma,8,44,benign keratosis-like lesion,0.30414746543778803
+clip_adapter,derma,8,44,dermatofibroma,0.09090909090909091
+clip_adapter,derma,8,44,melanoma,0.06432748538011696
+clip_adapter,derma,8,44,melanocytic nevus,0.42951541850220265
+clip_adapter,derma,8,44,vascular lesion,0.7428571428571429
+clip_adapter,derma,8,55,actinic keratosis or intraepithelial carcinoma,0.09302325581395349
+clip_adapter,derma,8,55,basal cell carcinoma,0.12903225806451613
+clip_adapter,derma,8,55,benign keratosis-like lesion,0.2903225806451613
+clip_adapter,derma,8,55,dermatofibroma,0.20454545454545456
+clip_adapter,derma,8,55,melanoma,0.06432748538011696
+clip_adapter,derma,8,55,melanocytic nevus,0.3799559471365639
+clip_adapter,derma,8,55,vascular lesion,0.7714285714285715
+clip_adapter,derma,16,11,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+clip_adapter,derma,16,11,basal cell carcinoma,0.17204301075268819
+clip_adapter,derma,16,11,benign keratosis-like lesion,0.271889400921659
+clip_adapter,derma,16,11,dermatofibroma,0.20454545454545456
+clip_adapter,derma,16,11,melanoma,0.08771929824561403
+clip_adapter,derma,16,11,melanocytic nevus,0.40748898678414097
+clip_adapter,derma,16,11,vascular lesion,0.6857142857142857
+clip_adapter,derma,16,22,actinic keratosis or intraepithelial carcinoma,0.11627906976744186
+clip_adapter,derma,16,22,basal cell carcinoma,0.12903225806451613
+clip_adapter,derma,16,22,benign keratosis-like lesion,0.23963133640552994
+clip_adapter,derma,16,22,dermatofibroma,0.22727272727272727
+clip_adapter,derma,16,22,melanoma,0.06432748538011696
+clip_adapter,derma,16,22,melanocytic nevus,0.45704845814977973
+clip_adapter,derma,16,22,vascular lesion,0.6857142857142857
+clip_adapter,derma,16,33,actinic keratosis or intraepithelial carcinoma,0.13953488372093023
+clip_adapter,derma,16,33,basal cell carcinoma,0.21505376344086022
+clip_adapter,derma,16,33,benign keratosis-like lesion,0.2764976958525346
+clip_adapter,derma,16,33,dermatofibroma,0.18181818181818182
+clip_adapter,derma,16,33,melanoma,0.0935672514619883
+clip_adapter,derma,16,33,melanocytic nevus,0.4746696035242291
+clip_adapter,derma,16,33,vascular lesion,0.7142857142857143
+clip_adapter,derma,16,44,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+clip_adapter,derma,16,44,basal cell carcinoma,0.22580645161290322
+clip_adapter,derma,16,44,benign keratosis-like lesion,0.2995391705069124
+clip_adapter,derma,16,44,dermatofibroma,0.09090909090909091
+clip_adapter,derma,16,44,melanoma,0.07602339181286549
+clip_adapter,derma,16,44,melanocytic nevus,0.4812775330396476
+clip_adapter,derma,16,44,vascular lesion,0.7142857142857143
+clip_adapter,derma,16,55,actinic keratosis or intraepithelial carcinoma,0.18604651162790697
+clip_adapter,derma,16,55,basal cell carcinoma,0.16129032258064516
+clip_adapter,derma,16,55,benign keratosis-like lesion,0.30414746543778803
+clip_adapter,derma,16,55,dermatofibroma,0.18181818181818182
+clip_adapter,derma,16,55,melanoma,0.07602339181286549
+clip_adapter,derma,16,55,melanocytic nevus,0.40969162995594716
+clip_adapter,derma,16,55,vascular lesion,0.7142857142857143
+clip_adapter,path,4,11,adipose,0.7399103139013453
+clip_adapter,path,4,11,background,0.0
+clip_adapter,path,4,11,debris,0.551622418879056
+clip_adapter,path,4,11,lymphocytes,0.6908517350157729
+clip_adapter,path,4,11,mucus,0.22705314009661837
+clip_adapter,path,4,11,smooth muscle,0.8277027027027027
+clip_adapter,path,4,11,normal colon mucosa,0.0620782726045884
+clip_adapter,path,4,11,cancer-associated stroma,0.0166270783847981
+clip_adapter,path,4,11,colorectal adenocarcinoma epithelium,0.027575020275750203
+clip_adapter,path,4,22,adipose,0.8385650224215246
+clip_adapter,path,4,22,background,0.0
+clip_adapter,path,4,22,debris,0.6430678466076696
+clip_adapter,path,4,22,lymphocytes,0.5299684542586751
+clip_adapter,path,4,22,mucus,0.19710144927536233
+clip_adapter,path,4,22,smooth muscle,0.8733108108108109
+clip_adapter,path,4,22,normal colon mucosa,0.059379217273954114
+clip_adapter,path,4,22,cancer-associated stroma,0.026128266033254157
+clip_adapter,path,4,22,colorectal adenocarcinoma epithelium,0.025141930251419302
+clip_adapter,path,4,33,adipose,0.7294469357249627
+clip_adapter,path,4,33,background,0.0
+clip_adapter,path,4,33,debris,0.5339233038348082
+clip_adapter,path,4,33,lymphocytes,0.777602523659306
+clip_adapter,path,4,33,mucus,0.23285024154589373
+clip_adapter,path,4,33,smooth muscle,0.8547297297297297
+clip_adapter,path,4,33,normal colon mucosa,0.06612685560053981
+clip_adapter,path,4,33,cancer-associated stroma,0.0166270783847981
+clip_adapter,path,4,33,colorectal adenocarcinoma epithelium,0.028386050283860504
+clip_adapter,path,4,44,adipose,0.7825112107623319
+clip_adapter,path,4,44,background,0.0
+clip_adapter,path,4,44,debris,0.7109144542772862
+clip_adapter,path,4,44,lymphocytes,0.5315457413249212
+clip_adapter,path,4,44,mucus,0.293719806763285
+clip_adapter,path,4,44,smooth muscle,0.7871621621621622
+clip_adapter,path,4,44,normal colon mucosa,0.048582995951417005
+clip_adapter,path,4,44,cancer-associated stroma,0.0166270783847981
+clip_adapter,path,4,44,colorectal adenocarcinoma epithelium,0.031630170316301706
+clip_adapter,path,4,55,adipose,0.7488789237668162
+clip_adapter,path,4,55,background,0.0
+clip_adapter,path,4,55,debris,0.5722713864306784
+clip_adapter,path,4,55,lymphocytes,0.7176656151419558
+clip_adapter,path,4,55,mucus,0.2396135265700483
+clip_adapter,path,4,55,smooth muscle,0.8209459459459459
+clip_adapter,path,4,55,normal colon mucosa,0.0728744939271255
+clip_adapter,path,4,55,cancer-associated stroma,0.014251781472684086
+clip_adapter,path,4,55,colorectal adenocarcinoma epithelium,0.025952960259529603
+clip_adapter,path,8,11,adipose,0.7443946188340808
+clip_adapter,path,8,11,background,0.0
+clip_adapter,path,8,11,debris,0.49852507374631266
+clip_adapter,path,8,11,lymphocytes,0.6750788643533123
+clip_adapter,path,8,11,mucus,0.24830917874396136
+clip_adapter,path,8,11,smooth muscle,0.831081081081081
+clip_adapter,path,8,11,normal colon mucosa,0.0728744939271255
+clip_adapter,path,8,11,cancer-associated stroma,0.0166270783847981
+clip_adapter,path,8,11,colorectal adenocarcinoma epithelium,0.0340632603406326
+clip_adapter,path,8,22,adipose,0.8318385650224215
+clip_adapter,path,8,22,background,0.0
+clip_adapter,path,8,22,debris,0.6607669616519174
+clip_adapter,path,8,22,lymphocytes,0.5252365930599369
+clip_adapter,path,8,22,mucus,0.2222222222222222
+clip_adapter,path,8,22,smooth muscle,0.8445945945945946
+clip_adapter,path,8,22,normal colon mucosa,0.0620782726045884
+clip_adapter,path,8,22,cancer-associated stroma,0.04513064133016627
+clip_adapter,path,8,22,colorectal adenocarcinoma epithelium,0.040551500405515
+clip_adapter,path,8,33,adipose,0.7615844544095666
+clip_adapter,path,8,33,background,0.0
+clip_adapter,path,8,33,debris,0.504424778761062
+clip_adapter,path,8,33,lymphocytes,0.7444794952681388
+clip_adapter,path,8,33,mucus,0.24734299516908212
+clip_adapter,path,8,33,smooth muscle,0.8766891891891891
+clip_adapter,path,8,33,normal colon mucosa,0.07152496626180836
+clip_adapter,path,8,33,cancer-associated stroma,0.019002375296912115
+clip_adapter,path,8,33,colorectal adenocarcinoma epithelium,0.038929440389294405
+clip_adapter,path,8,44,adipose,0.7937219730941704
+clip_adapter,path,8,44,background,0.0
+clip_adapter,path,8,44,debris,0.6283185840707964
+clip_adapter,path,8,44,lymphocytes,0.5899053627760252
+clip_adapter,path,8,44,mucus,0.30917874396135264
+clip_adapter,path,8,44,smooth muscle,0.8192567567567568
+clip_adapter,path,8,44,normal colon mucosa,0.0553306342780027
+clip_adapter,path,8,44,cancer-associated stroma,0.028503562945368172
+clip_adapter,path,8,44,colorectal adenocarcinoma epithelium,0.038118410381184104
+clip_adapter,path,8,55,adipose,0.7533632286995515
+clip_adapter,path,8,55,background,0.0
+clip_adapter,path,8,55,debris,0.46017699115044247
+clip_adapter,path,8,55,lymphocytes,0.750788643533123
+clip_adapter,path,8,55,mucus,0.22995169082125605
+clip_adapter,path,8,55,smooth muscle,0.8361486486486487
+clip_adapter,path,8,55,normal colon mucosa,0.08097165991902834
+clip_adapter,path,8,55,cancer-associated stroma,0.021377672209026127
+clip_adapter,path,8,55,colorectal adenocarcinoma epithelium,0.030819140308191405
+clip_adapter,path,16,11,adipose,0.7309417040358744
+clip_adapter,path,16,11,background,0.0
+clip_adapter,path,16,11,debris,0.35103244837758113
+clip_adapter,path,16,11,lymphocytes,0.6703470031545742
+clip_adapter,path,16,11,mucus,0.29178743961352654
+clip_adapter,path,16,11,smooth muscle,0.8158783783783784
+clip_adapter,path,16,11,normal colon mucosa,0.08232118758434548
+clip_adapter,path,16,11,cancer-associated stroma,0.05938242280285035
+clip_adapter,path,16,11,colorectal adenocarcinoma epithelium,0.07137064071370641
+clip_adapter,path,16,22,adipose,0.8370702541106129
+clip_adapter,path,16,22,background,0.0
+clip_adapter,path,16,22,debris,0.5368731563421829
+clip_adapter,path,16,22,lymphocytes,0.613564668769716
+clip_adapter,path,16,22,mucus,0.24154589371980675
+clip_adapter,path,16,22,smooth muscle,0.8445945945945946
+clip_adapter,path,16,22,normal colon mucosa,0.06882591093117409
+clip_adapter,path,16,22,cancer-associated stroma,0.07363420427553444
+clip_adapter,path,16,22,colorectal adenocarcinoma epithelium,0.05271695052716951
+clip_adapter,path,16,33,adipose,0.7907324364723468
+clip_adapter,path,16,33,background,0.0
+clip_adapter,path,16,33,debris,0.3687315634218289
+clip_adapter,path,16,33,lymphocytes,0.7570977917981072
+clip_adapter,path,16,33,mucus,0.28599033816425123
+clip_adapter,path,16,33,smooth muscle,0.8513513513513513
+clip_adapter,path,16,33,normal colon mucosa,0.09176788124156546
+clip_adapter,path,16,33,cancer-associated stroma,0.03800475059382423
+clip_adapter,path,16,33,colorectal adenocarcinoma epithelium,0.072992700729927
+clip_adapter,path,16,44,adipose,0.8139013452914798
+clip_adapter,path,16,44,background,0.0
+clip_adapter,path,16,44,debris,0.48672566371681414
+clip_adapter,path,16,44,lymphocytes,0.6545741324921136
+clip_adapter,path,16,44,mucus,0.3294685990338164
+clip_adapter,path,16,44,smooth muscle,0.8192567567567568
+clip_adapter,path,16,44,normal colon mucosa,0.06747638326585695
+clip_adapter,path,16,44,cancer-associated stroma,0.05938242280285035
+clip_adapter,path,16,44,colorectal adenocarcinoma epithelium,0.06731549067315491
+clip_adapter,path,16,55,adipose,0.742152466367713
+clip_adapter,path,16,55,background,0.0
+clip_adapter,path,16,55,debris,0.45427728613569324
+clip_adapter,path,16,55,lymphocytes,0.7523659305993691
+clip_adapter,path,16,55,mucus,0.2589371980676328
+clip_adapter,path,16,55,smooth muscle,0.831081081081081
+clip_adapter,path,16,55,normal colon mucosa,0.08232118758434548
+clip_adapter,path,16,55,cancer-associated stroma,0.035629453681710214
+clip_adapter,path,16,55,colorectal adenocarcinoma epithelium,0.0494728304947283

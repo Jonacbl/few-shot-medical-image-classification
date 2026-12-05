@@ -1,0 +1,31 @@
+{
+  "method": "gda",
+  "datasets": [
+    "derma"
+  ],
+  "shots": [
+    4,
+    8,
+    16
+  ],
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "size": 224,
+  "epochs": null,
+  "microbatch": null,
+  "reference": "E:\\1st Courses\\Pattern Recognition\\final\\results\\derma224",
+  "output": "E:\\1st Courses\\Pattern Recognition\\final\\baseline\\results\\gda-224",
+  "device": "cuda",
+  "settings": {
+    "epochs": 0,
+    "batch_size": 0
+  },
+  "checkpoint": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+  "validation_labels": 0,
+  "torch": "2.1.2+cu118"
+}

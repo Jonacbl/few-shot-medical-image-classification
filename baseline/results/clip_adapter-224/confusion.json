@@ -1,0 +1,1202 @@
+[
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 4,
+    "seed": 11,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        2,
+        20,
+        1,
+        7,
+        5,
+        1,
+        7
+      ],
+      [
+        4,
+        32,
+        3,
+        23,
+        10,
+        6,
+        15
+      ],
+      [
+        3,
+        43,
+        4,
+        55,
+        72,
+        30,
+        10
+      ],
+      [
+        1,
+        3,
+        0,
+        34,
+        1,
+        0,
+        5
+      ],
+      [
+        2,
+        39,
+        2,
+        21,
+        71,
+        29,
+        7
+      ],
+      [
+        6,
+        79,
+        6,
+        457,
+        213,
+        105,
+        42
+      ],
+      [
+        2,
+        5,
+        1,
+        5,
+        5,
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 4,
+    "seed": 22,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        2,
+        16,
+        0,
+        9,
+        3,
+        6,
+        7
+      ],
+      [
+        3,
+        30,
+        2,
+        24,
+        6,
+        13,
+        15
+      ],
+      [
+        5,
+        41,
+        2,
+        57,
+        54,
+        52,
+        6
+      ],
+      [
+        1,
+        3,
+        0,
+        34,
+        0,
+        1,
+        5
+      ],
+      [
+        2,
+        38,
+        2,
+        17,
+        48,
+        58,
+        6
+      ],
+      [
+        6,
+        66,
+        6,
+        441,
+        156,
+        193,
+        40
+      ],
+      [
+        2,
+        4,
+        1,
+        6,
+        3,
+        2,
+        17
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 4,
+    "seed": 33,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        2,
+        18,
+        1,
+        7,
+        5,
+        4,
+        6
+      ],
+      [
+        3,
+        32,
+        3,
+        26,
+        9,
+        10,
+        10
+      ],
+      [
+        3,
+        39,
+        4,
+        57,
+        66,
+        44,
+        4
+      ],
+      [
+        0,
+        4,
+        0,
+        35,
+        1,
+        0,
+        4
+      ],
+      [
+        2,
+        37,
+        2,
+        22,
+        66,
+        40,
+        2
+      ],
+      [
+        5,
+        70,
+        8,
+        454,
+        204,
+        149,
+        18
+      ],
+      [
+        2,
+        6,
+        1,
+        6,
+        4,
+        1,
+        15
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 4,
+    "seed": 44,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        2,
+        21,
+        1,
+        7,
+        5,
+        1,
+        6
+      ],
+      [
+        3,
+        33,
+        3,
+        21,
+        9,
+        10,
+        14
+      ],
+      [
+        3,
+        46,
+        1,
+        47,
+        69,
+        40,
+        11
+      ],
+      [
+        0,
+        5,
+        0,
+        33,
+        1,
+        0,
+        5
+      ],
+      [
+        1,
+        39,
+        2,
+        16,
+        69,
+        38,
+        6
+      ],
+      [
+        3,
+        85,
+        7,
+        391,
+        228,
+        155,
+        39
+      ],
+      [
+        1,
+        6,
+        1,
+        3,
+        5,
+        1,
+        18
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 4,
+    "seed": 55,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        3,
+        17,
+        1,
+        11,
+        3,
+        1,
+        7
+      ],
+      [
+        3,
+        27,
+        3,
+        27,
+        9,
+        7,
+        17
+      ],
+      [
+        3,
+        31,
+        5,
+        68,
+        68,
+        30,
+        12
+      ],
+      [
+        0,
+        3,
+        0,
+        35,
+        1,
+        0,
+        5
+      ],
+      [
+        1,
+        33,
+        3,
+        36,
+        62,
+        28,
+        8
+      ],
+      [
+        6,
+        54,
+        11,
+        527,
+        185,
+        84,
+        41
+      ],
+      [
+        2,
+        4,
+        1,
+        7,
+        4,
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 8,
+    "seed": 11,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        3,
+        21,
+        1,
+        7,
+        5,
+        1,
+        5
+      ],
+      [
+        4,
+        34,
+        3,
+        23,
+        9,
+        8,
+        12
+      ],
+      [
+        5,
+        49,
+        4,
+        45,
+        70,
+        36,
+        8
+      ],
+      [
+        2,
+        3,
+        0,
+        33,
+        1,
+        0,
+        5
+      ],
+      [
+        2,
+        40,
+        2,
+        17,
+        70,
+        35,
+        5
+      ],
+      [
+        7,
+        101,
+        10,
+        406,
+        222,
+        126,
+        36
+      ],
+      [
+        2,
+        5,
+        1,
+        5,
+        4,
+        1,
+        17
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 8,
+    "seed": 22,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        4,
+        14,
+        1,
+        7,
+        3,
+        7,
+        7
+      ],
+      [
+        3,
+        30,
+        2,
+        24,
+        5,
+        15,
+        14
+      ],
+      [
+        7,
+        36,
+        4,
+        50,
+        46,
+        69,
+        5
+      ],
+      [
+        2,
+        3,
+        0,
+        34,
+        0,
+        1,
+        4
+      ],
+      [
+        2,
+        36,
+        2,
+        14,
+        39,
+        73,
+        5
+      ],
+      [
+        8,
+        68,
+        9,
+        400,
+        131,
+        261,
+        31
+      ],
+      [
+        2,
+        5,
+        1,
+        5,
+        3,
+        2,
+        17
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 8,
+    "seed": 33,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        2,
+        18,
+        1,
+        7,
+        3,
+        7,
+        5
+      ],
+      [
+        3,
+        33,
+        3,
+        25,
+        9,
+        12,
+        8
+      ],
+      [
+        3,
+        36,
+        5,
+        52,
+        64,
+        53,
+        4
+      ],
+      [
+        0,
+        4,
+        0,
+        35,
+        1,
+        0,
+        4
+      ],
+      [
+        2,
+        37,
+        2,
+        18,
+        57,
+        53,
+        2
+      ],
+      [
+        5,
+        72,
+        10,
+        420,
+        203,
+        186,
+        12
+      ],
+      [
+        2,
+        6,
+        1,
+        5,
+        5,
+        1,
+        15
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 8,
+    "seed": 44,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        2,
+        19,
+        1,
+        7,
+        3,
+        6,
+        5
+      ],
+      [
+        3,
+        34,
+        2,
+        18,
+        11,
+        11,
+        14
+      ],
+      [
+        5,
+        48,
+        3,
+        36,
+        63,
+        51,
+        11
+      ],
+      [
+        1,
+        5,
+        0,
+        32,
+        1,
+        0,
+        5
+      ],
+      [
+        2,
+        38,
+        2,
+        14,
+        62,
+        49,
+        4
+      ],
+      [
+        6,
+        94,
+        9,
+        339,
+        230,
+        195,
+        35
+      ],
+      [
+        1,
+        7,
+        1,
+        3,
+        5,
+        1,
+        17
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 8,
+    "seed": 55,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        3,
+        17,
+        1,
+        9,
+        5,
+        1,
+        7
+      ],
+      [
+        4,
+        30,
+        3,
+        25,
+        9,
+        8,
+        14
+      ],
+      [
+        4,
+        31,
+        7,
+        58,
+        71,
+        36,
+        10
+      ],
+      [
+        1,
+        3,
+        0,
+        34,
+        1,
+        0,
+        5
+      ],
+      [
+        2,
+        36,
+        2,
+        25,
+        63,
+        36,
+        7
+      ],
+      [
+        6,
+        55,
+        21,
+        462,
+        199,
+        126,
+        39
+      ],
+      [
+        2,
+        4,
+        1,
+        6,
+        4,
+        1,
+        17
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 16,
+    "seed": 11,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        7,
+        18,
+        1,
+        7,
+        4,
+        2,
+        4
+      ],
+      [
+        7,
+        35,
+        3,
+        21,
+        9,
+        11,
+        7
+      ],
+      [
+        7,
+        51,
+        10,
+        38,
+        60,
+        49,
+        2
+      ],
+      [
+        2,
+        4,
+        0,
+        33,
+        1,
+        0,
+        4
+      ],
+      [
+        2,
+        41,
+        2,
+        16,
+        57,
+        51,
+        2
+      ],
+      [
+        12,
+        104,
+        20,
+        368,
+        202,
+        185,
+        17
+      ],
+      [
+        2,
+        6,
+        1,
+        5,
+        4,
+        1,
+        16
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 16,
+    "seed": 22,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        7,
+        14,
+        1,
+        7,
+        3,
+        7,
+        4
+      ],
+      [
+        6,
+        29,
+        2,
+        23,
+        6,
+        17,
+        10
+      ],
+      [
+        8,
+        30,
+        6,
+        42,
+        39,
+        87,
+        5
+      ],
+      [
+        2,
+        3,
+        0,
+        34,
+        0,
+        1,
+        4
+      ],
+      [
+        3,
+        31,
+        2,
+        11,
+        36,
+        85,
+        3
+      ],
+      [
+        11,
+        55,
+        20,
+        350,
+        107,
+        350,
+        15
+      ],
+      [
+        2,
+        5,
+        1,
+        5,
+        3,
+        3,
+        16
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 16,
+    "seed": 33,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        5,
+        15,
+        2,
+        7,
+        3,
+        7,
+        4
+      ],
+      [
+        4,
+        34,
+        2,
+        21,
+        10,
+        14,
+        8
+      ],
+      [
+        6,
+        37,
+        9,
+        41,
+        55,
+        67,
+        2
+      ],
+      [
+        2,
+        4,
+        0,
+        32,
+        1,
+        1,
+        4
+      ],
+      [
+        2,
+        37,
+        2,
+        12,
+        50,
+        65,
+        3
+      ],
+      [
+        10,
+        78,
+        20,
+        344,
+        196,
+        249,
+        11
+      ],
+      [
+        2,
+        6,
+        1,
+        5,
+        4,
+        2,
+        15
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 16,
+    "seed": 44,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        6,
+        15,
+        1,
+        6,
+        4,
+        7,
+        4
+      ],
+      [
+        4,
+        37,
+        2,
+        13,
+        9,
+        16,
+        12
+      ],
+      [
+        8,
+        49,
+        9,
+        18,
+        51,
+        74,
+        8
+      ],
+      [
+        2,
+        6,
+        0,
+        29,
+        1,
+        1,
+        5
+      ],
+      [
+        2,
+        39,
+        2,
+        7,
+        41,
+        78,
+        2
+      ],
+      [
+        10,
+        96,
+        25,
+        246,
+        176,
+        332,
+        23
+      ],
+      [
+        2,
+        7,
+        1,
+        3,
+        3,
+        3,
+        16
+      ]
+    ]
+  },
+  {
+    "method": "clip_adapter",
+    "dataset": "derma",
+    "shot": 16,
+    "seed": 55,
+    "labels": [
+      "actinic keratosis or intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesion",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevus",
+      "vascular lesion"
+    ],
+    "counts": [
+      [
+        4,
+        12,
+        3,
+        8,
+        3,
+        7,
+        6
+      ],
+      [
+        3,
+        30,
+        5,
+        23,
+        9,
+        11,
+        12
+      ],
+      [
+        6,
+        33,
+        14,
+        45,
+        60,
+        55,
+        4
+      ],
+      [
+        2,
+        3,
+        0,
+        33,
+        1,
+        0,
+        5
+      ],
+      [
+        1,
+        29,
+        5,
+        22,
+        56,
+        55,
+        3
+      ],
+      [
+        7,
+        48,
+        38,
+        412,
+        180,
+        201,
+        22
+      ],
+      [
+        2,
+        5,
+        1,
+        6,
+        4,
+        1,
+        16
+      ]
+    ]
+  }
+]
