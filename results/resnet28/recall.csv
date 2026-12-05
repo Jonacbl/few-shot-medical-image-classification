@@ -1,0 +1,2401 @@
+﻿dataset,shot,seed,method,label,recall
+derma,4,11,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+derma,4,11,ImageNet ResNet-18 linear,basal cell carcinoma,0.1935483870967742
+derma,4,11,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.271889400921659
+derma,4,11,ImageNet ResNet-18 linear,dermatofibroma,0.20454545454545456
+derma,4,11,ImageNet ResNet-18 linear,melanoma,0.30994152046783624
+derma,4,11,ImageNet ResNet-18 linear,melanocytic nevus,0.5682819383259912
+derma,4,11,ImageNet ResNet-18 linear,vascular lesion,0.5428571428571428
+derma,4,11,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+derma,4,11,Nearest prototype,basal cell carcinoma,0.10752688172043011
+derma,4,11,Nearest prototype,benign keratosis-like lesion,0.2764976958525346
+derma,4,11,Nearest prototype,dermatofibroma,0.1590909090909091
+derma,4,11,Nearest prototype,melanoma,0.45614035087719296
+derma,4,11,Nearest prototype,melanocytic nevus,0.5099118942731278
+derma,4,11,Nearest prototype,vascular lesion,0.4
+derma,4,11,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.6976744186046512
+derma,4,11,Cosine 5-NN,basal cell carcinoma,0.12903225806451613
+derma,4,11,Cosine 5-NN,benign keratosis-like lesion,0.3870967741935484
+derma,4,11,Cosine 5-NN,dermatofibroma,0.06818181818181818
+derma,4,11,Cosine 5-NN,melanoma,0.16374269005847952
+derma,4,11,Cosine 5-NN,melanocytic nevus,0.47687224669603523
+derma,4,11,Cosine 5-NN,vascular lesion,0.42857142857142855
+derma,4,11,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.4883720930232558
+derma,4,11,Ridge classifier,basal cell carcinoma,0.1935483870967742
+derma,4,11,Ridge classifier,benign keratosis-like lesion,0.25806451612903225
+derma,4,11,Ridge classifier,dermatofibroma,0.3181818181818182
+derma,4,11,Ridge classifier,melanoma,0.21637426900584794
+derma,4,11,Ridge classifier,melanocytic nevus,0.5539647577092511
+derma,4,11,Ridge classifier,vascular lesion,0.6285714285714286
+derma,4,11,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.3953488372093023
+derma,4,11,Linear SVM,basal cell carcinoma,0.23655913978494625
+derma,4,11,Linear SVM,benign keratosis-like lesion,0.28110599078341014
+derma,4,11,Linear SVM,dermatofibroma,0.20454545454545456
+derma,4,11,Linear SVM,melanoma,0.29239766081871343
+derma,4,11,Linear SVM,melanocytic nevus,0.5583700440528634
+derma,4,11,Linear SVM,vascular lesion,0.6571428571428571
+derma,4,11,Agent global,actinic keratosis or intraepithelial carcinoma,0.4883720930232558
+derma,4,11,Agent global,basal cell carcinoma,0.1827956989247312
+derma,4,11,Agent global,benign keratosis-like lesion,0.2903225806451613
+derma,4,11,Agent global,dermatofibroma,0.20454545454545456
+derma,4,11,Agent global,melanoma,0.2982456140350877
+derma,4,11,Agent global,melanocytic nevus,0.5616740088105727
+derma,4,11,Agent global,vascular lesion,0.5428571428571428
+derma,4,11,Agent paired,actinic keratosis or intraepithelial carcinoma,0.4883720930232558
+derma,4,11,Agent paired,basal cell carcinoma,0.1935483870967742
+derma,4,11,Agent paired,benign keratosis-like lesion,0.271889400921659
+derma,4,11,Agent paired,dermatofibroma,0.18181818181818182
+derma,4,11,Agent paired,melanoma,0.30409356725146197
+derma,4,11,Agent paired,melanocytic nevus,0.5671806167400881
+derma,4,11,Agent paired,vascular lesion,0.5428571428571428
+derma,4,11,Always global,actinic keratosis or intraepithelial carcinoma,0.5813953488372093
+derma,4,11,Always global,basal cell carcinoma,0.1935483870967742
+derma,4,11,Always global,benign keratosis-like lesion,0.2995391705069124
+derma,4,11,Always global,dermatofibroma,0.20454545454545456
+derma,4,11,Always global,melanoma,0.28654970760233917
+derma,4,11,Always global,melanocytic nevus,0.5484581497797357
+derma,4,11,Always global,vascular lesion,0.5142857142857142
+derma,4,11,Always paired,actinic keratosis or intraepithelial carcinoma,0.4883720930232558
+derma,4,11,Always paired,basal cell carcinoma,0.1935483870967742
+derma,4,11,Always paired,benign keratosis-like lesion,0.271889400921659
+derma,4,11,Always paired,dermatofibroma,0.18181818181818182
+derma,4,11,Always paired,melanoma,0.30409356725146197
+derma,4,11,Always paired,melanocytic nevus,0.566079295154185
+derma,4,11,Always paired,vascular lesion,0.5428571428571428
+derma,4,11,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+derma,4,11,Random gate paired,basal cell carcinoma,0.1935483870967742
+derma,4,11,Random gate paired,benign keratosis-like lesion,0.271889400921659
+derma,4,11,Random gate paired,dermatofibroma,0.20454545454545456
+derma,4,11,Random gate paired,melanoma,0.30994152046783624
+derma,4,11,Random gate paired,melanocytic nevus,0.5671806167400881
+derma,4,11,Random gate paired,vascular lesion,0.5428571428571428
+derma,4,22,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,4,22,ImageNet ResNet-18 linear,basal cell carcinoma,0.16129032258064516
+derma,4,22,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.35023041474654376
+derma,4,22,ImageNet ResNet-18 linear,dermatofibroma,0.25
+derma,4,22,ImageNet ResNet-18 linear,melanoma,0.0935672514619883
+derma,4,22,ImageNet ResNet-18 linear,melanocytic nevus,0.2301762114537445
+derma,4,22,ImageNet ResNet-18 linear,vascular lesion,0.3142857142857143
+derma,4,22,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,4,22,Nearest prototype,basal cell carcinoma,0.22580645161290322
+derma,4,22,Nearest prototype,benign keratosis-like lesion,0.391705069124424
+derma,4,22,Nearest prototype,dermatofibroma,0.13636363636363635
+derma,4,22,Nearest prototype,melanoma,0.12280701754385964
+derma,4,22,Nearest prototype,melanocytic nevus,0.2026431718061674
+derma,4,22,Nearest prototype,vascular lesion,0.2571428571428571
+derma,4,22,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,4,22,Cosine 5-NN,basal cell carcinoma,0.12903225806451613
+derma,4,22,Cosine 5-NN,benign keratosis-like lesion,0.3087557603686636
+derma,4,22,Cosine 5-NN,dermatofibroma,0.1590909090909091
+derma,4,22,Cosine 5-NN,melanoma,0.23976608187134502
+derma,4,22,Cosine 5-NN,melanocytic nevus,0.13766519823788545
+derma,4,22,Cosine 5-NN,vascular lesion,0.37142857142857144
+derma,4,22,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.7209302325581395
+derma,4,22,Ridge classifier,basal cell carcinoma,0.08602150537634409
+derma,4,22,Ridge classifier,benign keratosis-like lesion,0.3271889400921659
+derma,4,22,Ridge classifier,dermatofibroma,0.25
+derma,4,22,Ridge classifier,melanoma,0.14619883040935672
+derma,4,22,Ridge classifier,melanocytic nevus,0.27312775330396477
+derma,4,22,Ridge classifier,vascular lesion,0.2857142857142857
+derma,4,22,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,4,22,Linear SVM,basal cell carcinoma,0.07526881720430108
+derma,4,22,Linear SVM,benign keratosis-like lesion,0.3686635944700461
+derma,4,22,Linear SVM,dermatofibroma,0.25
+derma,4,22,Linear SVM,melanoma,0.05847953216374269
+derma,4,22,Linear SVM,melanocytic nevus,0.1883259911894273
+derma,4,22,Linear SVM,vascular lesion,0.34285714285714286
+derma,4,22,Agent global,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,4,22,Agent global,basal cell carcinoma,0.15053763440860216
+derma,4,22,Agent global,benign keratosis-like lesion,0.35023041474654376
+derma,4,22,Agent global,dermatofibroma,0.25
+derma,4,22,Agent global,melanoma,0.09941520467836257
+derma,4,22,Agent global,melanocytic nevus,0.23127753303964757
+derma,4,22,Agent global,vascular lesion,0.3142857142857143
+derma,4,22,Agent paired,actinic keratosis or intraepithelial carcinoma,0.6744186046511628
+derma,4,22,Agent paired,basal cell carcinoma,0.15053763440860216
+derma,4,22,Agent paired,benign keratosis-like lesion,0.35023041474654376
+derma,4,22,Agent paired,dermatofibroma,0.25
+derma,4,22,Agent paired,melanoma,0.14619883040935672
+derma,4,22,Agent paired,melanocytic nevus,0.21916299559471367
+derma,4,22,Agent paired,vascular lesion,0.3142857142857143
+derma,4,22,Always global,actinic keratosis or intraepithelial carcinoma,0.6744186046511628
+derma,4,22,Always global,basal cell carcinoma,0.15053763440860216
+derma,4,22,Always global,benign keratosis-like lesion,0.3456221198156682
+derma,4,22,Always global,dermatofibroma,0.25
+derma,4,22,Always global,melanoma,0.09941520467836257
+derma,4,22,Always global,melanocytic nevus,0.23127753303964757
+derma,4,22,Always global,vascular lesion,0.3142857142857143
+derma,4,22,Always paired,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,4,22,Always paired,basal cell carcinoma,0.15053763440860216
+derma,4,22,Always paired,benign keratosis-like lesion,0.3271889400921659
+derma,4,22,Always paired,dermatofibroma,0.20454545454545456
+derma,4,22,Always paired,melanoma,0.16374269005847952
+derma,4,22,Always paired,melanocytic nevus,0.1949339207048458
+derma,4,22,Always paired,vascular lesion,0.3142857142857143
+derma,4,22,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,4,22,Random gate paired,basal cell carcinoma,0.13978494623655913
+derma,4,22,Random gate paired,benign keratosis-like lesion,0.34101382488479265
+derma,4,22,Random gate paired,dermatofibroma,0.25
+derma,4,22,Random gate paired,melanoma,0.1111111111111111
+derma,4,22,Random gate paired,melanocytic nevus,0.21916299559471367
+derma,4,22,Random gate paired,vascular lesion,0.3142857142857143
+derma,4,33,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.27906976744186046
+derma,4,33,ImageNet ResNet-18 linear,basal cell carcinoma,0.3225806451612903
+derma,4,33,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.2764976958525346
+derma,4,33,ImageNet ResNet-18 linear,dermatofibroma,0.3181818181818182
+derma,4,33,ImageNet ResNet-18 linear,melanoma,0.28654970760233917
+derma,4,33,ImageNet ResNet-18 linear,melanocytic nevus,0.29625550660792954
+derma,4,33,ImageNet ResNet-18 linear,vascular lesion,0.5142857142857142
+derma,4,33,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+derma,4,33,Nearest prototype,basal cell carcinoma,0.24731182795698925
+derma,4,33,Nearest prototype,benign keratosis-like lesion,0.2995391705069124
+derma,4,33,Nearest prototype,dermatofibroma,0.36363636363636365
+derma,4,33,Nearest prototype,melanoma,0.40350877192982454
+derma,4,33,Nearest prototype,melanocytic nevus,0.2852422907488987
+derma,4,33,Nearest prototype,vascular lesion,0.45714285714285713
+derma,4,33,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.2558139534883721
+derma,4,33,Cosine 5-NN,basal cell carcinoma,0.0967741935483871
+derma,4,33,Cosine 5-NN,benign keratosis-like lesion,0.22119815668202766
+derma,4,33,Cosine 5-NN,dermatofibroma,0.5681818181818182
+derma,4,33,Cosine 5-NN,melanoma,0.2807017543859649
+derma,4,33,Cosine 5-NN,melanocytic nevus,0.20154185022026433
+derma,4,33,Cosine 5-NN,vascular lesion,0.45714285714285713
+derma,4,33,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.27906976744186046
+derma,4,33,Ridge classifier,basal cell carcinoma,0.3655913978494624
+derma,4,33,Ridge classifier,benign keratosis-like lesion,0.25806451612903225
+derma,4,33,Ridge classifier,dermatofibroma,0.36363636363636365
+derma,4,33,Ridge classifier,melanoma,0.26900584795321636
+derma,4,33,Ridge classifier,melanocytic nevus,0.2720264317180617
+derma,4,33,Ridge classifier,vascular lesion,0.5428571428571428
+derma,4,33,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.27906976744186046
+derma,4,33,Linear SVM,basal cell carcinoma,0.3763440860215054
+derma,4,33,Linear SVM,benign keratosis-like lesion,0.23963133640552994
+derma,4,33,Linear SVM,dermatofibroma,0.3409090909090909
+derma,4,33,Linear SVM,melanoma,0.29239766081871343
+derma,4,33,Linear SVM,melanocytic nevus,0.2610132158590308
+derma,4,33,Linear SVM,vascular lesion,0.6285714285714286
+derma,4,33,Agent global,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+derma,4,33,Agent global,basal cell carcinoma,0.3010752688172043
+derma,4,33,Agent global,benign keratosis-like lesion,0.271889400921659
+derma,4,33,Agent global,dermatofibroma,0.36363636363636365
+derma,4,33,Agent global,melanoma,0.28654970760233917
+derma,4,33,Agent global,melanocytic nevus,0.29845814977973567
+derma,4,33,Agent global,vascular lesion,0.5142857142857142
+derma,4,33,Agent paired,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+derma,4,33,Agent paired,basal cell carcinoma,0.3118279569892473
+derma,4,33,Agent paired,benign keratosis-like lesion,0.2764976958525346
+derma,4,33,Agent paired,dermatofibroma,0.38636363636363635
+derma,4,33,Agent paired,melanoma,0.2807017543859649
+derma,4,33,Agent paired,melanocytic nevus,0.29405286343612336
+derma,4,33,Agent paired,vascular lesion,0.5142857142857142
+derma,4,33,Always global,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+derma,4,33,Always global,basal cell carcinoma,0.25806451612903225
+derma,4,33,Always global,benign keratosis-like lesion,0.25806451612903225
+derma,4,33,Always global,dermatofibroma,0.4090909090909091
+derma,4,33,Always global,melanoma,0.27485380116959063
+derma,4,33,Always global,melanocytic nevus,0.2973568281938326
+derma,4,33,Always global,vascular lesion,0.5142857142857142
+derma,4,33,Always paired,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+derma,4,33,Always paired,basal cell carcinoma,0.26881720430107525
+derma,4,33,Always paired,benign keratosis-like lesion,0.28110599078341014
+derma,4,33,Always paired,dermatofibroma,0.4318181818181818
+derma,4,33,Always paired,melanoma,0.27485380116959063
+derma,4,33,Always paired,melanocytic nevus,0.2841409691629956
+derma,4,33,Always paired,vascular lesion,0.5142857142857142
+derma,4,33,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.27906976744186046
+derma,4,33,Random gate paired,basal cell carcinoma,0.3010752688172043
+derma,4,33,Random gate paired,benign keratosis-like lesion,0.271889400921659
+derma,4,33,Random gate paired,dermatofibroma,0.3409090909090909
+derma,4,33,Random gate paired,melanoma,0.27485380116959063
+derma,4,33,Random gate paired,melanocytic nevus,0.29845814977973567
+derma,4,33,Random gate paired,vascular lesion,0.5142857142857142
+derma,4,44,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.18604651162790697
+derma,4,44,ImageNet ResNet-18 linear,basal cell carcinoma,0.17204301075268819
+derma,4,44,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.3317972350230415
+derma,4,44,ImageNet ResNet-18 linear,dermatofibroma,0.29545454545454547
+derma,4,44,ImageNet ResNet-18 linear,melanoma,0.45614035087719296
+derma,4,44,ImageNet ResNet-18 linear,melanocytic nevus,0.32929515418502203
+derma,4,44,ImageNet ResNet-18 linear,vascular lesion,0.6857142857142857
+derma,4,44,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.18604651162790697
+derma,4,44,Nearest prototype,basal cell carcinoma,0.16129032258064516
+derma,4,44,Nearest prototype,benign keratosis-like lesion,0.2995391705069124
+derma,4,44,Nearest prototype,dermatofibroma,0.2727272727272727
+derma,4,44,Nearest prototype,melanoma,0.543859649122807
+derma,4,44,Nearest prototype,melanocytic nevus,0.3645374449339207
+derma,4,44,Nearest prototype,vascular lesion,0.5142857142857142
+derma,4,44,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.37209302325581395
+derma,4,44,Cosine 5-NN,basal cell carcinoma,0.13978494623655913
+derma,4,44,Cosine 5-NN,benign keratosis-like lesion,0.30414746543778803
+derma,4,44,Cosine 5-NN,dermatofibroma,0.3181818181818182
+derma,4,44,Cosine 5-NN,melanoma,0.45614035087719296
+derma,4,44,Cosine 5-NN,melanocytic nevus,0.45484581497797355
+derma,4,44,Cosine 5-NN,vascular lesion,0.2571428571428571
+derma,4,44,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+derma,4,44,Ridge classifier,basal cell carcinoma,0.17204301075268819
+derma,4,44,Ridge classifier,benign keratosis-like lesion,0.3456221198156682
+derma,4,44,Ridge classifier,dermatofibroma,0.38636363636363635
+derma,4,44,Ridge classifier,melanoma,0.3391812865497076
+derma,4,44,Ridge classifier,melanocytic nevus,0.31167400881057267
+derma,4,44,Ridge classifier,vascular lesion,0.6857142857142857
+derma,4,44,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.11627906976744186
+derma,4,44,Linear SVM,basal cell carcinoma,0.17204301075268819
+derma,4,44,Linear SVM,benign keratosis-like lesion,0.3640552995391705
+derma,4,44,Linear SVM,dermatofibroma,0.3409090909090909
+derma,4,44,Linear SVM,melanoma,0.3742690058479532
+derma,4,44,Linear SVM,melanocytic nevus,0.3458149779735683
+derma,4,44,Linear SVM,vascular lesion,0.6857142857142857
+derma,4,44,Agent global,actinic keratosis or intraepithelial carcinoma,0.18604651162790697
+derma,4,44,Agent global,basal cell carcinoma,0.16129032258064516
+derma,4,44,Agent global,benign keratosis-like lesion,0.3225806451612903
+derma,4,44,Agent global,dermatofibroma,0.29545454545454547
+derma,4,44,Agent global,melanoma,0.4444444444444444
+derma,4,44,Agent global,melanocytic nevus,0.38215859030837
+derma,4,44,Agent global,vascular lesion,0.6
+derma,4,44,Agent paired,actinic keratosis or intraepithelial carcinoma,0.18604651162790697
+derma,4,44,Agent paired,basal cell carcinoma,0.15053763440860216
+derma,4,44,Agent paired,benign keratosis-like lesion,0.3087557603686636
+derma,4,44,Agent paired,dermatofibroma,0.3181818181818182
+derma,4,44,Agent paired,melanoma,0.47953216374269003
+derma,4,44,Agent paired,melanocytic nevus,0.3898678414096916
+derma,4,44,Agent paired,vascular lesion,0.6
+derma,4,44,Always global,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+derma,4,44,Always global,basal cell carcinoma,0.1827956989247312
+derma,4,44,Always global,benign keratosis-like lesion,0.3271889400921659
+derma,4,44,Always global,dermatofibroma,0.29545454545454547
+derma,4,44,Always global,melanoma,0.43859649122807015
+derma,4,44,Always global,melanocytic nevus,0.43722466960352424
+derma,4,44,Always global,vascular lesion,0.34285714285714286
+derma,4,44,Always paired,actinic keratosis or intraepithelial carcinoma,0.3488372093023256
+derma,4,44,Always paired,basal cell carcinoma,0.13978494623655913
+derma,4,44,Always paired,benign keratosis-like lesion,0.3225806451612903
+derma,4,44,Always paired,dermatofibroma,0.29545454545454547
+derma,4,44,Always paired,melanoma,0.49122807017543857
+derma,4,44,Always paired,melanocytic nevus,0.4592511013215859
+derma,4,44,Always paired,vascular lesion,0.37142857142857144
+derma,4,44,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.18604651162790697
+derma,4,44,Random gate paired,basal cell carcinoma,0.16129032258064516
+derma,4,44,Random gate paired,benign keratosis-like lesion,0.3225806451612903
+derma,4,44,Random gate paired,dermatofibroma,0.29545454545454547
+derma,4,44,Random gate paired,melanoma,0.47953216374269003
+derma,4,44,Random gate paired,melanocytic nevus,0.3656387665198238
+derma,4,44,Random gate paired,vascular lesion,0.6
+derma,4,55,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.20930232558139536
+derma,4,55,ImageNet ResNet-18 linear,basal cell carcinoma,0.17204301075268819
+derma,4,55,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.23963133640552994
+derma,4,55,ImageNet ResNet-18 linear,dermatofibroma,0.25
+derma,4,55,ImageNet ResNet-18 linear,melanoma,0.2046783625730994
+derma,4,55,ImageNet ResNet-18 linear,melanocytic nevus,0.5374449339207048
+derma,4,55,ImageNet ResNet-18 linear,vascular lesion,0.5714285714285714
+derma,4,55,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.32558139534883723
+derma,4,55,Nearest prototype,basal cell carcinoma,0.17204301075268819
+derma,4,55,Nearest prototype,benign keratosis-like lesion,0.20276497695852536
+derma,4,55,Nearest prototype,dermatofibroma,0.29545454545454547
+derma,4,55,Nearest prototype,melanoma,0.2573099415204678
+derma,4,55,Nearest prototype,melanocytic nevus,0.526431718061674
+derma,4,55,Nearest prototype,vascular lesion,0.5428571428571428
+derma,4,55,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+derma,4,55,Cosine 5-NN,basal cell carcinoma,0.21505376344086022
+derma,4,55,Cosine 5-NN,benign keratosis-like lesion,0.08294930875576037
+derma,4,55,Cosine 5-NN,dermatofibroma,0.1590909090909091
+derma,4,55,Cosine 5-NN,melanoma,0.11695906432748537
+derma,4,55,Cosine 5-NN,melanocytic nevus,0.6167400881057269
+derma,4,55,Cosine 5-NN,vascular lesion,0.2
+derma,4,55,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+derma,4,55,Ridge classifier,basal cell carcinoma,0.17204301075268819
+derma,4,55,Ridge classifier,benign keratosis-like lesion,0.22119815668202766
+derma,4,55,Ridge classifier,dermatofibroma,0.22727272727272727
+derma,4,55,Ridge classifier,melanoma,0.18128654970760233
+derma,4,55,Ridge classifier,melanocytic nevus,0.5462555066079295
+derma,4,55,Ridge classifier,vascular lesion,0.5428571428571428
+derma,4,55,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.20930232558139536
+derma,4,55,Linear SVM,basal cell carcinoma,0.17204301075268819
+derma,4,55,Linear SVM,benign keratosis-like lesion,0.1889400921658986
+derma,4,55,Linear SVM,dermatofibroma,0.1590909090909091
+derma,4,55,Linear SVM,melanoma,0.1871345029239766
+derma,4,55,Linear SVM,melanocytic nevus,0.5627753303964758
+derma,4,55,Linear SVM,vascular lesion,0.5714285714285714
+derma,4,55,Agent global,actinic keratosis or intraepithelial carcinoma,0.23255813953488372
+derma,4,55,Agent global,basal cell carcinoma,0.1827956989247312
+derma,4,55,Agent global,benign keratosis-like lesion,0.22580645161290322
+derma,4,55,Agent global,dermatofibroma,0.25
+derma,4,55,Agent global,melanoma,0.21052631578947367
+derma,4,55,Agent global,melanocytic nevus,0.552863436123348
+derma,4,55,Agent global,vascular lesion,0.5714285714285714
+derma,4,55,Agent paired,actinic keratosis or intraepithelial carcinoma,0.23255813953488372
+derma,4,55,Agent paired,basal cell carcinoma,0.1827956989247312
+derma,4,55,Agent paired,benign keratosis-like lesion,0.20276497695852536
+derma,4,55,Agent paired,dermatofibroma,0.22727272727272727
+derma,4,55,Agent paired,melanoma,0.19883040935672514
+derma,4,55,Agent paired,melanocytic nevus,0.5506607929515418
+derma,4,55,Agent paired,vascular lesion,0.5714285714285714
+derma,4,55,Always global,actinic keratosis or intraepithelial carcinoma,0.23255813953488372
+derma,4,55,Always global,basal cell carcinoma,0.17204301075268819
+derma,4,55,Always global,benign keratosis-like lesion,0.22119815668202766
+derma,4,55,Always global,dermatofibroma,0.25
+derma,4,55,Always global,melanoma,0.21052631578947367
+derma,4,55,Always global,melanocytic nevus,0.5825991189427313
+derma,4,55,Always global,vascular lesion,0.5428571428571428
+derma,4,55,Always paired,actinic keratosis or intraepithelial carcinoma,0.20930232558139536
+derma,4,55,Always paired,basal cell carcinoma,0.1827956989247312
+derma,4,55,Always paired,benign keratosis-like lesion,0.20276497695852536
+derma,4,55,Always paired,dermatofibroma,0.22727272727272727
+derma,4,55,Always paired,melanoma,0.19298245614035087
+derma,4,55,Always paired,melanocytic nevus,0.5583700440528634
+derma,4,55,Always paired,vascular lesion,0.5428571428571428
+derma,4,55,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.20930232558139536
+derma,4,55,Random gate paired,basal cell carcinoma,0.17204301075268819
+derma,4,55,Random gate paired,benign keratosis-like lesion,0.2304147465437788
+derma,4,55,Random gate paired,dermatofibroma,0.25
+derma,4,55,Random gate paired,melanoma,0.19883040935672514
+derma,4,55,Random gate paired,melanocytic nevus,0.538546255506608
+derma,4,55,Random gate paired,vascular lesion,0.5714285714285714
+derma,8,11,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,8,11,ImageNet ResNet-18 linear,basal cell carcinoma,0.2903225806451613
+derma,8,11,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.2626728110599078
+derma,8,11,ImageNet ResNet-18 linear,dermatofibroma,0.38636363636363635
+derma,8,11,ImageNet ResNet-18 linear,melanoma,0.52046783625731
+derma,8,11,ImageNet ResNet-18 linear,melanocytic nevus,0.45374449339207046
+derma,8,11,ImageNet ResNet-18 linear,vascular lesion,0.7142857142857143
+derma,8,11,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,8,11,Nearest prototype,basal cell carcinoma,0.23655913978494625
+derma,8,11,Nearest prototype,benign keratosis-like lesion,0.1889400921658986
+derma,8,11,Nearest prototype,dermatofibroma,0.25
+derma,8,11,Nearest prototype,melanoma,0.6081871345029239
+derma,8,11,Nearest prototype,melanocytic nevus,0.42070484581497797
+derma,8,11,Nearest prototype,vascular lesion,0.5428571428571428
+derma,8,11,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.7674418604651163
+derma,8,11,Cosine 5-NN,basal cell carcinoma,0.15053763440860216
+derma,8,11,Cosine 5-NN,benign keratosis-like lesion,0.22580645161290322
+derma,8,11,Cosine 5-NN,dermatofibroma,0.22727272727272727
+derma,8,11,Cosine 5-NN,melanoma,0.23976608187134502
+derma,8,11,Cosine 5-NN,melanocytic nevus,0.4713656387665198
+derma,8,11,Cosine 5-NN,vascular lesion,0.4857142857142857
+derma,8,11,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.5348837209302325
+derma,8,11,Ridge classifier,basal cell carcinoma,0.3333333333333333
+derma,8,11,Ridge classifier,benign keratosis-like lesion,0.2903225806451613
+derma,8,11,Ridge classifier,dermatofibroma,0.38636363636363635
+derma,8,11,Ridge classifier,melanoma,0.47368421052631576
+derma,8,11,Ridge classifier,melanocytic nevus,0.43832599118942733
+derma,8,11,Ridge classifier,vascular lesion,0.6285714285714286
+derma,8,11,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,8,11,Linear SVM,basal cell carcinoma,0.24731182795698925
+derma,8,11,Linear SVM,benign keratosis-like lesion,0.21658986175115208
+derma,8,11,Linear SVM,dermatofibroma,0.3409090909090909
+derma,8,11,Linear SVM,melanoma,0.5789473684210527
+derma,8,11,Linear SVM,melanocytic nevus,0.381057268722467
+derma,8,11,Linear SVM,vascular lesion,0.7142857142857143
+derma,8,11,Agent global,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,8,11,Agent global,basal cell carcinoma,0.20430107526881722
+derma,8,11,Agent global,benign keratosis-like lesion,0.2534562211981567
+derma,8,11,Agent global,dermatofibroma,0.38636363636363635
+derma,8,11,Agent global,melanoma,0.5146198830409356
+derma,8,11,Agent global,melanocytic nevus,0.4724669603524229
+derma,8,11,Agent global,vascular lesion,0.6285714285714286
+derma,8,11,Agent paired,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,8,11,Agent paired,basal cell carcinoma,0.26881720430107525
+derma,8,11,Agent paired,benign keratosis-like lesion,0.2672811059907834
+derma,8,11,Agent paired,dermatofibroma,0.38636363636363635
+derma,8,11,Agent paired,melanoma,0.49122807017543857
+derma,8,11,Agent paired,melanocytic nevus,0.4647577092511013
+derma,8,11,Agent paired,vascular lesion,0.6285714285714286
+derma,8,11,Always global,actinic keratosis or intraepithelial carcinoma,0.5813953488372093
+derma,8,11,Always global,basal cell carcinoma,0.1827956989247312
+derma,8,11,Always global,benign keratosis-like lesion,0.25806451612903225
+derma,8,11,Always global,dermatofibroma,0.29545454545454547
+derma,8,11,Always global,melanoma,0.2982456140350877
+derma,8,11,Always global,melanocytic nevus,0.4944933920704846
+derma,8,11,Always global,vascular lesion,0.5142857142857142
+derma,8,11,Always paired,actinic keratosis or intraepithelial carcinoma,0.5813953488372093
+derma,8,11,Always paired,basal cell carcinoma,0.24731182795698925
+derma,8,11,Always paired,benign keratosis-like lesion,0.2903225806451613
+derma,8,11,Always paired,dermatofibroma,0.36363636363636365
+derma,8,11,Always paired,melanoma,0.43859649122807015
+derma,8,11,Always paired,melanocytic nevus,0.4856828193832599
+derma,8,11,Always paired,vascular lesion,0.6
+derma,8,11,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,8,11,Random gate paired,basal cell carcinoma,0.25806451612903225
+derma,8,11,Random gate paired,benign keratosis-like lesion,0.271889400921659
+derma,8,11,Random gate paired,dermatofibroma,0.38636363636363635
+derma,8,11,Random gate paired,melanoma,0.49707602339181284
+derma,8,11,Random gate paired,melanocytic nevus,0.4647577092511013
+derma,8,11,Random gate paired,vascular lesion,0.6857142857142857
+derma,8,22,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.7906976744186046
+derma,8,22,ImageNet ResNet-18 linear,basal cell carcinoma,0.13978494623655913
+derma,8,22,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.1935483870967742
+derma,8,22,ImageNet ResNet-18 linear,dermatofibroma,0.20454545454545456
+derma,8,22,ImageNet ResNet-18 linear,melanoma,0.49122807017543857
+derma,8,22,ImageNet ResNet-18 linear,melanocytic nevus,0.41409691629955947
+derma,8,22,ImageNet ResNet-18 linear,vascular lesion,0.4
+derma,8,22,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.7674418604651163
+derma,8,22,Nearest prototype,basal cell carcinoma,0.10752688172043011
+derma,8,22,Nearest prototype,benign keratosis-like lesion,0.22580645161290322
+derma,8,22,Nearest prototype,dermatofibroma,0.1590909090909091
+derma,8,22,Nearest prototype,melanoma,0.47953216374269003
+derma,8,22,Nearest prototype,melanocytic nevus,0.4063876651982379
+derma,8,22,Nearest prototype,vascular lesion,0.2857142857142857
+derma,8,22,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.6976744186046512
+derma,8,22,Cosine 5-NN,basal cell carcinoma,0.07526881720430108
+derma,8,22,Cosine 5-NN,benign keratosis-like lesion,0.1889400921658986
+derma,8,22,Cosine 5-NN,dermatofibroma,0.11363636363636363
+derma,8,22,Cosine 5-NN,melanoma,0.5087719298245614
+derma,8,22,Cosine 5-NN,melanocytic nevus,0.3997797356828194
+derma,8,22,Cosine 5-NN,vascular lesion,0.2571428571428571
+derma,8,22,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,8,22,Ridge classifier,basal cell carcinoma,0.1935483870967742
+derma,8,22,Ridge classifier,benign keratosis-like lesion,0.17050691244239632
+derma,8,22,Ridge classifier,dermatofibroma,0.2727272727272727
+derma,8,22,Ridge classifier,melanoma,0.47953216374269003
+derma,8,22,Ridge classifier,melanocytic nevus,0.43171806167400884
+derma,8,22,Ridge classifier,vascular lesion,0.4
+derma,8,22,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.813953488372093
+derma,8,22,Linear SVM,basal cell carcinoma,0.16129032258064516
+derma,8,22,Linear SVM,benign keratosis-like lesion,0.15668202764976957
+derma,8,22,Linear SVM,dermatofibroma,0.20454545454545456
+derma,8,22,Linear SVM,melanoma,0.4853801169590643
+derma,8,22,Linear SVM,melanocytic nevus,0.3909691629955947
+derma,8,22,Linear SVM,vascular lesion,0.5428571428571428
+derma,8,22,Agent global,actinic keratosis or intraepithelial carcinoma,0.813953488372093
+derma,8,22,Agent global,basal cell carcinoma,0.12903225806451613
+derma,8,22,Agent global,benign keratosis-like lesion,0.2073732718894009
+derma,8,22,Agent global,dermatofibroma,0.20454545454545456
+derma,8,22,Agent global,melanoma,0.49122807017543857
+derma,8,22,Agent global,melanocytic nevus,0.4185022026431718
+derma,8,22,Agent global,vascular lesion,0.37142857142857144
+derma,8,22,Agent paired,actinic keratosis or intraepithelial carcinoma,0.7906976744186046
+derma,8,22,Agent paired,basal cell carcinoma,0.12903225806451613
+derma,8,22,Agent paired,benign keratosis-like lesion,0.22119815668202766
+derma,8,22,Agent paired,dermatofibroma,0.18181818181818182
+derma,8,22,Agent paired,melanoma,0.49122807017543857
+derma,8,22,Agent paired,melanocytic nevus,0.41629955947136565
+derma,8,22,Agent paired,vascular lesion,0.37142857142857144
+derma,8,22,Always global,actinic keratosis or intraepithelial carcinoma,0.813953488372093
+derma,8,22,Always global,basal cell carcinoma,0.12903225806451613
+derma,8,22,Always global,benign keratosis-like lesion,0.2119815668202765
+derma,8,22,Always global,dermatofibroma,0.18181818181818182
+derma,8,22,Always global,melanoma,0.5029239766081871
+derma,8,22,Always global,melanocytic nevus,0.4251101321585903
+derma,8,22,Always global,vascular lesion,0.3142857142857143
+derma,8,22,Always paired,actinic keratosis or intraepithelial carcinoma,0.7906976744186046
+derma,8,22,Always paired,basal cell carcinoma,0.11827956989247312
+derma,8,22,Always paired,benign keratosis-like lesion,0.22580645161290322
+derma,8,22,Always paired,dermatofibroma,0.18181818181818182
+derma,8,22,Always paired,melanoma,0.49707602339181284
+derma,8,22,Always paired,melanocytic nevus,0.4196035242290749
+derma,8,22,Always paired,vascular lesion,0.37142857142857144
+derma,8,22,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.7906976744186046
+derma,8,22,Random gate paired,basal cell carcinoma,0.13978494623655913
+derma,8,22,Random gate paired,benign keratosis-like lesion,0.19815668202764977
+derma,8,22,Random gate paired,dermatofibroma,0.18181818181818182
+derma,8,22,Random gate paired,melanoma,0.49707602339181284
+derma,8,22,Random gate paired,melanocytic nevus,0.4129955947136564
+derma,8,22,Random gate paired,vascular lesion,0.4
+derma,8,33,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,8,33,ImageNet ResNet-18 linear,basal cell carcinoma,0.3010752688172043
+derma,8,33,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.2626728110599078
+derma,8,33,ImageNet ResNet-18 linear,dermatofibroma,0.2727272727272727
+derma,8,33,ImageNet ResNet-18 linear,melanoma,0.4093567251461988
+derma,8,33,ImageNet ResNet-18 linear,melanocytic nevus,0.3656387665198238
+derma,8,33,ImageNet ResNet-18 linear,vascular lesion,0.4
+derma,8,33,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.813953488372093
+derma,8,33,Nearest prototype,basal cell carcinoma,0.26881720430107525
+derma,8,33,Nearest prototype,benign keratosis-like lesion,0.1935483870967742
+derma,8,33,Nearest prototype,dermatofibroma,0.20454545454545456
+derma,8,33,Nearest prototype,melanoma,0.5555555555555556
+derma,8,33,Nearest prototype,melanocytic nevus,0.34801762114537443
+derma,8,33,Nearest prototype,vascular lesion,0.34285714285714286
+derma,8,33,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,8,33,Cosine 5-NN,basal cell carcinoma,0.16129032258064516
+derma,8,33,Cosine 5-NN,benign keratosis-like lesion,0.15668202764976957
+derma,8,33,Cosine 5-NN,dermatofibroma,0.2727272727272727
+derma,8,33,Cosine 5-NN,melanoma,0.38596491228070173
+derma,8,33,Cosine 5-NN,melanocytic nevus,0.2511013215859031
+derma,8,33,Cosine 5-NN,vascular lesion,0.42857142857142855
+derma,8,33,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,8,33,Ridge classifier,basal cell carcinoma,0.3655913978494624
+derma,8,33,Ridge classifier,benign keratosis-like lesion,0.25806451612903225
+derma,8,33,Ridge classifier,dermatofibroma,0.2727272727272727
+derma,8,33,Ridge classifier,melanoma,0.43859649122807015
+derma,8,33,Ridge classifier,melanocytic nevus,0.32819383259911894
+derma,8,33,Ridge classifier,vascular lesion,0.4
+derma,8,33,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,8,33,Linear SVM,basal cell carcinoma,0.3333333333333333
+derma,8,33,Linear SVM,benign keratosis-like lesion,0.21658986175115208
+derma,8,33,Linear SVM,dermatofibroma,0.25
+derma,8,33,Linear SVM,melanoma,0.5087719298245614
+derma,8,33,Linear SVM,melanocytic nevus,0.29295154185022027
+derma,8,33,Linear SVM,vascular lesion,0.5142857142857142
+derma,8,33,Agent global,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,8,33,Agent global,basal cell carcinoma,0.3010752688172043
+derma,8,33,Agent global,benign keratosis-like lesion,0.25806451612903225
+derma,8,33,Agent global,dermatofibroma,0.2727272727272727
+derma,8,33,Agent global,melanoma,0.4269005847953216
+derma,8,33,Agent global,melanocytic nevus,0.3601321585903084
+derma,8,33,Agent global,vascular lesion,0.4
+derma,8,33,Agent paired,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,8,33,Agent paired,basal cell carcinoma,0.3010752688172043
+derma,8,33,Agent paired,benign keratosis-like lesion,0.25806451612903225
+derma,8,33,Agent paired,dermatofibroma,0.2727272727272727
+derma,8,33,Agent paired,melanoma,0.4269005847953216
+derma,8,33,Agent paired,melanocytic nevus,0.3623348017621145
+derma,8,33,Agent paired,vascular lesion,0.4
+derma,8,33,Always global,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,8,33,Always global,basal cell carcinoma,0.27956989247311825
+derma,8,33,Always global,benign keratosis-like lesion,0.2488479262672811
+derma,8,33,Always global,dermatofibroma,0.2727272727272727
+derma,8,33,Always global,melanoma,0.42105263157894735
+derma,8,33,Always global,melanocytic nevus,0.3513215859030837
+derma,8,33,Always global,vascular lesion,0.4
+derma,8,33,Always paired,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,8,33,Always paired,basal cell carcinoma,0.2903225806451613
+derma,8,33,Always paired,benign keratosis-like lesion,0.25806451612903225
+derma,8,33,Always paired,dermatofibroma,0.2727272727272727
+derma,8,33,Always paired,melanoma,0.42105263157894735
+derma,8,33,Always paired,melanocytic nevus,0.3568281938325991
+derma,8,33,Always paired,vascular lesion,0.42857142857142855
+derma,8,33,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,8,33,Random gate paired,basal cell carcinoma,0.3010752688172043
+derma,8,33,Random gate paired,benign keratosis-like lesion,0.2626728110599078
+derma,8,33,Random gate paired,dermatofibroma,0.2727272727272727
+derma,8,33,Random gate paired,melanoma,0.4152046783625731
+derma,8,33,Random gate paired,melanocytic nevus,0.3634361233480176
+derma,8,33,Random gate paired,vascular lesion,0.4
+derma,8,44,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+derma,8,44,ImageNet ResNet-18 linear,basal cell carcinoma,0.3225806451612903
+derma,8,44,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.34101382488479265
+derma,8,44,ImageNet ResNet-18 linear,dermatofibroma,0.29545454545454547
+derma,8,44,ImageNet ResNet-18 linear,melanoma,0.4502923976608187
+derma,8,44,ImageNet ResNet-18 linear,melanocytic nevus,0.3843612334801762
+derma,8,44,ImageNet ResNet-18 linear,vascular lesion,0.6571428571428571
+derma,8,44,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.27906976744186046
+derma,8,44,Nearest prototype,basal cell carcinoma,0.24731182795698925
+derma,8,44,Nearest prototype,benign keratosis-like lesion,0.2995391705069124
+derma,8,44,Nearest prototype,dermatofibroma,0.2727272727272727
+derma,8,44,Nearest prototype,melanoma,0.5380116959064327
+derma,8,44,Nearest prototype,melanocytic nevus,0.34140969162995594
+derma,8,44,Nearest prototype,vascular lesion,0.5714285714285714
+derma,8,44,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+derma,8,44,Cosine 5-NN,basal cell carcinoma,0.1935483870967742
+derma,8,44,Cosine 5-NN,benign keratosis-like lesion,0.3317972350230415
+derma,8,44,Cosine 5-NN,dermatofibroma,0.3409090909090909
+derma,8,44,Cosine 5-NN,melanoma,0.3216374269005848
+derma,8,44,Cosine 5-NN,melanocytic nevus,0.3931718061674009
+derma,8,44,Cosine 5-NN,vascular lesion,0.5428571428571428
+derma,8,44,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+derma,8,44,Ridge classifier,basal cell carcinoma,0.41935483870967744
+derma,8,44,Ridge classifier,benign keratosis-like lesion,0.34101382488479265
+derma,8,44,Ridge classifier,dermatofibroma,0.3409090909090909
+derma,8,44,Ridge classifier,melanoma,0.4269005847953216
+derma,8,44,Ridge classifier,melanocytic nevus,0.44052863436123346
+derma,8,44,Ridge classifier,vascular lesion,0.6857142857142857
+derma,8,44,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.11627906976744186
+derma,8,44,Linear SVM,basal cell carcinoma,0.46236559139784944
+derma,8,44,Linear SVM,benign keratosis-like lesion,0.37327188940092165
+derma,8,44,Linear SVM,dermatofibroma,0.3409090909090909
+derma,8,44,Linear SVM,melanoma,0.39766081871345027
+derma,8,44,Linear SVM,melanocytic nevus,0.39537444933920707
+derma,8,44,Linear SVM,vascular lesion,0.6857142857142857
+derma,8,44,Agent global,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+derma,8,44,Agent global,basal cell carcinoma,0.3225806451612903
+derma,8,44,Agent global,benign keratosis-like lesion,0.34101382488479265
+derma,8,44,Agent global,dermatofibroma,0.29545454545454547
+derma,8,44,Agent global,melanoma,0.45614035087719296
+derma,8,44,Agent global,melanocytic nevus,0.3843612334801762
+derma,8,44,Agent global,vascular lesion,0.6571428571428571
+derma,8,44,Agent paired,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+derma,8,44,Agent paired,basal cell carcinoma,0.3225806451612903
+derma,8,44,Agent paired,benign keratosis-like lesion,0.34101382488479265
+derma,8,44,Agent paired,dermatofibroma,0.29545454545454547
+derma,8,44,Agent paired,melanoma,0.43859649122807015
+derma,8,44,Agent paired,melanocytic nevus,0.3843612334801762
+derma,8,44,Agent paired,vascular lesion,0.6571428571428571
+derma,8,44,Always global,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+derma,8,44,Always global,basal cell carcinoma,0.3225806451612903
+derma,8,44,Always global,benign keratosis-like lesion,0.34101382488479265
+derma,8,44,Always global,dermatofibroma,0.29545454545454547
+derma,8,44,Always global,melanoma,0.45614035087719296
+derma,8,44,Always global,melanocytic nevus,0.3854625550660793
+derma,8,44,Always global,vascular lesion,0.6571428571428571
+derma,8,44,Always paired,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+derma,8,44,Always paired,basal cell carcinoma,0.3225806451612903
+derma,8,44,Always paired,benign keratosis-like lesion,0.34101382488479265
+derma,8,44,Always paired,dermatofibroma,0.29545454545454547
+derma,8,44,Always paired,melanoma,0.4444444444444444
+derma,8,44,Always paired,melanocytic nevus,0.3876651982378855
+derma,8,44,Always paired,vascular lesion,0.6285714285714286
+derma,8,44,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+derma,8,44,Random gate paired,basal cell carcinoma,0.3225806451612903
+derma,8,44,Random gate paired,benign keratosis-like lesion,0.34101382488479265
+derma,8,44,Random gate paired,dermatofibroma,0.29545454545454547
+derma,8,44,Random gate paired,melanoma,0.4444444444444444
+derma,8,44,Random gate paired,melanocytic nevus,0.3854625550660793
+derma,8,44,Random gate paired,vascular lesion,0.6285714285714286
+derma,8,55,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,8,55,ImageNet ResNet-18 linear,basal cell carcinoma,0.15053763440860216
+derma,8,55,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.2304147465437788
+derma,8,55,ImageNet ResNet-18 linear,dermatofibroma,0.3409090909090909
+derma,8,55,ImageNet ResNet-18 linear,melanoma,0.5380116959064327
+derma,8,55,ImageNet ResNet-18 linear,melanocytic nevus,0.3975770925110132
+derma,8,55,ImageNet ResNet-18 linear,vascular lesion,0.6285714285714286
+derma,8,55,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.6976744186046512
+derma,8,55,Nearest prototype,basal cell carcinoma,0.11827956989247312
+derma,8,55,Nearest prototype,benign keratosis-like lesion,0.22119815668202766
+derma,8,55,Nearest prototype,dermatofibroma,0.25
+derma,8,55,Nearest prototype,melanoma,0.5497076023391813
+derma,8,55,Nearest prototype,melanocytic nevus,0.3799559471365639
+derma,8,55,Nearest prototype,vascular lesion,0.5714285714285714
+derma,8,55,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.4418604651162791
+derma,8,55,Cosine 5-NN,basal cell carcinoma,0.21505376344086022
+derma,8,55,Cosine 5-NN,benign keratosis-like lesion,0.09216589861751152
+derma,8,55,Cosine 5-NN,dermatofibroma,0.3409090909090909
+derma,8,55,Cosine 5-NN,melanoma,0.2982456140350877
+derma,8,55,Cosine 5-NN,melanocytic nevus,0.539647577092511
+derma,8,55,Cosine 5-NN,vascular lesion,0.42857142857142855
+derma,8,55,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.7209302325581395
+derma,8,55,Ridge classifier,basal cell carcinoma,0.12903225806451613
+derma,8,55,Ridge classifier,benign keratosis-like lesion,0.25806451612903225
+derma,8,55,Ridge classifier,dermatofibroma,0.38636363636363635
+derma,8,55,Ridge classifier,melanoma,0.4619883040935672
+derma,8,55,Ridge classifier,melanocytic nevus,0.44493392070484583
+derma,8,55,Ridge classifier,vascular lesion,0.6285714285714286
+derma,8,55,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.7209302325581395
+derma,8,55,Linear SVM,basal cell carcinoma,0.16129032258064516
+derma,8,55,Linear SVM,benign keratosis-like lesion,0.1336405529953917
+derma,8,55,Linear SVM,dermatofibroma,0.29545454545454547
+derma,8,55,Linear SVM,melanoma,0.5614035087719298
+derma,8,55,Linear SVM,melanocytic nevus,0.3997797356828194
+derma,8,55,Linear SVM,vascular lesion,0.6857142857142857
+derma,8,55,Agent global,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,8,55,Agent global,basal cell carcinoma,0.15053763440860216
+derma,8,55,Agent global,benign keratosis-like lesion,0.21658986175115208
+derma,8,55,Agent global,dermatofibroma,0.3409090909090909
+derma,8,55,Agent global,melanoma,0.5321637426900585
+derma,8,55,Agent global,melanocytic nevus,0.4008810572687225
+derma,8,55,Agent global,vascular lesion,0.6
+derma,8,55,Agent paired,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,8,55,Agent paired,basal cell carcinoma,0.16129032258064516
+derma,8,55,Agent paired,benign keratosis-like lesion,0.22119815668202766
+derma,8,55,Agent paired,dermatofibroma,0.3409090909090909
+derma,8,55,Agent paired,melanoma,0.5263157894736842
+derma,8,55,Agent paired,melanocytic nevus,0.3997797356828194
+derma,8,55,Agent paired,vascular lesion,0.6285714285714286
+derma,8,55,Always global,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,8,55,Always global,basal cell carcinoma,0.16129032258064516
+derma,8,55,Always global,benign keratosis-like lesion,0.2073732718894009
+derma,8,55,Always global,dermatofibroma,0.36363636363636365
+derma,8,55,Always global,melanoma,0.5321637426900585
+derma,8,55,Always global,melanocytic nevus,0.40969162995594716
+derma,8,55,Always global,vascular lesion,0.6
+derma,8,55,Always paired,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,8,55,Always paired,basal cell carcinoma,0.17204301075268819
+derma,8,55,Always paired,benign keratosis-like lesion,0.21658986175115208
+derma,8,55,Always paired,dermatofibroma,0.3409090909090909
+derma,8,55,Always paired,melanoma,0.5263157894736842
+derma,8,55,Always paired,melanocytic nevus,0.40198237885462557
+derma,8,55,Always paired,vascular lesion,0.6285714285714286
+derma,8,55,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,8,55,Random gate paired,basal cell carcinoma,0.16129032258064516
+derma,8,55,Random gate paired,benign keratosis-like lesion,0.22580645161290322
+derma,8,55,Random gate paired,dermatofibroma,0.3409090909090909
+derma,8,55,Random gate paired,melanoma,0.5321637426900585
+derma,8,55,Random gate paired,melanocytic nevus,0.3986784140969163
+derma,8,55,Random gate paired,vascular lesion,0.6285714285714286
+derma,16,11,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.6976744186046512
+derma,16,11,ImageNet ResNet-18 linear,basal cell carcinoma,0.26881720430107525
+derma,16,11,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.2995391705069124
+derma,16,11,ImageNet ResNet-18 linear,dermatofibroma,0.25
+derma,16,11,ImageNet ResNet-18 linear,melanoma,0.5087719298245614
+derma,16,11,ImageNet ResNet-18 linear,melanocytic nevus,0.5198237885462555
+derma,16,11,ImageNet ResNet-18 linear,vascular lesion,0.6857142857142857
+derma,16,11,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,16,11,Nearest prototype,basal cell carcinoma,0.1935483870967742
+derma,16,11,Nearest prototype,benign keratosis-like lesion,0.2672811059907834
+derma,16,11,Nearest prototype,dermatofibroma,0.22727272727272727
+derma,16,11,Nearest prototype,melanoma,0.5614035087719298
+derma,16,11,Nearest prototype,melanocytic nevus,0.4724669603524229
+derma,16,11,Nearest prototype,vascular lesion,0.5142857142857142
+derma,16,11,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,16,11,Cosine 5-NN,basal cell carcinoma,0.24731182795698925
+derma,16,11,Cosine 5-NN,benign keratosis-like lesion,0.24423963133640553
+derma,16,11,Cosine 5-NN,dermatofibroma,0.22727272727272727
+derma,16,11,Cosine 5-NN,melanoma,0.2982456140350877
+derma,16,11,Cosine 5-NN,melanocytic nevus,0.5154185022026432
+derma,16,11,Cosine 5-NN,vascular lesion,0.4
+derma,16,11,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,16,11,Ridge classifier,basal cell carcinoma,0.25806451612903225
+derma,16,11,Ridge classifier,benign keratosis-like lesion,0.3271889400921659
+derma,16,11,Ridge classifier,dermatofibroma,0.36363636363636365
+derma,16,11,Ridge classifier,melanoma,0.4327485380116959
+derma,16,11,Ridge classifier,melanocytic nevus,0.525330396475771
+derma,16,11,Ridge classifier,vascular lesion,0.7142857142857143
+derma,16,11,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,16,11,Linear SVM,basal cell carcinoma,0.23655913978494625
+derma,16,11,Linear SVM,benign keratosis-like lesion,0.2857142857142857
+derma,16,11,Linear SVM,dermatofibroma,0.3409090909090909
+derma,16,11,Linear SVM,melanoma,0.47953216374269003
+derma,16,11,Linear SVM,melanocytic nevus,0.5209251101321586
+derma,16,11,Linear SVM,vascular lesion,0.7428571428571429
+derma,16,11,Agent global,actinic keratosis or intraepithelial carcinoma,0.7209302325581395
+derma,16,11,Agent global,basal cell carcinoma,0.25806451612903225
+derma,16,11,Agent global,benign keratosis-like lesion,0.2995391705069124
+derma,16,11,Agent global,dermatofibroma,0.3409090909090909
+derma,16,11,Agent global,melanoma,0.4619883040935672
+derma,16,11,Agent global,melanocytic nevus,0.538546255506608
+derma,16,11,Agent global,vascular lesion,0.6571428571428571
+derma,16,11,Agent paired,actinic keratosis or intraepithelial carcinoma,0.6976744186046512
+derma,16,11,Agent paired,basal cell carcinoma,0.23655913978494625
+derma,16,11,Agent paired,benign keratosis-like lesion,0.30414746543778803
+derma,16,11,Agent paired,dermatofibroma,0.3181818181818182
+derma,16,11,Agent paired,melanoma,0.4619883040935672
+derma,16,11,Agent paired,melanocytic nevus,0.5297356828193832
+derma,16,11,Agent paired,vascular lesion,0.6285714285714286
+derma,16,11,Always global,actinic keratosis or intraepithelial carcinoma,0.7674418604651163
+derma,16,11,Always global,basal cell carcinoma,0.27956989247311825
+derma,16,11,Always global,benign keratosis-like lesion,0.2764976958525346
+derma,16,11,Always global,dermatofibroma,0.3409090909090909
+derma,16,11,Always global,melanoma,0.36257309941520466
+derma,16,11,Always global,melanocytic nevus,0.538546255506608
+derma,16,11,Always global,vascular lesion,0.45714285714285713
+derma,16,11,Always paired,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,16,11,Always paired,basal cell carcinoma,0.25806451612903225
+derma,16,11,Always paired,benign keratosis-like lesion,0.29493087557603687
+derma,16,11,Always paired,dermatofibroma,0.3181818181818182
+derma,16,11,Always paired,melanoma,0.38596491228070173
+derma,16,11,Always paired,melanocytic nevus,0.5352422907488987
+derma,16,11,Always paired,vascular lesion,0.45714285714285713
+derma,16,11,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.7441860465116279
+derma,16,11,Random gate paired,basal cell carcinoma,0.25806451612903225
+derma,16,11,Random gate paired,benign keratosis-like lesion,0.2995391705069124
+derma,16,11,Random gate paired,dermatofibroma,0.2727272727272727
+derma,16,11,Random gate paired,melanoma,0.4619883040935672
+derma,16,11,Random gate paired,melanocytic nevus,0.5319383259911894
+derma,16,11,Random gate paired,vascular lesion,0.6
+derma,16,22,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.4418604651162791
+derma,16,22,ImageNet ResNet-18 linear,basal cell carcinoma,0.1935483870967742
+derma,16,22,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.2764976958525346
+derma,16,22,ImageNet ResNet-18 linear,dermatofibroma,0.36363636363636365
+derma,16,22,ImageNet ResNet-18 linear,melanoma,0.4619883040935672
+derma,16,22,ImageNet ResNet-18 linear,melanocytic nevus,0.5374449339207048
+derma,16,22,ImageNet ResNet-18 linear,vascular lesion,0.5714285714285714
+derma,16,22,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.5348837209302325
+derma,16,22,Nearest prototype,basal cell carcinoma,0.15053763440860216
+derma,16,22,Nearest prototype,benign keratosis-like lesion,0.28110599078341014
+derma,16,22,Nearest prototype,dermatofibroma,0.18181818181818182
+derma,16,22,Nearest prototype,melanoma,0.5555555555555556
+derma,16,22,Nearest prototype,melanocytic nevus,0.44273127753303965
+derma,16,22,Nearest prototype,vascular lesion,0.5142857142857142
+derma,16,22,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,16,22,Cosine 5-NN,basal cell carcinoma,0.15053763440860216
+derma,16,22,Cosine 5-NN,benign keratosis-like lesion,0.22580645161290322
+derma,16,22,Cosine 5-NN,dermatofibroma,0.22727272727272727
+derma,16,22,Cosine 5-NN,melanoma,0.4444444444444444
+derma,16,22,Cosine 5-NN,melanocytic nevus,0.5308370044052864
+derma,16,22,Cosine 5-NN,vascular lesion,0.37142857142857144
+derma,16,22,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.4418604651162791
+derma,16,22,Ridge classifier,basal cell carcinoma,0.3225806451612903
+derma,16,22,Ridge classifier,benign keratosis-like lesion,0.2119815668202765
+derma,16,22,Ridge classifier,dermatofibroma,0.2727272727272727
+derma,16,22,Ridge classifier,melanoma,0.4093567251461988
+derma,16,22,Ridge classifier,melanocytic nevus,0.5429515418502202
+derma,16,22,Ridge classifier,vascular lesion,0.5142857142857142
+derma,16,22,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+derma,16,22,Linear SVM,basal cell carcinoma,0.21505376344086022
+derma,16,22,Linear SVM,benign keratosis-like lesion,0.2488479262672811
+derma,16,22,Linear SVM,dermatofibroma,0.2727272727272727
+derma,16,22,Linear SVM,melanoma,0.4502923976608187
+derma,16,22,Linear SVM,melanocytic nevus,0.5220264317180616
+derma,16,22,Linear SVM,vascular lesion,0.5714285714285714
+derma,16,22,Agent global,actinic keratosis or intraepithelial carcinoma,0.4418604651162791
+derma,16,22,Agent global,basal cell carcinoma,0.1827956989247312
+derma,16,22,Agent global,benign keratosis-like lesion,0.2672811059907834
+derma,16,22,Agent global,dermatofibroma,0.3409090909090909
+derma,16,22,Agent global,melanoma,0.4619883040935672
+derma,16,22,Agent global,melanocytic nevus,0.5330396475770925
+derma,16,22,Agent global,vascular lesion,0.5714285714285714
+derma,16,22,Agent paired,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+derma,16,22,Agent paired,basal cell carcinoma,0.20430107526881722
+derma,16,22,Agent paired,benign keratosis-like lesion,0.28110599078341014
+derma,16,22,Agent paired,dermatofibroma,0.36363636363636365
+derma,16,22,Agent paired,melanoma,0.45614035087719296
+derma,16,22,Agent paired,melanocytic nevus,0.5286343612334802
+derma,16,22,Agent paired,vascular lesion,0.5714285714285714
+derma,16,22,Always global,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+derma,16,22,Always global,basal cell carcinoma,0.16129032258064516
+derma,16,22,Always global,benign keratosis-like lesion,0.28110599078341014
+derma,16,22,Always global,dermatofibroma,0.3409090909090909
+derma,16,22,Always global,melanoma,0.4619883040935672
+derma,16,22,Always global,melanocytic nevus,0.5341409691629956
+derma,16,22,Always global,vascular lesion,0.5428571428571428
+derma,16,22,Always paired,actinic keratosis or intraepithelial carcinoma,0.5116279069767442
+derma,16,22,Always paired,basal cell carcinoma,0.21505376344086022
+derma,16,22,Always paired,benign keratosis-like lesion,0.29493087557603687
+derma,16,22,Always paired,dermatofibroma,0.29545454545454547
+derma,16,22,Always paired,melanoma,0.4678362573099415
+derma,16,22,Always paired,melanocytic nevus,0.5308370044052864
+derma,16,22,Always paired,vascular lesion,0.5428571428571428
+derma,16,22,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+derma,16,22,Random gate paired,basal cell carcinoma,0.20430107526881722
+derma,16,22,Random gate paired,benign keratosis-like lesion,0.2857142857142857
+derma,16,22,Random gate paired,dermatofibroma,0.36363636363636365
+derma,16,22,Random gate paired,melanoma,0.4619883040935672
+derma,16,22,Random gate paired,melanocytic nevus,0.5352422907488987
+derma,16,22,Random gate paired,vascular lesion,0.5714285714285714
+derma,16,33,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,16,33,ImageNet ResNet-18 linear,basal cell carcinoma,0.26881720430107525
+derma,16,33,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.3087557603686636
+derma,16,33,ImageNet ResNet-18 linear,dermatofibroma,0.25
+derma,16,33,ImageNet ResNet-18 linear,melanoma,0.631578947368421
+derma,16,33,ImageNet ResNet-18 linear,melanocytic nevus,0.5088105726872246
+derma,16,33,ImageNet ResNet-18 linear,vascular lesion,0.4857142857142857
+derma,16,33,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,16,33,Nearest prototype,basal cell carcinoma,0.15053763440860216
+derma,16,33,Nearest prototype,benign keratosis-like lesion,0.16589861751152074
+derma,16,33,Nearest prototype,dermatofibroma,0.18181818181818182
+derma,16,33,Nearest prototype,melanoma,0.6900584795321637
+derma,16,33,Nearest prototype,melanocytic nevus,0.40969162995594716
+derma,16,33,Nearest prototype,vascular lesion,0.4857142857142857
+derma,16,33,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,16,33,Cosine 5-NN,basal cell carcinoma,0.10752688172043011
+derma,16,33,Cosine 5-NN,benign keratosis-like lesion,0.21658986175115208
+derma,16,33,Cosine 5-NN,dermatofibroma,0.29545454545454547
+derma,16,33,Cosine 5-NN,melanoma,0.4269005847953216
+derma,16,33,Cosine 5-NN,melanocytic nevus,0.3634361233480176
+derma,16,33,Cosine 5-NN,vascular lesion,0.4
+derma,16,33,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+derma,16,33,Ridge classifier,basal cell carcinoma,0.23655913978494625
+derma,16,33,Ridge classifier,benign keratosis-like lesion,0.2626728110599078
+derma,16,33,Ridge classifier,dermatofibroma,0.25
+derma,16,33,Ridge classifier,melanoma,0.5906432748538012
+derma,16,33,Ridge classifier,melanocytic nevus,0.512114537444934
+derma,16,33,Ridge classifier,vascular lesion,0.5714285714285714
+derma,16,33,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,16,33,Linear SVM,basal cell carcinoma,0.2903225806451613
+derma,16,33,Linear SVM,benign keratosis-like lesion,0.22580645161290322
+derma,16,33,Linear SVM,dermatofibroma,0.13636363636363635
+derma,16,33,Linear SVM,melanoma,0.6608187134502924
+derma,16,33,Linear SVM,melanocytic nevus,0.460352422907489
+derma,16,33,Linear SVM,vascular lesion,0.6571428571428571
+derma,16,33,Agent global,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,16,33,Agent global,basal cell carcinoma,0.26881720430107525
+derma,16,33,Agent global,benign keratosis-like lesion,0.3087557603686636
+derma,16,33,Agent global,dermatofibroma,0.25
+derma,16,33,Agent global,melanoma,0.6257309941520468
+derma,16,33,Agent global,melanocytic nevus,0.5077092511013216
+derma,16,33,Agent global,vascular lesion,0.4857142857142857
+derma,16,33,Agent paired,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,16,33,Agent paired,basal cell carcinoma,0.26881720430107525
+derma,16,33,Agent paired,benign keratosis-like lesion,0.3087557603686636
+derma,16,33,Agent paired,dermatofibroma,0.25
+derma,16,33,Agent paired,melanoma,0.631578947368421
+derma,16,33,Agent paired,melanocytic nevus,0.5088105726872246
+derma,16,33,Agent paired,vascular lesion,0.4857142857142857
+derma,16,33,Always global,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,16,33,Always global,basal cell carcinoma,0.25806451612903225
+derma,16,33,Always global,benign keratosis-like lesion,0.3087557603686636
+derma,16,33,Always global,dermatofibroma,0.25
+derma,16,33,Always global,melanoma,0.6198830409356725
+derma,16,33,Always global,melanocytic nevus,0.5077092511013216
+derma,16,33,Always global,vascular lesion,0.4857142857142857
+derma,16,33,Always paired,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,16,33,Always paired,basal cell carcinoma,0.26881720430107525
+derma,16,33,Always paired,benign keratosis-like lesion,0.3087557603686636
+derma,16,33,Always paired,dermatofibroma,0.25
+derma,16,33,Always paired,melanoma,0.631578947368421
+derma,16,33,Always paired,melanocytic nevus,0.5088105726872246
+derma,16,33,Always paired,vascular lesion,0.4857142857142857
+derma,16,33,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,16,33,Random gate paired,basal cell carcinoma,0.26881720430107525
+derma,16,33,Random gate paired,benign keratosis-like lesion,0.3087557603686636
+derma,16,33,Random gate paired,dermatofibroma,0.25
+derma,16,33,Random gate paired,melanoma,0.631578947368421
+derma,16,33,Random gate paired,melanocytic nevus,0.5099118942731278
+derma,16,33,Random gate paired,vascular lesion,0.4857142857142857
+derma,16,44,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,16,44,ImageNet ResNet-18 linear,basal cell carcinoma,0.27956989247311825
+derma,16,44,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.3870967741935484
+derma,16,44,ImageNet ResNet-18 linear,dermatofibroma,0.25
+derma,16,44,ImageNet ResNet-18 linear,melanoma,0.52046783625731
+derma,16,44,ImageNet ResNet-18 linear,melanocytic nevus,0.3964757709251101
+derma,16,44,ImageNet ResNet-18 linear,vascular lesion,0.7142857142857143
+derma,16,44,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.5813953488372093
+derma,16,44,Nearest prototype,basal cell carcinoma,0.21505376344086022
+derma,16,44,Nearest prototype,benign keratosis-like lesion,0.3778801843317972
+derma,16,44,Nearest prototype,dermatofibroma,0.1590909090909091
+derma,16,44,Nearest prototype,melanoma,0.5380116959064327
+derma,16,44,Nearest prototype,melanocytic nevus,0.3381057268722467
+derma,16,44,Nearest prototype,vascular lesion,0.6
+derma,16,44,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.5116279069767442
+derma,16,44,Cosine 5-NN,basal cell carcinoma,0.1935483870967742
+derma,16,44,Cosine 5-NN,benign keratosis-like lesion,0.3686635944700461
+derma,16,44,Cosine 5-NN,dermatofibroma,0.2727272727272727
+derma,16,44,Cosine 5-NN,melanoma,0.4152046783625731
+derma,16,44,Cosine 5-NN,melanocytic nevus,0.4251101321585903
+derma,16,44,Cosine 5-NN,vascular lesion,0.5142857142857142
+derma,16,44,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.4418604651162791
+derma,16,44,Ridge classifier,basal cell carcinoma,0.2903225806451613
+derma,16,44,Ridge classifier,benign keratosis-like lesion,0.3686635944700461
+derma,16,44,Ridge classifier,dermatofibroma,0.2727272727272727
+derma,16,44,Ridge classifier,melanoma,0.49122807017543857
+derma,16,44,Ridge classifier,melanocytic nevus,0.45374449339207046
+derma,16,44,Ridge classifier,vascular lesion,0.7142857142857143
+derma,16,44,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.5116279069767442
+derma,16,44,Linear SVM,basal cell carcinoma,0.27956989247311825
+derma,16,44,Linear SVM,benign keratosis-like lesion,0.4009216589861751
+derma,16,44,Linear SVM,dermatofibroma,0.25
+derma,16,44,Linear SVM,melanoma,0.5263157894736842
+derma,16,44,Linear SVM,melanocytic nevus,0.42731277533039647
+derma,16,44,Linear SVM,vascular lesion,0.7714285714285715
+derma,16,44,Agent global,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,16,44,Agent global,basal cell carcinoma,0.22580645161290322
+derma,16,44,Agent global,benign keratosis-like lesion,0.3778801843317972
+derma,16,44,Agent global,dermatofibroma,0.25
+derma,16,44,Agent global,melanoma,0.5087719298245614
+derma,16,44,Agent global,melanocytic nevus,0.4052863436123348
+derma,16,44,Agent global,vascular lesion,0.7142857142857143
+derma,16,44,Agent paired,actinic keratosis or intraepithelial carcinoma,0.6511627906976745
+derma,16,44,Agent paired,basal cell carcinoma,0.20430107526881722
+derma,16,44,Agent paired,benign keratosis-like lesion,0.4009216589861751
+derma,16,44,Agent paired,dermatofibroma,0.2727272727272727
+derma,16,44,Agent paired,melanoma,0.49707602339181284
+derma,16,44,Agent paired,melanocytic nevus,0.4129955947136564
+derma,16,44,Agent paired,vascular lesion,0.7428571428571429
+derma,16,44,Always global,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,16,44,Always global,basal cell carcinoma,0.21505376344086022
+derma,16,44,Always global,benign keratosis-like lesion,0.3778801843317972
+derma,16,44,Always global,dermatofibroma,0.25
+derma,16,44,Always global,melanoma,0.47953216374269003
+derma,16,44,Always global,melanocytic nevus,0.40748898678414097
+derma,16,44,Always global,vascular lesion,0.6571428571428571
+derma,16,44,Always paired,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,16,44,Always paired,basal cell carcinoma,0.1935483870967742
+derma,16,44,Always paired,benign keratosis-like lesion,0.41013824884792627
+derma,16,44,Always paired,dermatofibroma,0.2727272727272727
+derma,16,44,Always paired,melanoma,0.4444444444444444
+derma,16,44,Always paired,melanocytic nevus,0.40748898678414097
+derma,16,44,Always paired,vascular lesion,0.6571428571428571
+derma,16,44,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.6046511627906976
+derma,16,44,Random gate paired,basal cell carcinoma,0.23655913978494625
+derma,16,44,Random gate paired,benign keratosis-like lesion,0.3870967741935484
+derma,16,44,Random gate paired,dermatofibroma,0.29545454545454547
+derma,16,44,Random gate paired,melanoma,0.5146198830409356
+derma,16,44,Random gate paired,melanocytic nevus,0.3997797356828194
+derma,16,44,Random gate paired,vascular lesion,0.6571428571428571
+derma,16,55,ImageNet ResNet-18 linear,actinic keratosis or intraepithelial carcinoma,0.4883720930232558
+derma,16,55,ImageNet ResNet-18 linear,basal cell carcinoma,0.23655913978494625
+derma,16,55,ImageNet ResNet-18 linear,benign keratosis-like lesion,0.2764976958525346
+derma,16,55,ImageNet ResNet-18 linear,dermatofibroma,0.36363636363636365
+derma,16,55,ImageNet ResNet-18 linear,melanoma,0.5146198830409356
+derma,16,55,ImageNet ResNet-18 linear,melanocytic nevus,0.525330396475771
+derma,16,55,ImageNet ResNet-18 linear,vascular lesion,0.6571428571428571
+derma,16,55,Nearest prototype,actinic keratosis or intraepithelial carcinoma,0.5581395348837209
+derma,16,55,Nearest prototype,basal cell carcinoma,0.12903225806451613
+derma,16,55,Nearest prototype,benign keratosis-like lesion,0.1889400921658986
+derma,16,55,Nearest prototype,dermatofibroma,0.22727272727272727
+derma,16,55,Nearest prototype,melanoma,0.5964912280701754
+derma,16,55,Nearest prototype,melanocytic nevus,0.45154185022026433
+derma,16,55,Nearest prototype,vascular lesion,0.5714285714285714
+derma,16,55,Cosine 5-NN,actinic keratosis or intraepithelial carcinoma,0.3488372093023256
+derma,16,55,Cosine 5-NN,basal cell carcinoma,0.27956989247311825
+derma,16,55,Cosine 5-NN,benign keratosis-like lesion,0.21658986175115208
+derma,16,55,Cosine 5-NN,dermatofibroma,0.36363636363636365
+derma,16,55,Cosine 5-NN,melanoma,0.3216374269005848
+derma,16,55,Cosine 5-NN,melanocytic nevus,0.5638766519823789
+derma,16,55,Cosine 5-NN,vascular lesion,0.4
+derma,16,55,Ridge classifier,actinic keratosis or intraepithelial carcinoma,0.3023255813953488
+derma,16,55,Ridge classifier,basal cell carcinoma,0.24731182795698925
+derma,16,55,Ridge classifier,benign keratosis-like lesion,0.2672811059907834
+derma,16,55,Ridge classifier,dermatofibroma,0.4772727272727273
+derma,16,55,Ridge classifier,melanoma,0.4619883040935672
+derma,16,55,Ridge classifier,melanocytic nevus,0.5693832599118943
+derma,16,55,Ridge classifier,vascular lesion,0.5428571428571428
+derma,16,55,Linear SVM,actinic keratosis or intraepithelial carcinoma,0.4418604651162791
+derma,16,55,Linear SVM,basal cell carcinoma,0.23655913978494625
+derma,16,55,Linear SVM,benign keratosis-like lesion,0.17050691244239632
+derma,16,55,Linear SVM,dermatofibroma,0.36363636363636365
+derma,16,55,Linear SVM,melanoma,0.47368421052631576
+derma,16,55,Linear SVM,melanocytic nevus,0.5561674008810573
+derma,16,55,Linear SVM,vascular lesion,0.6571428571428571
+derma,16,55,Agent global,actinic keratosis or intraepithelial carcinoma,0.4883720930232558
+derma,16,55,Agent global,basal cell carcinoma,0.23655913978494625
+derma,16,55,Agent global,benign keratosis-like lesion,0.2488479262672811
+derma,16,55,Agent global,dermatofibroma,0.3409090909090909
+derma,16,55,Agent global,melanoma,0.5029239766081871
+derma,16,55,Agent global,melanocytic nevus,0.5341409691629956
+derma,16,55,Agent global,vascular lesion,0.6571428571428571
+derma,16,55,Agent paired,actinic keratosis or intraepithelial carcinoma,0.4883720930232558
+derma,16,55,Agent paired,basal cell carcinoma,0.22580645161290322
+derma,16,55,Agent paired,benign keratosis-like lesion,0.2304147465437788
+derma,16,55,Agent paired,dermatofibroma,0.3181818181818182
+derma,16,55,Agent paired,melanoma,0.47953216374269003
+derma,16,55,Agent paired,melanocytic nevus,0.5484581497797357
+derma,16,55,Agent paired,vascular lesion,0.6
+derma,16,55,Always global,actinic keratosis or intraepithelial carcinoma,0.4186046511627907
+derma,16,55,Always global,basal cell carcinoma,0.24731182795698925
+derma,16,55,Always global,benign keratosis-like lesion,0.2534562211981567
+derma,16,55,Always global,dermatofibroma,0.38636363636363635
+derma,16,55,Always global,melanoma,0.47953216374269003
+derma,16,55,Always global,melanocytic nevus,0.5418502202643172
+derma,16,55,Always global,vascular lesion,0.6571428571428571
+derma,16,55,Always paired,actinic keratosis or intraepithelial carcinoma,0.3488372093023256
+derma,16,55,Always paired,basal cell carcinoma,0.1935483870967742
+derma,16,55,Always paired,benign keratosis-like lesion,0.2350230414746544
+derma,16,55,Always paired,dermatofibroma,0.3409090909090909
+derma,16,55,Always paired,melanoma,0.4152046783625731
+derma,16,55,Always paired,melanocytic nevus,0.5649779735682819
+derma,16,55,Always paired,vascular lesion,0.5428571428571428
+derma,16,55,Random gate paired,actinic keratosis or intraepithelial carcinoma,0.46511627906976744
+derma,16,55,Random gate paired,basal cell carcinoma,0.22580645161290322
+derma,16,55,Random gate paired,benign keratosis-like lesion,0.25806451612903225
+derma,16,55,Random gate paired,dermatofibroma,0.36363636363636365
+derma,16,55,Random gate paired,melanoma,0.4853801169590643
+derma,16,55,Random gate paired,melanocytic nevus,0.5363436123348018
+derma,16,55,Random gate paired,vascular lesion,0.6
+path,4,11,ImageNet ResNet-18 linear,adipose,0.9566517189835575
+path,4,11,ImageNet ResNet-18 linear,background,0.9681227863046045
+path,4,11,ImageNet ResNet-18 linear,debris,0.061946902654867256
+path,4,11,ImageNet ResNet-18 linear,lymphocytes,0.804416403785489
+path,4,11,ImageNet ResNet-18 linear,mucus,0.7130434782608696
+path,4,11,ImageNet ResNet-18 linear,smooth muscle,0.28716216216216217
+path,4,11,ImageNet ResNet-18 linear,normal colon mucosa,0.6936572199730094
+path,4,11,ImageNet ResNet-18 linear,cancer-associated stroma,0.31353919239904987
+path,4,11,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.6309813463098135
+path,4,11,Nearest prototype,adipose,0.9491778774289985
+path,4,11,Nearest prototype,background,0.9338842975206612
+path,4,11,Nearest prototype,debris,0.029498525073746312
+path,4,11,Nearest prototype,lymphocytes,0.695583596214511
+path,4,11,Nearest prototype,mucus,0.6009661835748792
+path,4,11,Nearest prototype,smooth muscle,0.44594594594594594
+path,4,11,Nearest prototype,normal colon mucosa,0.7881241565452092
+path,4,11,Nearest prototype,cancer-associated stroma,0.3016627078384798
+path,4,11,Nearest prototype,colorectal adenocarcinoma epithelium,0.6382806163828062
+path,4,11,Cosine 5-NN,adipose,0.914050822122571
+path,4,11,Cosine 5-NN,background,0.859504132231405
+path,4,11,Cosine 5-NN,debris,0.07374631268436578
+path,4,11,Cosine 5-NN,lymphocytes,0.5646687697160884
+path,4,11,Cosine 5-NN,mucus,0.6048309178743961
+path,4,11,Cosine 5-NN,smooth muscle,0.19763513513513514
+path,4,11,Cosine 5-NN,normal colon mucosa,0.7786774628879892
+path,4,11,Cosine 5-NN,cancer-associated stroma,0.3752969121140142
+path,4,11,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.5093268450932684
+path,4,11,Ridge classifier,adipose,0.9551569506726457
+path,4,11,Ridge classifier,background,0.9787485242030697
+path,4,11,Ridge classifier,debris,0.08259587020648967
+path,4,11,Ridge classifier,lymphocytes,0.8138801261829653
+path,4,11,Ridge classifier,mucus,0.706280193236715
+path,4,11,Ridge classifier,smooth muscle,0.2195945945945946
+path,4,11,Ridge classifier,normal colon mucosa,0.5398110661268556
+path,4,11,Ridge classifier,cancer-associated stroma,0.3159144893111639
+path,4,11,Ridge classifier,colorectal adenocarcinoma epithelium,0.6366585563665855
+path,4,11,Linear SVM,adipose,0.9798206278026906
+path,4,11,Linear SVM,background,0.987012987012987
+path,4,11,Linear SVM,debris,0.09734513274336283
+path,4,11,Linear SVM,lymphocytes,0.8801261829652997
+path,4,11,Linear SVM,mucus,0.748792270531401
+path,4,11,Linear SVM,smooth muscle,0.19763513513513514
+path,4,11,Linear SVM,normal colon mucosa,0.5074224021592443
+path,4,11,Linear SVM,cancer-associated stroma,0.27790973871733965
+path,4,11,Linear SVM,colorectal adenocarcinoma epithelium,0.6577453365774534
+path,4,11,Agent global,adipose,0.9424514200298953
+path,4,11,Agent global,background,0.9681227863046045
+path,4,11,Agent global,debris,0.08849557522123894
+path,4,11,Agent global,lymphocytes,0.7239747634069401
+path,4,11,Agent global,mucus,0.6743961352657005
+path,4,11,Agent global,smooth muscle,0.22635135135135134
+path,4,11,Agent global,normal colon mucosa,0.7584345479082322
+path,4,11,Agent global,cancer-associated stroma,0.3847980997624703
+path,4,11,Agent global,colorectal adenocarcinoma epithelium,0.6034063260340633
+path,4,11,Agent paired,adipose,0.9439461883408071
+path,4,11,Agent paired,background,0.9634002361275088
+path,4,11,Agent paired,debris,0.09144542772861357
+path,4,11,Agent paired,lymphocytes,0.7113564668769716
+path,4,11,Agent paired,mucus,0.6898550724637681
+path,4,11,Agent paired,smooth muscle,0.19932432432432431
+path,4,11,Agent paired,normal colon mucosa,0.7462887989203779
+path,4,11,Agent paired,cancer-associated stroma,0.39667458432304037
+path,4,11,Agent paired,colorectal adenocarcinoma epithelium,0.6188158961881589
+path,4,11,Always global,adipose,0.9207772795216741
+path,4,11,Always global,background,0.9291617473435655
+path,4,11,Always global,debris,0.10914454277286136
+path,4,11,Always global,lymphocytes,0.6214511041009464
+path,4,11,Always global,mucus,0.6415458937198067
+path,4,11,Always global,smooth muscle,0.24155405405405406
+path,4,11,Always global,normal colon mucosa,0.7719298245614035
+path,4,11,Always global,cancer-associated stroma,0.37767220902612825
+path,4,11,Always global,colorectal adenocarcinoma epithelium,0.5790754257907542
+path,4,11,Always paired,adipose,0.9282511210762332
+path,4,11,Always paired,background,0.9374262101534829
+path,4,11,Always paired,debris,0.10324483775811209
+path,4,11,Always paired,lymphocytes,0.6435331230283912
+path,4,11,Always paired,mucus,0.672463768115942
+path,4,11,Always paired,smooth muscle,0.20945945945945946
+path,4,11,Always paired,normal colon mucosa,0.7597840755735492
+path,4,11,Always paired,cancer-associated stroma,0.39429928741092635
+path,4,11,Always paired,colorectal adenocarcinoma epithelium,0.6058394160583942
+path,4,11,Random gate paired,adipose,0.9469357249626308
+path,4,11,Random gate paired,background,0.9574970484061394
+path,4,11,Random gate paired,debris,0.08849557522123894
+path,4,11,Random gate paired,lymphocytes,0.749211356466877
+path,4,11,Random gate paired,mucus,0.6975845410628019
+path,4,11,Random gate paired,smooth muscle,0.27364864864864863
+path,4,11,Random gate paired,normal colon mucosa,0.7246963562753036
+path,4,11,Random gate paired,cancer-associated stroma,0.3254156769596199
+path,4,11,Random gate paired,colorectal adenocarcinoma epithelium,0.624493106244931
+path,4,22,ImageNet ResNet-18 linear,adipose,0.9723467862481315
+path,4,22,ImageNet ResNet-18 linear,background,0.5903187721369539
+path,4,22,ImageNet ResNet-18 linear,debris,0.30678466076696165
+path,4,22,ImageNet ResNet-18 linear,lymphocytes,0.7870662460567823
+path,4,22,ImageNet ResNet-18 linear,mucus,0.7855072463768116
+path,4,22,ImageNet ResNet-18 linear,smooth muscle,0.16554054054054054
+path,4,22,ImageNet ResNet-18 linear,normal colon mucosa,0.2982456140350877
+path,4,22,ImageNet ResNet-18 linear,cancer-associated stroma,0.36104513064133015
+path,4,22,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.2587185725871857
+path,4,22,Nearest prototype,adipose,0.9671150971599403
+path,4,22,Nearest prototype,background,0.5466351829988194
+path,4,22,Nearest prototype,debris,0.30973451327433627
+path,4,22,Nearest prototype,lymphocytes,0.7034700315457413
+path,4,22,Nearest prototype,mucus,0.7342995169082126
+path,4,22,Nearest prototype,smooth muscle,0.16554054054054054
+path,4,22,Nearest prototype,normal colon mucosa,0.2874493927125506
+path,4,22,Nearest prototype,cancer-associated stroma,0.40380047505938244
+path,4,22,Nearest prototype,colorectal adenocarcinoma epithelium,0.35036496350364965
+path,4,22,Cosine 5-NN,adipose,0.9671150971599403
+path,4,22,Cosine 5-NN,background,0.4427390791027155
+path,4,22,Cosine 5-NN,debris,0.28023598820059
+path,4,22,Cosine 5-NN,lymphocytes,0.8785488958990536
+path,4,22,Cosine 5-NN,mucus,0.7333333333333333
+path,4,22,Cosine 5-NN,smooth muscle,0.057432432432432436
+path,4,22,Cosine 5-NN,normal colon mucosa,0.4089068825910931
+path,4,22,Cosine 5-NN,cancer-associated stroma,0.501187648456057
+path,4,22,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.1516626115166261
+path,4,22,Ridge classifier,adipose,0.9663677130044843
+path,4,22,Ridge classifier,background,0.5619834710743802
+path,4,22,Ridge classifier,debris,0.29793510324483774
+path,4,22,Ridge classifier,lymphocytes,0.8343848580441641
+path,4,22,Ridge classifier,mucus,0.8
+path,4,22,Ridge classifier,smooth muscle,0.17398648648648649
+path,4,22,Ridge classifier,normal colon mucosa,0.2874493927125506
+path,4,22,Ridge classifier,cancer-associated stroma,0.31116389548693585
+path,4,22,Ridge classifier,colorectal adenocarcinoma epithelium,0.2619626926196269
+path,4,22,Linear SVM,adipose,0.9880418535127056
+path,4,22,Linear SVM,background,0.7532467532467533
+path,4,22,Linear SVM,debris,0.2743362831858407
+path,4,22,Linear SVM,lymphocytes,0.8264984227129337
+path,4,22,Linear SVM,mucus,0.7806763285024154
+path,4,22,Linear SVM,smooth muscle,0.13851351351351351
+path,4,22,Linear SVM,normal colon mucosa,0.3265856950067476
+path,4,22,Linear SVM,cancer-associated stroma,0.33729216152019004
+path,4,22,Linear SVM,colorectal adenocarcinoma epithelium,0.2003244120032441
+path,4,22,Agent global,adipose,0.9723467862481315
+path,4,22,Agent global,background,0.5903187721369539
+path,4,22,Agent global,debris,0.30678466076696165
+path,4,22,Agent global,lymphocytes,0.7917981072555205
+path,4,22,Agent global,mucus,0.7864734299516908
+path,4,22,Agent global,smooth muscle,0.16047297297297297
+path,4,22,Agent global,normal colon mucosa,0.3049932523616734
+path,4,22,Agent global,cancer-associated stroma,0.3681710213776722
+path,4,22,Agent global,colorectal adenocarcinoma epithelium,0.2522303325223033
+path,4,22,Agent paired,adipose,0.9723467862481315
+path,4,22,Agent paired,background,0.5903187721369539
+path,4,22,Agent paired,debris,0.30678466076696165
+path,4,22,Agent paired,lymphocytes,0.7870662460567823
+path,4,22,Agent paired,mucus,0.7855072463768116
+path,4,22,Agent paired,smooth muscle,0.16554054054054054
+path,4,22,Agent paired,normal colon mucosa,0.2982456140350877
+path,4,22,Agent paired,cancer-associated stroma,0.36104513064133015
+path,4,22,Agent paired,colorectal adenocarcinoma epithelium,0.2587185725871857
+path,4,22,Always global,adipose,0.9723467862481315
+path,4,22,Always global,background,0.5903187721369539
+path,4,22,Always global,debris,0.30678466076696165
+path,4,22,Always global,lymphocytes,0.7917981072555205
+path,4,22,Always global,mucus,0.7855072463768116
+path,4,22,Always global,smooth muscle,0.1570945945945946
+path,4,22,Always global,normal colon mucosa,0.3076923076923077
+path,4,22,Always global,cancer-associated stroma,0.37054631828978624
+path,4,22,Always global,colorectal adenocarcinoma epithelium,0.24736415247364152
+path,4,22,Always paired,adipose,0.9723467862481315
+path,4,22,Always paired,background,0.5903187721369539
+path,4,22,Always paired,debris,0.30678466076696165
+path,4,22,Always paired,lymphocytes,0.7870662460567823
+path,4,22,Always paired,mucus,0.7855072463768116
+path,4,22,Always paired,smooth muscle,0.16554054054054054
+path,4,22,Always paired,normal colon mucosa,0.2982456140350877
+path,4,22,Always paired,cancer-associated stroma,0.36104513064133015
+path,4,22,Always paired,colorectal adenocarcinoma epithelium,0.2587185725871857
+path,4,22,Random gate paired,adipose,0.9723467862481315
+path,4,22,Random gate paired,background,0.5903187721369539
+path,4,22,Random gate paired,debris,0.30678466076696165
+path,4,22,Random gate paired,lymphocytes,0.7870662460567823
+path,4,22,Random gate paired,mucus,0.7855072463768116
+path,4,22,Random gate paired,smooth muscle,0.16554054054054054
+path,4,22,Random gate paired,normal colon mucosa,0.2982456140350877
+path,4,22,Random gate paired,cancer-associated stroma,0.36104513064133015
+path,4,22,Random gate paired,colorectal adenocarcinoma epithelium,0.2587185725871857
+path,4,33,ImageNet ResNet-18 linear,adipose,0.9663677130044843
+path,4,33,ImageNet ResNet-18 linear,background,0.9881936245572609
+path,4,33,ImageNet ResNet-18 linear,debris,0.07374631268436578
+path,4,33,ImageNet ResNet-18 linear,lymphocytes,0.7255520504731862
+path,4,33,ImageNet ResNet-18 linear,mucus,0.7661835748792271
+path,4,33,ImageNet ResNet-18 linear,smooth muscle,0.19425675675675674
+path,4,33,ImageNet ResNet-18 linear,normal colon mucosa,0.4844804318488529
+path,4,33,ImageNet ResNet-18 linear,cancer-associated stroma,0.13064133016627077
+path,4,33,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.5587996755879967
+path,4,33,Nearest prototype,adipose,0.9431988041853513
+path,4,33,Nearest prototype,background,0.9138134592680047
+path,4,33,Nearest prototype,debris,0.0471976401179941
+path,4,33,Nearest prototype,lymphocytes,0.5599369085173501
+path,4,33,Nearest prototype,mucus,0.6917874396135266
+path,4,33,Nearest prototype,smooth muscle,0.19425675675675674
+path,4,33,Nearest prototype,normal colon mucosa,0.46153846153846156
+path,4,33,Nearest prototype,cancer-associated stroma,0.13064133016627077
+path,4,33,Nearest prototype,colorectal adenocarcinoma epithelium,0.6512570965125709
+path,4,33,Cosine 5-NN,adipose,0.9364723467862481
+path,4,33,Cosine 5-NN,background,0.8323494687131051
+path,4,33,Cosine 5-NN,debris,0.21238938053097345
+path,4,33,Cosine 5-NN,lymphocytes,0.4952681388012618
+path,4,33,Cosine 5-NN,mucus,0.5101449275362319
+path,4,33,Cosine 5-NN,smooth muscle,0.18243243243243243
+path,4,33,Cosine 5-NN,normal colon mucosa,0.5560053981106613
+path,4,33,Cosine 5-NN,cancer-associated stroma,0.1828978622327791
+path,4,33,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.5223033252230332
+path,4,33,Ridge classifier,adipose,0.968609865470852
+path,4,33,Ridge classifier,background,0.9988193624557261
+path,4,33,Ridge classifier,debris,0.0855457227138643
+path,4,33,Ridge classifier,lymphocytes,0.7791798107255521
+path,4,33,Ridge classifier,mucus,0.821256038647343
+path,4,33,Ridge classifier,smooth muscle,0.30067567567567566
+path,4,33,Ridge classifier,normal colon mucosa,0.42375168690958165
+path,4,33,Ridge classifier,cancer-associated stroma,0.09738717339667459
+path,4,33,Ridge classifier,colorectal adenocarcinoma epithelium,0.6042173560421735
+path,4,33,Linear SVM,adipose,0.9820627802690582
+path,4,33,Linear SVM,background,0.9976387249114522
+path,4,33,Linear SVM,debris,0.08259587020648967
+path,4,33,Linear SVM,lymphocytes,0.8517350157728707
+path,4,33,Linear SVM,mucus,0.81256038647343
+path,4,33,Linear SVM,smooth muscle,0.16554054054054054
+path,4,33,Linear SVM,normal colon mucosa,0.44534412955465585
+path,4,33,Linear SVM,cancer-associated stroma,0.0997624703087886
+path,4,33,Linear SVM,colorectal adenocarcinoma epithelium,0.46715328467153283
+path,4,33,Agent global,adipose,0.9663677130044843
+path,4,33,Agent global,background,0.9881936245572609
+path,4,33,Agent global,debris,0.07374631268436578
+path,4,33,Agent global,lymphocytes,0.7160883280757098
+path,4,33,Agent global,mucus,0.7613526570048309
+path,4,33,Agent global,smooth muscle,0.19594594594594594
+path,4,33,Agent global,normal colon mucosa,0.4885290148448043
+path,4,33,Agent global,cancer-associated stroma,0.1330166270783848
+path,4,33,Agent global,colorectal adenocarcinoma epithelium,0.559610705596107
+path,4,33,Agent paired,adipose,0.9663677130044843
+path,4,33,Agent paired,background,0.9881936245572609
+path,4,33,Agent paired,debris,0.07374631268436578
+path,4,33,Agent paired,lymphocytes,0.7255520504731862
+path,4,33,Agent paired,mucus,0.7661835748792271
+path,4,33,Agent paired,smooth muscle,0.19425675675675674
+path,4,33,Agent paired,normal colon mucosa,0.4844804318488529
+path,4,33,Agent paired,cancer-associated stroma,0.13064133016627077
+path,4,33,Agent paired,colorectal adenocarcinoma epithelium,0.5587996755879967
+path,4,33,Always global,adipose,0.9648729446935725
+path,4,33,Always global,background,0.987012987012987
+path,4,33,Always global,debris,0.07669616519174041
+path,4,33,Always global,lymphocytes,0.7129337539432177
+path,4,33,Always global,mucus,0.7603864734299517
+path,4,33,Always global,smooth muscle,0.19594594594594594
+path,4,33,Always global,normal colon mucosa,0.4898785425101215
+path,4,33,Always global,cancer-associated stroma,0.1330166270783848
+path,4,33,Always global,colorectal adenocarcinoma epithelium,0.5587996755879967
+path,4,33,Always paired,adipose,0.9663677130044843
+path,4,33,Always paired,background,0.987012987012987
+path,4,33,Always paired,debris,0.07374631268436578
+path,4,33,Always paired,lymphocytes,0.7255520504731862
+path,4,33,Always paired,mucus,0.7661835748792271
+path,4,33,Always paired,smooth muscle,0.19425675675675674
+path,4,33,Always paired,normal colon mucosa,0.4844804318488529
+path,4,33,Always paired,cancer-associated stroma,0.13064133016627077
+path,4,33,Always paired,colorectal adenocarcinoma epithelium,0.5587996755879967
+path,4,33,Random gate paired,adipose,0.9663677130044843
+path,4,33,Random gate paired,background,0.9881936245572609
+path,4,33,Random gate paired,debris,0.07374631268436578
+path,4,33,Random gate paired,lymphocytes,0.7255520504731862
+path,4,33,Random gate paired,mucus,0.7661835748792271
+path,4,33,Random gate paired,smooth muscle,0.19425675675675674
+path,4,33,Random gate paired,normal colon mucosa,0.4844804318488529
+path,4,33,Random gate paired,cancer-associated stroma,0.13064133016627077
+path,4,33,Random gate paired,colorectal adenocarcinoma epithelium,0.5587996755879967
+path,4,44,ImageNet ResNet-18 linear,adipose,0.9977578475336323
+path,4,44,ImageNet ResNet-18 linear,background,0.9079102715466352
+path,4,44,ImageNet ResNet-18 linear,debris,0.1504424778761062
+path,4,44,ImageNet ResNet-18 linear,lymphocytes,0.7145110410094637
+path,4,44,ImageNet ResNet-18 linear,mucus,0.485024154589372
+path,4,44,ImageNet ResNet-18 linear,smooth muscle,0.2956081081081081
+path,4,44,ImageNet ResNet-18 linear,normal colon mucosa,0.6072874493927125
+path,4,44,ImageNet ResNet-18 linear,cancer-associated stroma,0.3254156769596199
+path,4,44,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.1573398215733982
+path,4,44,Nearest prototype,adipose,0.9910313901345291
+path,4,44,Nearest prototype,background,0.8524203069657615
+path,4,44,Nearest prototype,debris,0.13864306784660768
+path,4,44,Nearest prototype,lymphocytes,0.7066246056782335
+path,4,44,Nearest prototype,mucus,0.5971014492753624
+path,4,44,Nearest prototype,smooth muscle,0.22804054054054054
+path,4,44,Nearest prototype,normal colon mucosa,0.5546558704453441
+path,4,44,Nearest prototype,cancer-associated stroma,0.28028503562945367
+path,4,44,Nearest prototype,colorectal adenocarcinoma epithelium,0.21248986212489862
+path,4,44,Cosine 5-NN,adipose,0.9738415545590433
+path,4,44,Cosine 5-NN,background,0.872491145218418
+path,4,44,Cosine 5-NN,debris,0.09144542772861357
+path,4,44,Cosine 5-NN,lymphocytes,0.7003154574132492
+path,4,44,Cosine 5-NN,mucus,0.6473429951690821
+path,4,44,Cosine 5-NN,smooth muscle,0.09966216216216216
+path,4,44,Cosine 5-NN,normal colon mucosa,0.37516869095816463
+path,4,44,Cosine 5-NN,cancer-associated stroma,0.1330166270783848
+path,4,44,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.2060016220600162
+path,4,44,Ridge classifier,adipose,0.9970104633781763
+path,4,44,Ridge classifier,background,0.9539551357733176
+path,4,44,Ridge classifier,debris,0.16224188790560473
+path,4,44,Ridge classifier,lymphocytes,0.6750788643533123
+path,4,44,Ridge classifier,mucus,0.39903381642512076
+path,4,44,Ridge classifier,smooth muscle,0.3547297297297297
+path,4,44,Ridge classifier,normal colon mucosa,0.4642375168690958
+path,4,44,Ridge classifier,cancer-associated stroma,0.32779097387173395
+path,4,44,Ridge classifier,colorectal adenocarcinoma epithelium,0.35523114355231145
+path,4,44,Linear SVM,adipose,0.9992526158445441
+path,4,44,Linear SVM,background,0.9515938606847698
+path,4,44,Linear SVM,debris,0.12979351032448377
+path,4,44,Linear SVM,lymphocytes,0.7397476340694006
+path,4,44,Linear SVM,mucus,0.33719806763285026
+path,4,44,Linear SVM,smooth muscle,0.26182432432432434
+path,4,44,Linear SVM,normal colon mucosa,0.6072874493927125
+path,4,44,Linear SVM,cancer-associated stroma,0.32779097387173395
+path,4,44,Linear SVM,colorectal adenocarcinoma epithelium,0.10056772100567721
+path,4,44,Agent global,adipose,0.9955156950672646
+path,4,44,Agent global,background,0.9090909090909091
+path,4,44,Agent global,debris,0.1504424778761062
+path,4,44,Agent global,lymphocytes,0.7145110410094637
+path,4,44,Agent global,mucus,0.5729468599033817
+path,4,44,Agent global,smooth muscle,0.3158783783783784
+path,4,44,Agent global,normal colon mucosa,0.5600539811066126
+path,4,44,Agent global,cancer-associated stroma,0.334916864608076
+path,4,44,Agent global,colorectal adenocarcinoma epithelium,0.1816707218167072
+path,4,44,Agent paired,adipose,0.9955156950672646
+path,4,44,Agent paired,background,0.9043683589138135
+path,4,44,Agent paired,debris,0.13569321533923304
+path,4,44,Agent paired,lymphocytes,0.7145110410094637
+path,4,44,Agent paired,mucus,0.5304347826086957
+path,4,44,Agent paired,smooth muscle,0.2719594594594595
+path,4,44,Agent paired,normal colon mucosa,0.6032388663967612
+path,4,44,Agent paired,cancer-associated stroma,0.3254156769596199
+path,4,44,Agent paired,colorectal adenocarcinoma epithelium,0.18491484184914841
+path,4,44,Always global,adipose,0.9813153961136024
+path,4,44,Always global,background,0.9043683589138135
+path,4,44,Always global,debris,0.13274336283185842
+path,4,44,Always global,lymphocytes,0.7097791798107256
+path,4,44,Always global,mucus,0.6347826086956522
+path,4,44,Always global,smooth muscle,0.2685810810810811
+path,4,44,Always global,normal colon mucosa,0.4426450742240216
+path,4,44,Always global,cancer-associated stroma,0.3087885985748218
+path,4,44,Always global,colorectal adenocarcinoma epithelium,0.2822384428223844
+path,4,44,Always paired,adipose,0.9910313901345291
+path,4,44,Always paired,background,0.9031877213695395
+path,4,44,Always paired,debris,0.13569321533923304
+path,4,44,Always paired,lymphocytes,0.7145110410094637
+path,4,44,Always paired,mucus,0.5507246376811594
+path,4,44,Always paired,smooth muscle,0.22297297297297297
+path,4,44,Always paired,normal colon mucosa,0.601889338731444
+path,4,44,Always paired,cancer-associated stroma,0.32066508313539194
+path,4,44,Always paired,colorectal adenocarcinoma epithelium,0.2303325223033252
+path,4,44,Random gate paired,adipose,0.9940209267563528
+path,4,44,Random gate paired,background,0.9090909090909091
+path,4,44,Random gate paired,debris,0.14749262536873156
+path,4,44,Random gate paired,lymphocytes,0.7145110410094637
+path,4,44,Random gate paired,mucus,0.5014492753623189
+path,4,44,Random gate paired,smooth muscle,0.28378378378378377
+path,4,44,Random gate paired,normal colon mucosa,0.6045883940620783
+path,4,44,Random gate paired,cancer-associated stroma,0.32304038004750596
+path,4,44,Random gate paired,colorectal adenocarcinoma epithelium,0.17437145174371452
+path,4,55,ImageNet ResNet-18 linear,adipose,0.9559043348281017
+path,4,55,ImageNet ResNet-18 linear,background,0.9527744982290437
+path,4,55,ImageNet ResNet-18 linear,debris,0.3893805309734513
+path,4,55,ImageNet ResNet-18 linear,lymphocytes,0.7350157728706624
+path,4,55,ImageNet ResNet-18 linear,mucus,0.5159420289855072
+path,4,55,ImageNet ResNet-18 linear,smooth muscle,0.11148648648648649
+path,4,55,ImageNet ResNet-18 linear,normal colon mucosa,0.3792172739541161
+path,4,55,ImageNet ResNet-18 linear,cancer-associated stroma,0.505938242280285
+path,4,55,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.5214922952149229
+path,4,55,Nearest prototype,adipose,0.9499252615844545
+path,4,55,Nearest prototype,background,0.8961038961038961
+path,4,55,Nearest prototype,debris,0.35693215339233036
+path,4,55,Nearest prototype,lymphocytes,0.7050473186119873
+path,4,55,Nearest prototype,mucus,0.32367149758454106
+path,4,55,Nearest prototype,smooth muscle,0.18074324324324326
+path,4,55,Nearest prototype,normal colon mucosa,0.43454790823211875
+path,4,55,Nearest prototype,cancer-associated stroma,0.47030878859857483
+path,4,55,Nearest prototype,colorectal adenocarcinoma epithelium,0.5247364152473641
+path,4,55,Cosine 5-NN,adipose,0.9633781763826607
+path,4,55,Cosine 5-NN,background,0.885478158205431
+path,4,55,Cosine 5-NN,debris,0.3805309734513274
+path,4,55,Cosine 5-NN,lymphocytes,0.8091482649842271
+path,4,55,Cosine 5-NN,mucus,0.37294685990338167
+path,4,55,Cosine 5-NN,smooth muscle,0.27871621621621623
+path,4,55,Cosine 5-NN,normal colon mucosa,0.4318488529014845
+path,4,55,Cosine 5-NN,cancer-associated stroma,0.3752969121140142
+path,4,55,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.5223033252230332
+path,4,55,Ridge classifier,adipose,0.9506726457399103
+path,4,55,Ridge classifier,background,0.9645808736717828
+path,4,55,Ridge classifier,debris,0.41002949852507375
+path,4,55,Ridge classifier,lymphocytes,0.7649842271293376
+path,4,55,Ridge classifier,mucus,0.6173913043478261
+path,4,55,Ridge classifier,smooth muscle,0.11655405405405406
+path,4,55,Ridge classifier,normal colon mucosa,0.3481781376518219
+path,4,55,Ridge classifier,cancer-associated stroma,0.5106888361045131
+path,4,55,Ridge classifier,colorectal adenocarcinoma epithelium,0.5806974858069749
+path,4,55,Linear SVM,adipose,0.9828101644245142
+path,4,55,Linear SVM,background,0.9787485242030697
+path,4,55,Linear SVM,debris,0.39823008849557523
+path,4,55,Linear SVM,lymphocytes,0.8138801261829653
+path,4,55,Linear SVM,mucus,0.5178743961352656
+path,4,55,Linear SVM,smooth muscle,0.07432432432432433
+path,4,55,Linear SVM,normal colon mucosa,0.3265856950067476
+path,4,55,Linear SVM,cancer-associated stroma,0.498812351543943
+path,4,55,Linear SVM,colorectal adenocarcinoma epithelium,0.5239253852392538
+path,4,55,Agent global,adipose,0.9596412556053812
+path,4,55,Agent global,background,0.9445100354191264
+path,4,55,Agent global,debris,0.3893805309734513
+path,4,55,Agent global,lymphocytes,0.7444794952681388
+path,4,55,Agent global,mucus,0.5014492753623189
+path,4,55,Agent global,smooth muscle,0.12837837837837837
+path,4,55,Agent global,normal colon mucosa,0.3900134952766532
+path,4,55,Agent global,cancer-associated stroma,0.501187648456057
+path,4,55,Agent global,colorectal adenocarcinoma epithelium,0.5174371451743714
+path,4,55,Agent paired,adipose,0.9581464872944694
+path,4,55,Agent paired,background,0.9492325855962219
+path,4,55,Agent paired,debris,0.3864306784660767
+path,4,55,Agent paired,lymphocytes,0.7365930599369085
+path,4,55,Agent paired,mucus,0.4966183574879227
+path,4,55,Agent paired,smooth muscle,0.1266891891891892
+path,4,55,Agent paired,normal colon mucosa,0.3967611336032389
+path,4,55,Agent paired,cancer-associated stroma,0.501187648456057
+path,4,55,Agent paired,colorectal adenocarcinoma epithelium,0.5239253852392538
+path,4,55,Always global,adipose,0.9603886397608371
+path,4,55,Always global,background,0.9303423848878394
+path,4,55,Always global,debris,0.3864306784660767
+path,4,55,Always global,lymphocytes,0.750788643533123
+path,4,55,Always global,mucus,0.4966183574879227
+path,4,55,Always global,smooth muscle,0.13513513513513514
+path,4,55,Always global,normal colon mucosa,0.407557354925776
+path,4,55,Always global,cancer-associated stroma,0.4916864608076009
+path,4,55,Always global,colorectal adenocarcinoma epithelium,0.5150040551500406
+path,4,55,Always paired,adipose,0.9581464872944694
+path,4,55,Always paired,background,0.9445100354191264
+path,4,55,Always paired,debris,0.3864306784660767
+path,4,55,Always paired,lymphocytes,0.7365930599369085
+path,4,55,Always paired,mucus,0.49178743961352656
+path,4,55,Always paired,smooth muscle,0.13175675675675674
+path,4,55,Always paired,normal colon mucosa,0.4183535762483131
+path,4,55,Always paired,cancer-associated stroma,0.501187648456057
+path,4,55,Always paired,colorectal adenocarcinoma epithelium,0.5247364152473641
+path,4,55,Random gate paired,adipose,0.9566517189835575
+path,4,55,Random gate paired,background,0.9515938606847698
+path,4,55,Random gate paired,debris,0.3893805309734513
+path,4,55,Random gate paired,lymphocytes,0.7350157728706624
+path,4,55,Random gate paired,mucus,0.5072463768115942
+path,4,55,Random gate paired,smooth muscle,0.11655405405405406
+path,4,55,Random gate paired,normal colon mucosa,0.38866396761133604
+path,4,55,Random gate paired,cancer-associated stroma,0.505938242280285
+path,4,55,Random gate paired,colorectal adenocarcinoma epithelium,0.5174371451743714
+path,8,11,ImageNet ResNet-18 linear,adipose,0.9783258594917787
+path,8,11,ImageNet ResNet-18 linear,background,0.9799291617473436
+path,8,11,ImageNet ResNet-18 linear,debris,0.2831858407079646
+path,8,11,ImageNet ResNet-18 linear,lymphocytes,0.8296529968454258
+path,8,11,ImageNet ResNet-18 linear,mucus,0.7777777777777778
+path,8,11,ImageNet ResNet-18 linear,smooth muscle,0.25844594594594594
+path,8,11,ImageNet ResNet-18 linear,normal colon mucosa,0.7314439946018894
+path,8,11,ImageNet ResNet-18 linear,cancer-associated stroma,0.2589073634204275
+path,8,11,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.47769667477696676
+path,8,11,Nearest prototype,adipose,0.9656203288490284
+path,8,11,Nearest prototype,background,0.9669421487603306
+path,8,11,Nearest prototype,debris,0.20648967551622419
+path,8,11,Nearest prototype,lymphocytes,0.7807570977917981
+path,8,11,Nearest prototype,mucus,0.7371980676328502
+path,8,11,Nearest prototype,smooth muscle,0.23141891891891891
+path,8,11,Nearest prototype,normal colon mucosa,0.7449392712550608
+path,8,11,Nearest prototype,cancer-associated stroma,0.2826603325415677
+path,8,11,Nearest prototype,colorectal adenocarcinoma epithelium,0.5174371451743714
+path,8,11,Cosine 5-NN,adipose,0.9603886397608371
+path,8,11,Cosine 5-NN,background,0.9704840613931524
+path,8,11,Cosine 5-NN,debris,0.22418879056047197
+path,8,11,Cosine 5-NN,lymphocytes,0.6861198738170347
+path,8,11,Cosine 5-NN,mucus,0.6821256038647343
+path,8,11,Cosine 5-NN,smooth muscle,0.2195945945945946
+path,8,11,Cosine 5-NN,normal colon mucosa,0.757085020242915
+path,8,11,Cosine 5-NN,cancer-associated stroma,0.3515439429928741
+path,8,11,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.4468775344687753
+path,8,11,Ridge classifier,adipose,0.9693572496263079
+path,8,11,Ridge classifier,background,0.987012987012987
+path,8,11,Ridge classifier,debris,0.2713864306784661
+path,8,11,Ridge classifier,lymphocytes,0.862776025236593
+path,8,11,Ridge classifier,mucus,0.7777777777777778
+path,8,11,Ridge classifier,smooth muscle,0.3327702702702703
+path,8,11,Ridge classifier,normal colon mucosa,0.6477732793522267
+path,8,11,Ridge classifier,cancer-associated stroma,0.21377672209026127
+path,8,11,Ridge classifier,colorectal adenocarcinoma epithelium,0.5328467153284672
+path,8,11,Linear SVM,adipose,0.9872944693572496
+path,8,11,Linear SVM,background,0.9917355371900827
+path,8,11,Linear SVM,debris,0.20353982300884957
+path,8,11,Linear SVM,lymphocytes,0.9037854889589906
+path,8,11,Linear SVM,mucus,0.8009661835748793
+path,8,11,Linear SVM,smooth muscle,0.27533783783783783
+path,8,11,Linear SVM,normal colon mucosa,0.6572199730094467
+path,8,11,Linear SVM,cancer-associated stroma,0.20190023752969122
+path,8,11,Linear SVM,colorectal adenocarcinoma epithelium,0.5036496350364964
+path,8,11,Agent global,adipose,0.9775784753363229
+path,8,11,Agent global,background,0.9822904368358913
+path,8,11,Agent global,debris,0.25958702064896755
+path,8,11,Agent global,lymphocytes,0.8091482649842271
+path,8,11,Agent global,mucus,0.7768115942028986
+path,8,11,Agent global,smooth muscle,0.2533783783783784
+path,8,11,Agent global,normal colon mucosa,0.7530364372469636
+path,8,11,Agent global,cancer-associated stroma,0.28028503562945367
+path,8,11,Agent global,colorectal adenocarcinoma epithelium,0.48661800486618007
+path,8,11,Agent paired,adipose,0.9783258594917787
+path,8,11,Agent paired,background,0.9822904368358913
+path,8,11,Agent paired,debris,0.25958702064896755
+path,8,11,Agent paired,lymphocytes,0.8138801261829653
+path,8,11,Agent paired,mucus,0.7768115942028986
+path,8,11,Agent paired,smooth muscle,0.25675675675675674
+path,8,11,Agent paired,normal colon mucosa,0.7408906882591093
+path,8,11,Agent paired,cancer-associated stroma,0.2660332541567696
+path,8,11,Agent paired,colorectal adenocarcinoma epithelium,0.47769667477696676
+path,8,11,Always global,adipose,0.9745889387144993
+path,8,11,Always global,background,0.9834710743801653
+path,8,11,Always global,debris,0.2743362831858407
+path,8,11,Always global,lymphocytes,0.7744479495268138
+path,8,11,Always global,mucus,0.7671497584541063
+path,8,11,Always global,smooth muscle,0.25675675675675674
+path,8,11,Always global,normal colon mucosa,0.7530364372469636
+path,8,11,Always global,cancer-associated stroma,0.29691211401425177
+path,8,11,Always global,colorectal adenocarcinoma epithelium,0.48580697485806973
+path,8,11,Always paired,adipose,0.976831091180867
+path,8,11,Always paired,background,0.9822904368358913
+path,8,11,Always paired,debris,0.26253687315634217
+path,8,11,Always paired,lymphocytes,0.8091482649842271
+path,8,11,Always paired,mucus,0.7758454106280194
+path,8,11,Always paired,smooth muscle,0.25506756756756754
+path,8,11,Always paired,normal colon mucosa,0.7449392712550608
+path,8,11,Always paired,cancer-associated stroma,0.27078384798099764
+path,8,11,Always paired,colorectal adenocarcinoma epithelium,0.48012976480129765
+path,8,11,Random gate paired,adipose,0.9783258594917787
+path,8,11,Random gate paired,background,0.9799291617473436
+path,8,11,Random gate paired,debris,0.27728613569321536
+path,8,11,Random gate paired,lymphocytes,0.8249211356466877
+path,8,11,Random gate paired,mucus,0.7768115942028986
+path,8,11,Random gate paired,smooth muscle,0.25675675675675674
+path,8,11,Random gate paired,normal colon mucosa,0.7354925775978407
+path,8,11,Random gate paired,cancer-associated stroma,0.25653206650831356
+path,8,11,Random gate paired,colorectal adenocarcinoma epithelium,0.4793187347931874
+path,8,22,ImageNet ResNet-18 linear,adipose,0.9798206278026906
+path,8,22,ImageNet ResNet-18 linear,background,0.846517119244392
+path,8,22,ImageNet ResNet-18 linear,debris,0.3746312684365782
+path,8,22,ImageNet ResNet-18 linear,lymphocytes,0.8170347003154574
+path,8,22,ImageNet ResNet-18 linear,mucus,0.6946859903381642
+path,8,22,ImageNet ResNet-18 linear,smooth muscle,0.1554054054054054
+path,8,22,ImageNet ResNet-18 linear,normal colon mucosa,0.3792172739541161
+path,8,22,ImageNet ResNet-18 linear,cancer-associated stroma,0.47268408551068886
+path,8,22,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.45012165450121655
+path,8,22,Nearest prototype,adipose,0.9693572496263079
+path,8,22,Nearest prototype,background,0.935064935064935
+path,8,22,Nearest prototype,debris,0.4778761061946903
+path,8,22,Nearest prototype,lymphocytes,0.7649842271293376
+path,8,22,Nearest prototype,mucus,0.6231884057971014
+path,8,22,Nearest prototype,smooth muscle,0.11824324324324324
+path,8,22,Nearest prototype,normal colon mucosa,0.41970310391363025
+path,8,22,Nearest prototype,cancer-associated stroma,0.47743467933491684
+path,8,22,Nearest prototype,colorectal adenocarcinoma epithelium,0.43633414436334145
+path,8,22,Cosine 5-NN,adipose,0.9611360239162929
+path,8,22,Cosine 5-NN,background,0.9409681227863046
+path,8,22,Cosine 5-NN,debris,0.3421828908554572
+path,8,22,Cosine 5-NN,lymphocytes,0.695583596214511
+path,8,22,Cosine 5-NN,mucus,0.5816425120772947
+path,8,22,Cosine 5-NN,smooth muscle,0.1266891891891892
+path,8,22,Cosine 5-NN,normal colon mucosa,0.40350877192982454
+path,8,22,Cosine 5-NN,cancer-associated stroma,0.5558194774346793
+path,8,22,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.1759935117599351
+path,8,22,Ridge classifier,adipose,0.9753363228699552
+path,8,22,Ridge classifier,background,0.8571428571428571
+path,8,22,Ridge classifier,debris,0.3215339233038348
+path,8,22,Ridge classifier,lymphocytes,0.8375394321766562
+path,8,22,Ridge classifier,mucus,0.6975845410628019
+path,8,22,Ridge classifier,smooth muscle,0.17229729729729729
+path,8,22,Ridge classifier,normal colon mucosa,0.2807017543859649
+path,8,22,Ridge classifier,cancer-associated stroma,0.42042755344418054
+path,8,22,Ridge classifier,colorectal adenocarcinoma epithelium,0.45336577453365773
+path,8,22,Linear SVM,adipose,0.9910313901345291
+path,8,22,Linear SVM,background,0.961038961038961
+path,8,22,Linear SVM,debris,0.31563421828908556
+path,8,22,Linear SVM,lymphocytes,0.8690851735015773
+path,8,22,Linear SVM,mucus,0.7207729468599033
+path,8,22,Linear SVM,smooth muscle,0.13851351351351351
+path,8,22,Linear SVM,normal colon mucosa,0.242914979757085
+path,8,22,Linear SVM,cancer-associated stroma,0.44418052256532065
+path,8,22,Linear SVM,colorectal adenocarcinoma epithelium,0.46472019464720193
+path,8,22,Agent global,adipose,0.9798206278026906
+path,8,22,Agent global,background,0.846517119244392
+path,8,22,Agent global,debris,0.3746312684365782
+path,8,22,Agent global,lymphocytes,0.8201892744479495
+path,8,22,Agent global,mucus,0.6946859903381642
+path,8,22,Agent global,smooth muscle,0.1554054054054054
+path,8,22,Agent global,normal colon mucosa,0.3765182186234818
+path,8,22,Agent global,cancer-associated stroma,0.47268408551068886
+path,8,22,Agent global,colorectal adenocarcinoma epithelium,0.44768856447688565
+path,8,22,Agent paired,adipose,0.9798206278026906
+path,8,22,Agent paired,background,0.8831168831168831
+path,8,22,Agent paired,debris,0.3834808259587021
+path,8,22,Agent paired,lymphocytes,0.8154574132492114
+path,8,22,Agent paired,mucus,0.6946859903381642
+path,8,22,Agent paired,smooth muscle,0.1554054054054054
+path,8,22,Agent paired,normal colon mucosa,0.3805668016194332
+path,8,22,Agent paired,cancer-associated stroma,0.47268408551068886
+path,8,22,Agent paired,colorectal adenocarcinoma epithelium,0.45336577453365773
+path,8,22,Always global,adipose,0.9798206278026906
+path,8,22,Always global,background,0.846517119244392
+path,8,22,Always global,debris,0.3746312684365782
+path,8,22,Always global,lymphocytes,0.8201892744479495
+path,8,22,Always global,mucus,0.6946859903381642
+path,8,22,Always global,smooth muscle,0.1554054054054054
+path,8,22,Always global,normal colon mucosa,0.3792172739541161
+path,8,22,Always global,cancer-associated stroma,0.4750593824228028
+path,8,22,Always global,colorectal adenocarcinoma epithelium,0.4444444444444444
+path,8,22,Always paired,adipose,0.9798206278026906
+path,8,22,Always paired,background,0.9362455726092089
+path,8,22,Always paired,debris,0.3952802359882006
+path,8,22,Always paired,lymphocytes,0.8138801261829653
+path,8,22,Always paired,mucus,0.6946859903381642
+path,8,22,Always paired,smooth muscle,0.1554054054054054
+path,8,22,Always paired,normal colon mucosa,0.3805668016194332
+path,8,22,Always paired,cancer-associated stroma,0.47030878859857483
+path,8,22,Always paired,colorectal adenocarcinoma epithelium,0.45417680454176806
+path,8,22,Random gate paired,adipose,0.9798206278026906
+path,8,22,Random gate paired,background,0.8654073199527745
+path,8,22,Random gate paired,debris,0.3834808259587021
+path,8,22,Random gate paired,lymphocytes,0.8154574132492114
+path,8,22,Random gate paired,mucus,0.6946859903381642
+path,8,22,Random gate paired,smooth muscle,0.1554054054054054
+path,8,22,Random gate paired,normal colon mucosa,0.3792172739541161
+path,8,22,Random gate paired,cancer-associated stroma,0.47030878859857483
+path,8,22,Random gate paired,colorectal adenocarcinoma epithelium,0.45174371451743717
+path,8,33,ImageNet ResNet-18 linear,adipose,0.9887892376681614
+path,8,33,ImageNet ResNet-18 linear,background,0.9586776859504132
+path,8,33,ImageNet ResNet-18 linear,debris,0.038348082595870206
+path,8,33,ImageNet ResNet-18 linear,lymphocytes,0.832807570977918
+path,8,33,ImageNet ResNet-18 linear,mucus,0.7942028985507247
+path,8,33,ImageNet ResNet-18 linear,smooth muscle,0.34121621621621623
+path,8,33,ImageNet ResNet-18 linear,normal colon mucosa,0.7044534412955465
+path,8,33,ImageNet ResNet-18 linear,cancer-associated stroma,0.17577197149643706
+path,8,33,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.7015409570154095
+path,8,33,Nearest prototype,adipose,0.9738415545590433
+path,8,33,Nearest prototype,background,0.8158205430932703
+path,8,33,Nearest prototype,debris,0.07374631268436578
+path,8,33,Nearest prototype,lymphocytes,0.7697160883280757
+path,8,33,Nearest prototype,mucus,0.7710144927536232
+path,8,33,Nearest prototype,smooth muscle,0.2939189189189189
+path,8,33,Nearest prototype,normal colon mucosa,0.6882591093117408
+path,8,33,Nearest prototype,cancer-associated stroma,0.2209026128266033
+path,8,33,Nearest prototype,colorectal adenocarcinoma epithelium,0.7299270072992701
+path,8,33,Cosine 5-NN,adipose,0.9581464872944694
+path,8,33,Cosine 5-NN,background,0.9338842975206612
+path,8,33,Cosine 5-NN,debris,0.14749262536873156
+path,8,33,Cosine 5-NN,lymphocytes,0.7602523659305994
+path,8,33,Cosine 5-NN,mucus,0.6792270531400966
+path,8,33,Cosine 5-NN,smooth muscle,0.34121621621621623
+path,8,33,Cosine 5-NN,normal colon mucosa,0.5937921727395412
+path,8,33,Cosine 5-NN,cancer-associated stroma,0.20902612826603326
+path,8,33,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.6869424168694241
+path,8,33,Ridge classifier,adipose,0.984304932735426
+path,8,33,Ridge classifier,background,0.9893742621015348
+path,8,33,Ridge classifier,debris,0.04424778761061947
+path,8,33,Ridge classifier,lymphocytes,0.8927444794952681
+path,8,33,Ridge classifier,mucus,0.8338164251207729
+path,8,33,Ridge classifier,smooth muscle,0.44425675675675674
+path,8,33,Ridge classifier,normal colon mucosa,0.6747638326585695
+path,8,33,Ridge classifier,cancer-associated stroma,0.13064133016627077
+path,8,33,Ridge classifier,colorectal adenocarcinoma epithelium,0.7031630170316302
+path,8,33,Linear SVM,adipose,0.9932735426008968
+path,8,33,Linear SVM,background,0.9929161747343566
+path,8,33,Linear SVM,debris,0.038348082595870206
+path,8,33,Linear SVM,lymphocytes,0.8990536277602523
+path,8,33,Linear SVM,mucus,0.8164251207729468
+path,8,33,Linear SVM,smooth muscle,0.33952702702702703
+path,8,33,Linear SVM,normal colon mucosa,0.6491228070175439
+path,8,33,Linear SVM,cancer-associated stroma,0.1330166270783848
+path,8,33,Linear SVM,colorectal adenocarcinoma epithelium,0.6820762368207623
+path,8,33,Agent global,adipose,0.9835575485799701
+path,8,33,Agent global,background,0.9551357733175915
+path,8,33,Agent global,debris,0.05014749262536873
+path,8,33,Agent global,lymphocytes,0.831230283911672
+path,8,33,Agent global,mucus,0.7855072463768116
+path,8,33,Agent global,smooth muscle,0.3581081081081081
+path,8,33,Agent global,normal colon mucosa,0.6909581646423751
+path,8,33,Agent global,cancer-associated stroma,0.1995249406175772
+path,8,33,Agent global,colorectal adenocarcinoma epithelium,0.7015409570154095
+path,8,33,Agent paired,adipose,0.9790732436472347
+path,8,33,Agent paired,background,0.9492325855962219
+path,8,33,Agent paired,debris,0.06784660766961652
+path,8,33,Agent paired,lymphocytes,0.8091482649842271
+path,8,33,Agent paired,mucus,0.7739130434782608
+path,8,33,Agent paired,smooth muscle,0.3733108108108108
+path,8,33,Agent paired,normal colon mucosa,0.6612685560053981
+path,8,33,Agent paired,cancer-associated stroma,0.19002375296912113
+path,8,33,Agent paired,colorectal adenocarcinoma epithelium,0.7064071370640713
+path,8,33,Always global,adipose,0.9775784753363229
+path,8,33,Always global,background,0.9539551357733176
+path,8,33,Always global,debris,0.05604719764011799
+path,8,33,Always global,lymphocytes,0.8233438485804416
+path,8,33,Always global,mucus,0.7777777777777778
+path,8,33,Always global,smooth muscle,0.3344594594594595
+path,8,33,Always global,normal colon mucosa,0.6815114709851552
+path,8,33,Always global,cancer-associated stroma,0.19714964370546317
+path,8,33,Always global,colorectal adenocarcinoma epithelium,0.7015409570154095
+path,8,33,Always paired,adipose,0.9641255605381166
+path,8,33,Always paired,background,0.9468713105076741
+path,8,33,Always paired,debris,0.09144542772861357
+path,8,33,Always paired,lymphocytes,0.7744479495268138
+path,8,33,Always paired,mucus,0.7333333333333333
+path,8,33,Always paired,smooth muscle,0.34797297297297297
+path,8,33,Always paired,normal colon mucosa,0.6221322537112011
+path,8,33,Always paired,cancer-associated stroma,0.19239904988123516
+path,8,33,Always paired,colorectal adenocarcinoma epithelium,0.7047850770478508
+path,8,33,Random gate paired,adipose,0.9813153961136024
+path,8,33,Random gate paired,background,0.9515938606847698
+path,8,33,Random gate paired,debris,0.0471976401179941
+path,8,33,Random gate paired,lymphocytes,0.8296529968454258
+path,8,33,Random gate paired,mucus,0.7768115942028986
+path,8,33,Random gate paired,smooth muscle,0.34628378378378377
+path,8,33,Random gate paired,normal colon mucosa,0.6734143049932524
+path,8,33,Random gate paired,cancer-associated stroma,0.17814726840855108
+path,8,33,Random gate paired,colorectal adenocarcinoma epithelium,0.7031630170316302
+path,8,44,ImageNet ResNet-18 linear,adipose,0.9940209267563528
+path,8,44,ImageNet ResNet-18 linear,background,0.9811097992916175
+path,8,44,ImageNet ResNet-18 linear,debris,0.23303834808259588
+path,8,44,ImageNet ResNet-18 linear,lymphocytes,0.8138801261829653
+path,8,44,ImageNet ResNet-18 linear,mucus,0.808695652173913
+path,8,44,ImageNet ResNet-18 linear,smooth muscle,0.527027027027027
+path,8,44,ImageNet ResNet-18 linear,normal colon mucosa,0.7341430499325237
+path,8,44,ImageNet ResNet-18 linear,cancer-associated stroma,0.30403800475059384
+path,8,44,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.2303325223033252
+path,8,44,Nearest prototype,adipose,0.9857997010463379
+path,8,44,Nearest prototype,background,0.9728453364817001
+path,8,44,Nearest prototype,debris,0.20353982300884957
+path,8,44,Nearest prototype,lymphocytes,0.7665615141955836
+path,8,44,Nearest prototype,mucus,0.8144927536231884
+path,8,44,Nearest prototype,smooth muscle,0.3952702702702703
+path,8,44,Nearest prototype,normal colon mucosa,0.6774628879892037
+path,8,44,Nearest prototype,cancer-associated stroma,0.41092636579572445
+path,8,44,Nearest prototype,colorectal adenocarcinoma epithelium,0.2660178426601784
+path,8,44,Cosine 5-NN,adipose,0.984304932735426
+path,8,44,Cosine 5-NN,background,0.9716646989374262
+path,8,44,Cosine 5-NN,debris,0.18289085545722714
+path,8,44,Cosine 5-NN,lymphocytes,0.7208201892744479
+path,8,44,Cosine 5-NN,mucus,0.5826086956521739
+path,8,44,Cosine 5-NN,smooth muscle,0.36486486486486486
+path,8,44,Cosine 5-NN,normal colon mucosa,0.47233468286099867
+path,8,44,Cosine 5-NN,cancer-associated stroma,0.21377672209026127
+path,8,44,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.42984590429845904
+path,8,44,Ridge classifier,adipose,0.9910313901345291
+path,8,44,Ridge classifier,background,0.9940968122786304
+path,8,44,Ridge classifier,debris,0.2536873156342183
+path,8,44,Ridge classifier,lymphocytes,0.8485804416403786
+path,8,44,Ridge classifier,mucus,0.7323671497584541
+path,8,44,Ridge classifier,smooth muscle,0.6300675675675675
+path,8,44,Ridge classifier,normal colon mucosa,0.7017543859649122
+path,8,44,Ridge classifier,cancer-associated stroma,0.21140142517814728
+path,8,44,Ridge classifier,colorectal adenocarcinoma epithelium,0.31305758313057586
+path,8,44,Linear SVM,adipose,0.9962630792227205
+path,8,44,Linear SVM,background,0.9952774498229043
+path,8,44,Linear SVM,debris,0.1415929203539823
+path,8,44,Linear SVM,lymphocytes,0.8675078864353313
+path,8,44,Linear SVM,mucus,0.7507246376811594
+path,8,44,Linear SVM,smooth muscle,0.597972972972973
+path,8,44,Linear SVM,normal colon mucosa,0.7651821862348178
+path,8,44,Linear SVM,cancer-associated stroma,0.19239904988123516
+path,8,44,Linear SVM,colorectal adenocarcinoma epithelium,0.10543390105433902
+path,8,44,Agent global,adipose,0.992526158445441
+path,8,44,Agent global,background,0.9822904368358913
+path,8,44,Agent global,debris,0.24778761061946902
+path,8,44,Agent global,lymphocytes,0.805993690851735
+path,8,44,Agent global,mucus,0.8028985507246377
+path,8,44,Agent global,smooth muscle,0.5202702702702703
+path,8,44,Agent global,normal colon mucosa,0.6963562753036437
+path,8,44,Agent global,cancer-associated stroma,0.30403800475059384
+path,8,44,Agent global,colorectal adenocarcinoma epithelium,0.27169505271695055
+path,8,44,Agent paired,adipose,0.992526158445441
+path,8,44,Agent paired,background,0.9811097992916175
+path,8,44,Agent paired,debris,0.2359882005899705
+path,8,44,Agent paired,lymphocytes,0.8138801261829653
+path,8,44,Agent paired,mucus,0.8096618357487922
+path,8,44,Agent paired,smooth muscle,0.5253378378378378
+path,8,44,Agent paired,normal colon mucosa,0.7139001349527665
+path,8,44,Agent paired,cancer-associated stroma,0.3254156769596199
+path,8,44,Agent paired,colorectal adenocarcinoma epithelium,0.29764801297648014
+path,8,44,Always global,adipose,0.9910313901345291
+path,8,44,Always global,background,0.9822904368358913
+path,8,44,Always global,debris,0.2536873156342183
+path,8,44,Always global,lymphocytes,0.7996845425867508
+path,8,44,Always global,mucus,0.7758454106280194
+path,8,44,Always global,smooth muscle,0.49493243243243246
+path,8,44,Always global,normal colon mucosa,0.6558704453441295
+path,8,44,Always global,cancer-associated stroma,0.30403800475059384
+path,8,44,Always global,colorectal adenocarcinoma epithelium,0.33657745336577455
+path,8,44,Always paired,adipose,0.992526158445441
+path,8,44,Always paired,background,0.9811097992916175
+path,8,44,Always paired,debris,0.2359882005899705
+path,8,44,Always paired,lymphocytes,0.8154574132492114
+path,8,44,Always paired,mucus,0.7990338164251207
+path,8,44,Always paired,smooth muscle,0.518581081081081
+path,8,44,Always paired,normal colon mucosa,0.699055330634278
+path,8,44,Always paired,cancer-associated stroma,0.3254156769596199
+path,8,44,Always paired,colorectal adenocarcinoma epithelium,0.38767234387672345
+path,8,44,Random gate paired,adipose,0.9940209267563528
+path,8,44,Random gate paired,background,0.9811097992916175
+path,8,44,Random gate paired,debris,0.2536873156342183
+path,8,44,Random gate paired,lymphocytes,0.8138801261829653
+path,8,44,Random gate paired,mucus,0.8038647342995169
+path,8,44,Random gate paired,smooth muscle,0.5304054054054054
+path,8,44,Random gate paired,normal colon mucosa,0.7233468286099866
+path,8,44,Random gate paired,cancer-associated stroma,0.31353919239904987
+path,8,44,Random gate paired,colorectal adenocarcinoma epithelium,0.2798053527980535
+path,8,55,ImageNet ResNet-18 linear,adipose,0.9245142002989537
+path,8,55,ImageNet ResNet-18 linear,background,0.9811097992916175
+path,8,55,ImageNet ResNet-18 linear,debris,0.3805309734513274
+path,8,55,ImageNet ResNet-18 linear,lymphocytes,0.7586750788643533
+path,8,55,ImageNet ResNet-18 linear,mucus,0.6144927536231884
+path,8,55,ImageNet ResNet-18 linear,smooth muscle,0.22466216216216217
+path,8,55,ImageNet ResNet-18 linear,normal colon mucosa,0.46288798920377866
+path,8,55,ImageNet ResNet-18 linear,cancer-associated stroma,0.37292161520190026
+path,8,55,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.7234387672343877
+path,8,55,Nearest prototype,adipose,0.945440956651719
+path,8,55,Nearest prototype,background,0.820543093270366
+path,8,55,Nearest prototype,debris,0.44542772861356933
+path,8,55,Nearest prototype,lymphocytes,0.7050473186119873
+path,8,55,Nearest prototype,mucus,0.4444444444444444
+path,8,55,Nearest prototype,smooth muscle,0.2516891891891892
+path,8,55,Nearest prototype,normal colon mucosa,0.4885290148448043
+path,8,55,Nearest prototype,cancer-associated stroma,0.36104513064133015
+path,8,55,Nearest prototype,colorectal adenocarcinoma epithelium,0.6228710462287105
+path,8,55,Cosine 5-NN,adipose,0.9387144992526159
+path,8,55,Cosine 5-NN,background,0.8902007083825265
+path,8,55,Cosine 5-NN,debris,0.32448377581120946
+path,8,55,Cosine 5-NN,lymphocytes,0.7287066246056783
+path,8,55,Cosine 5-NN,mucus,0.20579710144927535
+path,8,55,Cosine 5-NN,smooth muscle,0.31925675675675674
+path,8,55,Cosine 5-NN,normal colon mucosa,0.5033738191632928
+path,8,55,Cosine 5-NN,cancer-associated stroma,0.2589073634204275
+path,8,55,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.6512570965125709
+path,8,55,Ridge classifier,adipose,0.9237668161434978
+path,8,55,Ridge classifier,background,0.9893742621015348
+path,8,55,Ridge classifier,debris,0.2831858407079646
+path,8,55,Ridge classifier,lymphocytes,0.8217665615141956
+path,8,55,Ridge classifier,mucus,0.6792270531400966
+path,8,55,Ridge classifier,smooth muscle,0.23817567567567569
+path,8,55,Ridge classifier,normal colon mucosa,0.45614035087719296
+path,8,55,Ridge classifier,cancer-associated stroma,0.34679334916864607
+path,8,55,Ridge classifier,colorectal adenocarcinoma epithelium,0.8021086780210868
+path,8,55,Linear SVM,adipose,0.968609865470852
+path,8,55,Linear SVM,background,0.9905548996458088
+path,8,55,Linear SVM,debris,0.3392330383480826
+path,8,55,Linear SVM,lymphocytes,0.8359621451104101
+path,8,55,Linear SVM,mucus,0.6589371980676328
+path,8,55,Linear SVM,smooth muscle,0.1858108108108108
+path,8,55,Linear SVM,normal colon mucosa,0.43454790823211875
+path,8,55,Linear SVM,cancer-associated stroma,0.3657957244655582
+path,8,55,Linear SVM,colorectal adenocarcinoma epithelium,0.7607461476074615
+path,8,55,Agent global,adipose,0.9342301943198804
+path,8,55,Agent global,background,0.9799291617473436
+path,8,55,Agent global,debris,0.35988200589970504
+path,8,55,Agent global,lymphocytes,0.7649842271293376
+path,8,55,Agent global,mucus,0.5700483091787439
+path,8,55,Agent global,smooth muscle,0.2483108108108108
+path,8,55,Agent global,normal colon mucosa,0.47908232118758437
+path,8,55,Agent global,cancer-associated stroma,0.36104513064133015
+path,8,55,Agent global,colorectal adenocarcinoma epithelium,0.7250608272506083
+path,8,55,Agent paired,adipose,0.9245142002989537
+path,8,55,Agent paired,background,0.9775678866587958
+path,8,55,Agent paired,debris,0.3805309734513274
+path,8,55,Agent paired,lymphocytes,0.7586750788643533
+path,8,55,Agent paired,mucus,0.6135265700483091
+path,8,55,Agent paired,smooth muscle,0.22466216216216217
+path,8,55,Agent paired,normal colon mucosa,0.46288798920377866
+path,8,55,Agent paired,cancer-associated stroma,0.38004750593824227
+path,8,55,Agent paired,colorectal adenocarcinoma epithelium,0.7242497972424979
+path,8,55,Always global,adipose,0.9357249626307922
+path,8,55,Always global,background,0.9574970484061394
+path,8,55,Always global,debris,0.36283185840707965
+path,8,55,Always global,lymphocytes,0.7697160883280757
+path,8,55,Always global,mucus,0.4966183574879227
+path,8,55,Always global,smooth muscle,0.2635135135135135
+path,8,55,Always global,normal colon mucosa,0.49122807017543857
+path,8,55,Always global,cancer-associated stroma,0.34679334916864607
+path,8,55,Always global,colorectal adenocarcinoma epithelium,0.7193836171938361
+path,8,55,Always paired,adipose,0.9245142002989537
+path,8,55,Always paired,background,0.9763872491145218
+path,8,55,Always paired,debris,0.3805309734513274
+path,8,55,Always paired,lymphocytes,0.7586750788643533
+path,8,55,Always paired,mucus,0.6067632850241546
+path,8,55,Always paired,smooth muscle,0.22466216216216217
+path,8,55,Always paired,normal colon mucosa,0.46288798920377866
+path,8,55,Always paired,cancer-associated stroma,0.38004750593824227
+path,8,55,Always paired,colorectal adenocarcinoma epithelium,0.7258718572587186
+path,8,55,Random gate paired,adipose,0.9245142002989537
+path,8,55,Random gate paired,background,0.9811097992916175
+path,8,55,Random gate paired,debris,0.3805309734513274
+path,8,55,Random gate paired,lymphocytes,0.7586750788643533
+path,8,55,Random gate paired,mucus,0.6125603864734299
+path,8,55,Random gate paired,smooth muscle,0.22466216216216217
+path,8,55,Random gate paired,normal colon mucosa,0.46288798920377866
+path,8,55,Random gate paired,cancer-associated stroma,0.37292161520190026
+path,8,55,Random gate paired,colorectal adenocarcinoma epithelium,0.7234387672343877
+path,16,11,ImageNet ResNet-18 linear,adipose,0.9663677130044843
+path,16,11,ImageNet ResNet-18 linear,background,0.9940968122786304
+path,16,11,ImageNet ResNet-18 linear,debris,0.4247787610619469
+path,16,11,ImageNet ResNet-18 linear,lymphocytes,0.8517350157728707
+path,16,11,ImageNet ResNet-18 linear,mucus,0.7565217391304347
+path,16,11,ImageNet ResNet-18 linear,smooth muscle,0.16891891891891891
+path,16,11,ImageNet ResNet-18 linear,normal colon mucosa,0.6410256410256411
+path,16,11,ImageNet ResNet-18 linear,cancer-associated stroma,0.4156769596199525
+path,16,11,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.6415247364152473
+path,16,11,Nearest prototype,adipose,0.9618834080717489
+path,16,11,Nearest prototype,background,0.9763872491145218
+path,16,11,Nearest prototype,debris,0.3392330383480826
+path,16,11,Nearest prototype,lymphocytes,0.8359621451104101
+path,16,11,Nearest prototype,mucus,0.6434782608695652
+path,16,11,Nearest prototype,smooth muscle,0.1554054054054054
+path,16,11,Nearest prototype,normal colon mucosa,0.6842105263157895
+path,16,11,Nearest prototype,cancer-associated stroma,0.42042755344418054
+path,16,11,Nearest prototype,colorectal adenocarcinoma epithelium,0.6269261962692619
+path,16,11,Cosine 5-NN,adipose,0.9715994020926756
+path,16,11,Cosine 5-NN,background,0.9811097992916175
+path,16,11,Cosine 5-NN,debris,0.23893805309734514
+path,16,11,Cosine 5-NN,lymphocytes,0.6987381703470031
+path,16,11,Cosine 5-NN,mucus,0.629951690821256
+path,16,11,Cosine 5-NN,smooth muscle,0.21283783783783783
+path,16,11,Cosine 5-NN,normal colon mucosa,0.6761133603238867
+path,16,11,Cosine 5-NN,cancer-associated stroma,0.4346793349168646
+path,16,11,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.570154095701541
+path,16,11,Ridge classifier,adipose,0.9573991031390134
+path,16,11,Ridge classifier,background,0.9964580873671782
+path,16,11,Ridge classifier,debris,0.17994100294985252
+path,16,11,Ridge classifier,lymphocytes,0.916403785488959
+path,16,11,Ridge classifier,mucus,0.8009661835748793
+path,16,11,Ridge classifier,smooth muscle,0.21621621621621623
+path,16,11,Ridge classifier,normal colon mucosa,0.524966261808367
+path,16,11,Ridge classifier,cancer-associated stroma,0.4014251781472684
+path,16,11,Ridge classifier,colorectal adenocarcinoma epithelium,0.6942416869424168
+path,16,11,Linear SVM,adipose,0.976831091180867
+path,16,11,Linear SVM,background,0.9964580873671782
+path,16,11,Linear SVM,debris,0.2743362831858407
+path,16,11,Linear SVM,lymphocytes,0.9227129337539433
+path,16,11,Linear SVM,mucus,0.7806763285024154
+path,16,11,Linear SVM,smooth muscle,0.19425675675675674
+path,16,11,Linear SVM,normal colon mucosa,0.5317139001349528
+path,16,11,Linear SVM,cancer-associated stroma,0.4014251781472684
+path,16,11,Linear SVM,colorectal adenocarcinoma epithelium,0.6658556366585564
+path,16,11,Agent global,adipose,0.968609865470852
+path,16,11,Agent global,background,0.9881936245572609
+path,16,11,Agent global,debris,0.3392330383480826
+path,16,11,Agent global,lymphocytes,0.8249211356466877
+path,16,11,Agent global,mucus,0.7256038647342995
+path,16,11,Agent global,smooth muscle,0.19087837837837837
+path,16,11,Agent global,normal colon mucosa,0.659919028340081
+path,16,11,Agent global,cancer-associated stroma,0.4346793349168646
+path,16,11,Agent global,colorectal adenocarcinoma epithelium,0.6253041362530414
+path,16,11,Agent paired,adipose,0.9678624813153961
+path,16,11,Agent paired,background,0.9893742621015348
+path,16,11,Agent paired,debris,0.3303834808259587
+path,16,11,Agent paired,lymphocytes,0.8280757097791798
+path,16,11,Agent paired,mucus,0.7294685990338164
+path,16,11,Agent paired,smooth muscle,0.1891891891891892
+path,16,11,Agent paired,normal colon mucosa,0.6585695006747638
+path,16,11,Agent paired,cancer-associated stroma,0.44418052256532065
+path,16,11,Agent paired,colorectal adenocarcinoma epithelium,0.6212489862124899
+path,16,11,Always global,adipose,0.9708520179372198
+path,16,11,Always global,background,0.9834710743801653
+path,16,11,Always global,debris,0.2920353982300885
+path,16,11,Always global,lymphocytes,0.7034700315457413
+path,16,11,Always global,mucus,0.6628019323671498
+path,16,11,Always global,smooth muscle,0.20101351351351351
+path,16,11,Always global,normal colon mucosa,0.6707152496626181
+path,16,11,Always global,cancer-associated stroma,0.4346793349168646
+path,16,11,Always global,colorectal adenocarcinoma epithelium,0.5871857258718572
+path,16,11,Always paired,adipose,0.9715994020926756
+path,16,11,Always paired,background,0.9834710743801653
+path,16,11,Always paired,debris,0.28023598820059
+path,16,11,Always paired,lymphocytes,0.7239747634069401
+path,16,11,Always paired,mucus,0.6685990338164252
+path,16,11,Always paired,smooth muscle,0.20439189189189189
+path,16,11,Always paired,normal colon mucosa,0.6666666666666666
+path,16,11,Always paired,cancer-associated stroma,0.44655581947743467
+path,16,11,Always paired,colorectal adenocarcinoma epithelium,0.5669099756690997
+path,16,11,Random gate paired,adipose,0.9641255605381166
+path,16,11,Random gate paired,background,0.9893742621015348
+path,16,11,Random gate paired,debris,0.3864306784660767
+path,16,11,Random gate paired,lymphocytes,0.8138801261829653
+path,16,11,Random gate paired,mucus,0.736231884057971
+path,16,11,Random gate paired,smooth muscle,0.18074324324324326
+path,16,11,Random gate paired,normal colon mucosa,0.6491228070175439
+path,16,11,Random gate paired,cancer-associated stroma,0.41330166270783847
+path,16,11,Random gate paired,colorectal adenocarcinoma epithelium,0.6277372262773723
+path,16,22,ImageNet ResNet-18 linear,adipose,0.9835575485799701
+path,16,22,ImageNet ResNet-18 linear,background,0.9822904368358913
+path,16,22,ImageNet ResNet-18 linear,debris,0.31563421828908556
+path,16,22,ImageNet ResNet-18 linear,lymphocytes,0.7870662460567823
+path,16,22,ImageNet ResNet-18 linear,mucus,0.7574879227053141
+path,16,22,ImageNet ResNet-18 linear,smooth muscle,0.5591216216216216
+path,16,22,ImageNet ResNet-18 linear,normal colon mucosa,0.6207827260458839
+path,16,22,ImageNet ResNet-18 linear,cancer-associated stroma,0.36104513064133015
+path,16,22,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.6885644768856448
+path,16,22,Nearest prototype,adipose,0.9663677130044843
+path,16,22,Nearest prototype,background,0.9752066115702479
+path,16,22,Nearest prototype,debris,0.3008849557522124
+path,16,22,Nearest prototype,lymphocytes,0.7302839116719243
+path,16,22,Nearest prototype,mucus,0.6898550724637681
+path,16,22,Nearest prototype,smooth muscle,0.3766891891891892
+path,16,22,Nearest prototype,normal colon mucosa,0.6275303643724697
+path,16,22,Nearest prototype,cancer-associated stroma,0.35629453681710216
+path,16,22,Nearest prototype,colorectal adenocarcinoma epithelium,0.6682887266828873
+path,16,22,Cosine 5-NN,adipose,0.9820627802690582
+path,16,22,Cosine 5-NN,background,0.9492325855962219
+path,16,22,Cosine 5-NN,debris,0.25663716814159293
+path,16,22,Cosine 5-NN,lymphocytes,0.6025236593059937
+path,16,22,Cosine 5-NN,mucus,0.6714975845410628
+path,16,22,Cosine 5-NN,smooth muscle,0.20608108108108109
+path,16,22,Cosine 5-NN,normal colon mucosa,0.5762483130904184
+path,16,22,Cosine 5-NN,cancer-associated stroma,0.4679334916864608
+path,16,22,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.5166261151662611
+path,16,22,Ridge classifier,adipose,0.9820627802690582
+path,16,22,Ridge classifier,background,0.9940968122786304
+path,16,22,Ridge classifier,debris,0.27728613569321536
+path,16,22,Ridge classifier,lymphocytes,0.7917981072555205
+path,16,22,Ridge classifier,mucus,0.7681159420289855
+path,16,22,Ridge classifier,smooth muscle,0.5945945945945946
+path,16,22,Ridge classifier,normal colon mucosa,0.5654520917678812
+path,16,22,Ridge classifier,cancer-associated stroma,0.32066508313539194
+path,16,22,Ridge classifier,colorectal adenocarcinoma epithelium,0.6707218167072182
+path,16,22,Linear SVM,adipose,0.9917787742899851
+path,16,22,Linear SVM,background,0.9952774498229043
+path,16,22,Linear SVM,debris,0.22713864306784662
+path,16,22,Linear SVM,lymphocytes,0.8454258675078864
+path,16,22,Linear SVM,mucus,0.7652173913043478
+path,16,22,Linear SVM,smooth muscle,0.5523648648648649
+path,16,22,Linear SVM,normal colon mucosa,0.5681511470985156
+path,16,22,Linear SVM,cancer-associated stroma,0.334916864608076
+path,16,22,Linear SVM,colorectal adenocarcinoma epithelium,0.6593673965936739
+path,16,22,Agent global,adipose,0.9865470852017937
+path,16,22,Agent global,background,0.9940968122786304
+path,16,22,Agent global,debris,0.26548672566371684
+path,16,22,Agent global,lymphocytes,0.7255520504731862
+path,16,22,Agent global,mucus,0.7391304347826086
+path,16,22,Agent global,smooth muscle,0.4239864864864865
+path,16,22,Agent global,normal colon mucosa,0.6342780026990553
+path,16,22,Agent global,cancer-associated stroma,0.3919239904988123
+path,16,22,Agent global,colorectal adenocarcinoma epithelium,0.6528791565287916
+path,16,22,Agent paired,adipose,0.9872944693572496
+path,16,22,Agent paired,background,0.9940968122786304
+path,16,22,Agent paired,debris,0.2743362831858407
+path,16,22,Agent paired,lymphocytes,0.7255520504731862
+path,16,22,Agent paired,mucus,0.7458937198067633
+path,16,22,Agent paired,smooth muscle,0.4172297297297297
+path,16,22,Agent paired,normal colon mucosa,0.6410256410256411
+path,16,22,Agent paired,cancer-associated stroma,0.40617577197149646
+path,16,22,Agent paired,colorectal adenocarcinoma epithelium,0.6658556366585564
+path,16,22,Always global,adipose,0.9828101644245142
+path,16,22,Always global,background,0.9704840613931524
+path,16,22,Always global,debris,0.21238938053097345
+path,16,22,Always global,lymphocytes,0.5930599369085173
+path,16,22,Always global,mucus,0.6946859903381642
+path,16,22,Always global,smooth muscle,0.2972972972972973
+path,16,22,Always global,normal colon mucosa,0.5964912280701754
+path,16,22,Always global,cancer-associated stroma,0.3847980997624703
+path,16,22,Always global,colorectal adenocarcinoma epithelium,0.5587996755879967
+path,16,22,Always paired,adipose,0.9835575485799701
+path,16,22,Always paired,background,0.9634002361275088
+path,16,22,Always paired,debris,0.22713864306784662
+path,16,22,Always paired,lymphocytes,0.5962145110410094
+path,16,22,Always paired,mucus,0.7043478260869566
+path,16,22,Always paired,smooth muscle,0.28547297297297297
+path,16,22,Always paired,normal colon mucosa,0.6059379217273954
+path,16,22,Always paired,cancer-associated stroma,0.4180522565320665
+path,16,22,Always paired,colorectal adenocarcinoma epithelium,0.5790754257907542
+path,16,22,Random gate paired,adipose,0.9835575485799701
+path,16,22,Random gate paired,background,0.9799291617473436
+path,16,22,Random gate paired,debris,0.28023598820059
+path,16,22,Random gate paired,lymphocytes,0.7302839116719243
+path,16,22,Random gate paired,mucus,0.744927536231884
+path,16,22,Random gate paired,smooth muscle,0.47466216216216217
+path,16,22,Random gate paired,normal colon mucosa,0.6126855600539811
+path,16,22,Random gate paired,cancer-associated stroma,0.3824228028503563
+path,16,22,Random gate paired,colorectal adenocarcinoma epithelium,0.6520681265206812
+path,16,33,ImageNet ResNet-18 linear,adipose,0.9887892376681614
+path,16,33,ImageNet ResNet-18 linear,background,0.961038961038961
+path,16,33,ImageNet ResNet-18 linear,debris,0.12094395280235988
+path,16,33,ImageNet ResNet-18 linear,lymphocytes,0.8958990536277602
+path,16,33,ImageNet ResNet-18 linear,mucus,0.7420289855072464
+path,16,33,ImageNet ResNet-18 linear,smooth muscle,0.4797297297297297
+path,16,33,ImageNet ResNet-18 linear,normal colon mucosa,0.6612685560053981
+path,16,33,ImageNet ResNet-18 linear,cancer-associated stroma,0.2375296912114014
+path,16,33,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.7631792376317924
+path,16,33,Nearest prototype,adipose,0.9753363228699552
+path,16,33,Nearest prototype,background,0.9244391971664699
+path,16,33,Nearest prototype,debris,0.20353982300884957
+path,16,33,Nearest prototype,lymphocytes,0.832807570977918
+path,16,33,Nearest prototype,mucus,0.7178743961352657
+path,16,33,Nearest prototype,smooth muscle,0.3885135135135135
+path,16,33,Nearest prototype,normal colon mucosa,0.6774628879892037
+path,16,33,Nearest prototype,cancer-associated stroma,0.25415676959619954
+path,16,33,Nearest prototype,colorectal adenocarcinoma epithelium,0.7550689375506894
+path,16,33,Cosine 5-NN,adipose,0.9633781763826607
+path,16,33,Cosine 5-NN,background,0.9456906729634003
+path,16,33,Cosine 5-NN,debris,0.18584070796460178
+path,16,33,Cosine 5-NN,lymphocytes,0.8359621451104101
+path,16,33,Cosine 5-NN,mucus,0.6009661835748792
+path,16,33,Cosine 5-NN,smooth muscle,0.4814189189189189
+path,16,33,Cosine 5-NN,normal colon mucosa,0.5937921727395412
+path,16,33,Cosine 5-NN,cancer-associated stroma,0.2209026128266033
+path,16,33,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.6593673965936739
+path,16,33,Ridge classifier,adipose,0.984304932735426
+path,16,33,Ridge classifier,background,0.9940968122786304
+path,16,33,Ridge classifier,debris,0.08849557522123894
+path,16,33,Ridge classifier,lymphocytes,0.9589905362776026
+path,16,33,Ridge classifier,mucus,0.8019323671497585
+path,16,33,Ridge classifier,smooth muscle,0.5118243243243243
+path,16,33,Ridge classifier,normal colon mucosa,0.6180836707152496
+path,16,33,Ridge classifier,cancer-associated stroma,0.21140142517814728
+path,16,33,Ridge classifier,colorectal adenocarcinoma epithelium,0.7315490673154906
+path,16,33,Linear SVM,adipose,0.9910313901345291
+path,16,33,Linear SVM,background,0.9952774498229043
+path,16,33,Linear SVM,debris,0.07079646017699115
+path,16,33,Linear SVM,lymphocytes,0.9511041009463722
+path,16,33,Linear SVM,mucus,0.7893719806763285
+path,16,33,Linear SVM,smooth muscle,0.47297297297297297
+path,16,33,Linear SVM,normal colon mucosa,0.6126855600539811
+path,16,33,Linear SVM,cancer-associated stroma,0.20665083135391923
+path,16,33,Linear SVM,colorectal adenocarcinoma epithelium,0.7356042173560422
+path,16,33,Agent global,adipose,0.9895366218236173
+path,16,33,Agent global,background,0.9598583234946871
+path,16,33,Agent global,debris,0.12979351032448377
+path,16,33,Agent global,lymphocytes,0.88801261829653
+path,16,33,Agent global,mucus,0.7275362318840579
+path,16,33,Agent global,smooth muscle,0.5033783783783784
+path,16,33,Agent global,normal colon mucosa,0.6693657219973009
+path,16,33,Agent global,cancer-associated stroma,0.24703087885985747
+path,16,33,Agent global,colorectal adenocarcinoma epithelium,0.7493917274939172
+path,16,33,Agent paired,adipose,0.9887892376681614
+path,16,33,Agent paired,background,0.9586776859504132
+path,16,33,Agent paired,debris,0.12094395280235988
+path,16,33,Agent paired,lymphocytes,0.8974763406940063
+path,16,33,Agent paired,mucus,0.7420289855072464
+path,16,33,Agent paired,smooth muscle,0.4847972972972973
+path,16,33,Agent paired,normal colon mucosa,0.659919028340081
+path,16,33,Agent paired,cancer-associated stroma,0.23515439429928742
+path,16,33,Agent paired,colorectal adenocarcinoma epithelium,0.7664233576642335
+path,16,33,Always global,adipose,0.9880418535127056
+path,16,33,Always global,background,0.9551357733175915
+path,16,33,Always global,debris,0.13864306784660768
+path,16,33,Always global,lymphocytes,0.8722397476340694
+path,16,33,Always global,mucus,0.7111111111111111
+path,16,33,Always global,smooth muscle,0.5135135135135135
+path,16,33,Always global,normal colon mucosa,0.6626180836707153
+path,16,33,Always global,cancer-associated stroma,0.24703087885985747
+path,16,33,Always global,colorectal adenocarcinoma epithelium,0.732360097323601
+path,16,33,Always paired,adipose,0.9865470852017937
+path,16,33,Always paired,background,0.9586776859504132
+path,16,33,Always paired,debris,0.12094395280235988
+path,16,33,Always paired,lymphocytes,0.8943217665615142
+path,16,33,Always paired,mucus,0.7410628019323672
+path,16,33,Always paired,smooth muscle,0.4847972972972973
+path,16,33,Always paired,normal colon mucosa,0.6558704453441295
+path,16,33,Always paired,cancer-associated stroma,0.23515439429928742
+path,16,33,Always paired,colorectal adenocarcinoma epithelium,0.7664233576642335
+path,16,33,Random gate paired,adipose,0.9895366218236173
+path,16,33,Random gate paired,background,0.961038961038961
+path,16,33,Random gate paired,debris,0.12094395280235988
+path,16,33,Random gate paired,lymphocytes,0.8958990536277602
+path,16,33,Random gate paired,mucus,0.7410628019323672
+path,16,33,Random gate paired,smooth muscle,0.4831081081081081
+path,16,33,Random gate paired,normal colon mucosa,0.6572199730094467
+path,16,33,Random gate paired,cancer-associated stroma,0.2375296912114014
+path,16,33,Random gate paired,colorectal adenocarcinoma epithelium,0.7631792376317924
+path,16,44,ImageNet ResNet-18 linear,adipose,0.9910313901345291
+path,16,44,ImageNet ResNet-18 linear,background,0.9952774498229043
+path,16,44,ImageNet ResNet-18 linear,debris,0.2831858407079646
+path,16,44,ImageNet ResNet-18 linear,lymphocytes,0.8170347003154574
+path,16,44,ImageNet ResNet-18 linear,mucus,0.8260869565217391
+path,16,44,ImageNet ResNet-18 linear,smooth muscle,0.46452702702702703
+path,16,44,ImageNet ResNet-18 linear,normal colon mucosa,0.6666666666666666
+path,16,44,ImageNet ResNet-18 linear,cancer-associated stroma,0.36342042755344417
+path,16,44,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.7145174371451744
+path,16,44,Nearest prototype,adipose,0.9850523168908819
+path,16,44,Nearest prototype,background,0.9811097992916175
+path,16,44,Nearest prototype,debris,0.25073746312684364
+path,16,44,Nearest prototype,lymphocytes,0.8154574132492114
+path,16,44,Nearest prototype,mucus,0.7932367149758454
+path,16,44,Nearest prototype,smooth muscle,0.3530405405405405
+path,16,44,Nearest prototype,normal colon mucosa,0.6558704453441295
+path,16,44,Nearest prototype,cancer-associated stroma,0.4156769596199525
+path,16,44,Nearest prototype,colorectal adenocarcinoma epithelium,0.6828872668288727
+path,16,44,Cosine 5-NN,adipose,0.9798206278026906
+path,16,44,Cosine 5-NN,background,0.9929161747343566
+path,16,44,Cosine 5-NN,debris,0.17994100294985252
+path,16,44,Cosine 5-NN,lymphocytes,0.7791798107255521
+path,16,44,Cosine 5-NN,mucus,0.7371980676328502
+path,16,44,Cosine 5-NN,smooth muscle,0.23648648648648649
+path,16,44,Cosine 5-NN,normal colon mucosa,0.5843454790823212
+path,16,44,Cosine 5-NN,cancer-associated stroma,0.3681710213776722
+path,16,44,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.6309813463098135
+path,16,44,Ridge classifier,adipose,0.9850523168908819
+path,16,44,Ridge classifier,background,0.9952774498229043
+path,16,44,Ridge classifier,debris,0.19174041297935104
+path,16,44,Ridge classifier,lymphocytes,0.861198738170347
+path,16,44,Ridge classifier,mucus,0.8164251207729468
+path,16,44,Ridge classifier,smooth muscle,0.518581081081081
+path,16,44,Ridge classifier,normal colon mucosa,0.6734143049932524
+path,16,44,Ridge classifier,cancer-associated stroma,0.32304038004750596
+path,16,44,Ridge classifier,colorectal adenocarcinoma epithelium,0.6918085969180859
+path,16,44,Linear SVM,adipose,0.9940209267563528
+path,16,44,Linear SVM,background,0.9976387249114522
+path,16,44,Linear SVM,debris,0.15634218289085547
+path,16,44,Linear SVM,lymphocytes,0.886435331230284
+path,16,44,Linear SVM,mucus,0.8202898550724638
+path,16,44,Linear SVM,smooth muscle,0.4814189189189189
+path,16,44,Linear SVM,normal colon mucosa,0.7139001349527665
+path,16,44,Linear SVM,cancer-associated stroma,0.3182897862232779
+path,16,44,Linear SVM,colorectal adenocarcinoma epithelium,0.6634225466342255
+path,16,44,Agent global,adipose,0.9910313901345291
+path,16,44,Agent global,background,0.9952774498229043
+path,16,44,Agent global,debris,0.2831858407079646
+path,16,44,Agent global,lymphocytes,0.8170347003154574
+path,16,44,Agent global,mucus,0.8260869565217391
+path,16,44,Agent global,smooth muscle,0.46452702702702703
+path,16,44,Agent global,normal colon mucosa,0.6666666666666666
+path,16,44,Agent global,cancer-associated stroma,0.36342042755344417
+path,16,44,Agent global,colorectal adenocarcinoma epithelium,0.7145174371451744
+path,16,44,Agent paired,adipose,0.9895366218236173
+path,16,44,Agent paired,background,0.9952774498229043
+path,16,44,Agent paired,debris,0.2831858407079646
+path,16,44,Agent paired,lymphocytes,0.8170347003154574
+path,16,44,Agent paired,mucus,0.8260869565217391
+path,16,44,Agent paired,smooth muscle,0.46452702702702703
+path,16,44,Agent paired,normal colon mucosa,0.6666666666666666
+path,16,44,Agent paired,cancer-associated stroma,0.36342042755344417
+path,16,44,Agent paired,colorectal adenocarcinoma epithelium,0.7169505271695052
+path,16,44,Always global,adipose,0.9910313901345291
+path,16,44,Always global,background,0.9952774498229043
+path,16,44,Always global,debris,0.2831858407079646
+path,16,44,Always global,lymphocytes,0.8170347003154574
+path,16,44,Always global,mucus,0.8260869565217391
+path,16,44,Always global,smooth muscle,0.46452702702702703
+path,16,44,Always global,normal colon mucosa,0.6666666666666666
+path,16,44,Always global,cancer-associated stroma,0.36342042755344417
+path,16,44,Always global,colorectal adenocarcinoma epithelium,0.7145174371451744
+path,16,44,Always paired,adipose,0.9895366218236173
+path,16,44,Always paired,background,0.9952774498229043
+path,16,44,Always paired,debris,0.2831858407079646
+path,16,44,Always paired,lymphocytes,0.8170347003154574
+path,16,44,Always paired,mucus,0.8260869565217391
+path,16,44,Always paired,smooth muscle,0.46452702702702703
+path,16,44,Always paired,normal colon mucosa,0.6666666666666666
+path,16,44,Always paired,cancer-associated stroma,0.36342042755344417
+path,16,44,Always paired,colorectal adenocarcinoma epithelium,0.7169505271695052
+path,16,44,Random gate paired,adipose,0.9902840059790733
+path,16,44,Random gate paired,background,0.9952774498229043
+path,16,44,Random gate paired,debris,0.2831858407079646
+path,16,44,Random gate paired,lymphocytes,0.8170347003154574
+path,16,44,Random gate paired,mucus,0.8260869565217391
+path,16,44,Random gate paired,smooth muscle,0.46452702702702703
+path,16,44,Random gate paired,normal colon mucosa,0.6666666666666666
+path,16,44,Random gate paired,cancer-associated stroma,0.36342042755344417
+path,16,44,Random gate paired,colorectal adenocarcinoma epithelium,0.716139497161395
+path,16,55,ImageNet ResNet-18 linear,adipose,0.9506726457399103
+path,16,55,ImageNet ResNet-18 linear,background,0.9905548996458088
+path,16,55,ImageNet ResNet-18 linear,debris,0.3392330383480826
+path,16,55,ImageNet ResNet-18 linear,lymphocytes,0.8343848580441641
+path,16,55,ImageNet ResNet-18 linear,mucus,0.6589371980676328
+path,16,55,ImageNet ResNet-18 linear,smooth muscle,0.16554054054054054
+path,16,55,ImageNet ResNet-18 linear,normal colon mucosa,0.5371120107962213
+path,16,55,ImageNet ResNet-18 linear,cancer-associated stroma,0.3491686460807601
+path,16,55,ImageNet ResNet-18 linear,colorectal adenocarcinoma epithelium,0.8523925385239254
+path,16,55,Nearest prototype,adipose,0.9559043348281017
+path,16,55,Nearest prototype,background,0.859504132231405
+path,16,55,Nearest prototype,debris,0.34513274336283184
+path,16,55,Nearest prototype,lymphocytes,0.8201892744479495
+path,16,55,Nearest prototype,mucus,0.5072463768115942
+path,16,55,Nearest prototype,smooth muscle,0.11148648648648649
+path,16,55,Nearest prototype,normal colon mucosa,0.5209176788124157
+path,16,55,Nearest prototype,cancer-associated stroma,0.33966745843230406
+path,16,55,Nearest prototype,colorectal adenocarcinoma epithelium,0.7858880778588808
+path,16,55,Cosine 5-NN,adipose,0.9491778774289985
+path,16,55,Cosine 5-NN,background,0.9185360094451004
+path,16,55,Cosine 5-NN,debris,0.5221238938053098
+path,16,55,Cosine 5-NN,lymphocytes,0.6608832807570978
+path,16,55,Cosine 5-NN,mucus,0.3188405797101449
+path,16,55,Cosine 5-NN,smooth muscle,0.2516891891891892
+path,16,55,Cosine 5-NN,normal colon mucosa,0.6248313090418354
+path,16,55,Cosine 5-NN,cancer-associated stroma,0.2660332541567696
+path,16,55,Cosine 5-NN,colorectal adenocarcinoma epithelium,0.6869424168694241
+path,16,55,Ridge classifier,adipose,0.9469357249626308
+path,16,55,Ridge classifier,background,0.9881936245572609
+path,16,55,Ridge classifier,debris,0.4690265486725664
+path,16,55,Ridge classifier,lymphocytes,0.8769716088328076
+path,16,55,Ridge classifier,mucus,0.7004830917874396
+path,16,55,Ridge classifier,smooth muscle,0.22297297297297297
+path,16,55,Ridge classifier,normal colon mucosa,0.5991902834008097
+path,16,55,Ridge classifier,cancer-associated stroma,0.3159144893111639
+path,16,55,Ridge classifier,colorectal adenocarcinoma epithelium,0.8426601784266018
+path,16,55,Linear SVM,adipose,0.9708520179372198
+path,16,55,Linear SVM,background,0.9940968122786304
+path,16,55,Linear SVM,debris,0.20943952802359883
+path,16,55,Linear SVM,lymphocytes,0.8911671924290221
+path,16,55,Linear SVM,mucus,0.7140096618357488
+path,16,55,Linear SVM,smooth muscle,0.15371621621621623
+path,16,55,Linear SVM,normal colon mucosa,0.5128205128205128
+path,16,55,Linear SVM,cancer-associated stroma,0.334916864608076
+path,16,55,Linear SVM,colorectal adenocarcinoma epithelium,0.8499594484995945
+path,16,55,Agent global,adipose,0.952914798206278
+path,16,55,Agent global,background,0.9893742621015348
+path,16,55,Agent global,debris,0.37168141592920356
+path,16,55,Agent global,lymphocytes,0.8375394321766562
+path,16,55,Agent global,mucus,0.6396135265700483
+path,16,55,Agent global,smooth muscle,0.16047297297297297
+path,16,55,Agent global,normal colon mucosa,0.553306342780027
+path,16,55,Agent global,cancer-associated stroma,0.34441805225653205
+path,16,55,Agent global,colorectal adenocarcinoma epithelium,0.8475263584752636
+path,16,55,Agent paired,adipose,0.9506726457399103
+path,16,55,Agent paired,background,0.9905548996458088
+path,16,55,Agent paired,debris,0.3392330383480826
+path,16,55,Agent paired,lymphocytes,0.831230283911672
+path,16,55,Agent paired,mucus,0.6579710144927536
+path,16,55,Agent paired,smooth muscle,0.16554054054054054
+path,16,55,Agent paired,normal colon mucosa,0.5371120107962213
+path,16,55,Agent paired,cancer-associated stroma,0.3491686460807601
+path,16,55,Agent paired,colorectal adenocarcinoma epithelium,0.8532035685320357
+path,16,55,Always global,adipose,0.952914798206278
+path,16,55,Always global,background,0.9858323494687131
+path,16,55,Always global,debris,0.3864306784660767
+path,16,55,Always global,lymphocytes,0.8296529968454258
+path,16,55,Always global,mucus,0.6135265700483091
+path,16,55,Always global,smooth muscle,0.16047297297297297
+path,16,55,Always global,normal colon mucosa,0.5681511470985156
+path,16,55,Always global,cancer-associated stroma,0.342042755344418
+path,16,55,Always global,colorectal adenocarcinoma epithelium,0.8304947283049473
+path,16,55,Always paired,adipose,0.9506726457399103
+path,16,55,Always paired,background,0.9905548996458088
+path,16,55,Always paired,debris,0.3392330383480826
+path,16,55,Always paired,lymphocytes,0.831230283911672
+path,16,55,Always paired,mucus,0.6579710144927536
+path,16,55,Always paired,smooth muscle,0.16554054054054054
+path,16,55,Always paired,normal colon mucosa,0.5398110661268556
+path,16,55,Always paired,cancer-associated stroma,0.3491686460807601
+path,16,55,Always paired,colorectal adenocarcinoma epithelium,0.8532035685320357
+path,16,55,Random gate paired,adipose,0.9506726457399103
+path,16,55,Random gate paired,background,0.9905548996458088
+path,16,55,Random gate paired,debris,0.3392330383480826
+path,16,55,Random gate paired,lymphocytes,0.8343848580441641
+path,16,55,Random gate paired,mucus,0.6579710144927536
+path,16,55,Random gate paired,smooth muscle,0.16554054054054054
+path,16,55,Random gate paired,normal colon mucosa,0.5398110661268556
+path,16,55,Random gate paired,cancer-associated stroma,0.3491686460807601
+path,16,55,Random gate paired,colorectal adenocarcinoma epithelium,0.8532035685320357

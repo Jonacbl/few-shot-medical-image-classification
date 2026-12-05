@@ -1,0 +1,5 @@
+open-clip-torch==2.32.0
+transformers==4.51.3
+huggingface-hub==0.34.6
+scikit-learn==1.6.1
+matplotlib==3.10.1

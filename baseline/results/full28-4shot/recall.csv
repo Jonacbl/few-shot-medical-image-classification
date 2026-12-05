@@ -1,0 +1,81 @@
+﻿dataset,shot,seed,label,recall
+derma,4,11,actinic keratosis or intraepithelial carcinoma,0.16279069767441862
+derma,4,11,basal cell carcinoma,0.24731182795698925
+derma,4,11,benign keratosis-like lesion,0.23963133640552994
+derma,4,11,dermatofibroma,0.022727272727272728
+derma,4,11,melanoma,0.15204678362573099
+derma,4,11,melanocytic nevus,0.5914096916299559
+derma,4,11,vascular lesion,0.5714285714285714
+derma,4,22,actinic keratosis or intraepithelial carcinoma,0.37209302325581395
+derma,4,22,basal cell carcinoma,0.13978494623655913
+derma,4,22,benign keratosis-like lesion,0.14746543778801843
+derma,4,22,dermatofibroma,0.0
+derma,4,22,melanoma,0.21052631578947367
+derma,4,22,melanocytic nevus,0.5209251101321586
+derma,4,22,vascular lesion,0.6285714285714286
+derma,4,33,actinic keratosis or intraepithelial carcinoma,0.046511627906976744
+derma,4,33,basal cell carcinoma,0.3978494623655914
+derma,4,33,benign keratosis-like lesion,0.059907834101382486
+derma,4,33,dermatofibroma,0.045454545454545456
+derma,4,33,melanoma,0.08771929824561403
+derma,4,33,melanocytic nevus,0.6872246696035242
+derma,4,33,vascular lesion,0.5142857142857142
+derma,4,44,actinic keratosis or intraepithelial carcinoma,0.11627906976744186
+derma,4,44,basal cell carcinoma,0.3655913978494624
+derma,4,44,benign keratosis-like lesion,0.17511520737327188
+derma,4,44,dermatofibroma,0.11363636363636363
+derma,4,44,melanoma,0.13450292397660818
+derma,4,44,melanocytic nevus,0.7466960352422908
+derma,4,44,vascular lesion,0.7714285714285715
+derma,4,55,actinic keratosis or intraepithelial carcinoma,0.20930232558139536
+derma,4,55,basal cell carcinoma,0.06451612903225806
+derma,4,55,benign keratosis-like lesion,0.28110599078341014
+derma,4,55,dermatofibroma,0.09090909090909091
+derma,4,55,melanoma,0.08771929824561403
+derma,4,55,melanocytic nevus,0.7290748898678414
+derma,4,55,vascular lesion,0.8
+path,4,11,adipose,0.8243647234678625
+path,4,11,background,0.9917355371900827
+path,4,11,debris,0.07669616519174041
+path,4,11,lymphocytes,0.7050473186119873
+path,4,11,mucus,0.3333333333333333
+path,4,11,smooth muscle,0.7702702702702703
+path,4,11,normal colon mucosa,0.5519568151147098
+path,4,11,cancer-associated stroma,0.11401425178147269
+path,4,11,colorectal adenocarcinoma epithelium,0.16707218167072183
+path,4,22,adipose,0.7301943198804185
+path,4,22,background,0.7792207792207793
+path,4,22,debris,0.18289085545722714
+path,4,22,lymphocytes,0.8817034700315457
+path,4,22,mucus,0.6985507246376812
+path,4,22,smooth muscle,0.7010135135135135
+path,4,22,normal colon mucosa,0.5074224021592443
+path,4,22,cancer-associated stroma,0.2494061757719715
+path,4,22,colorectal adenocarcinoma epithelium,0.1321978913219789
+path,4,33,adipose,0.7585949177877429
+path,4,33,background,0.9799291617473436
+path,4,33,debris,0.05604719764011799
+path,4,33,lymphocytes,0.7634069400630915
+path,4,33,mucus,0.37971014492753624
+path,4,33,smooth muscle,0.8125
+path,4,33,normal colon mucosa,0.5236167341430499
+path,4,33,cancer-associated stroma,0.16152019002375298
+path,4,33,colorectal adenocarcinoma epithelium,0.31143552311435524
+path,4,44,adipose,0.8034379671150972
+path,4,44,background,0.948051948051948
+path,4,44,debris,0.2448377581120944
+path,4,44,lymphocytes,0.5694006309148265
+path,4,44,mucus,0.3739130434782609
+path,4,44,smooth muscle,0.8260135135135135
+path,4,44,normal colon mucosa,0.573549257759784
+path,4,44,cancer-associated stroma,0.23515439429928742
+path,4,44,colorectal adenocarcinoma epithelium,0.10056772100567721
+path,4,55,adipose,0.7608370702541106
+path,4,55,background,0.9208972845336482
+path,4,55,debris,0.038348082595870206
+path,4,55,lymphocytes,0.7886435331230284
+path,4,55,mucus,0.5082125603864734
+path,4,55,smooth muscle,0.8006756756756757
+path,4,55,normal colon mucosa,0.6545209176788124
+path,4,55,cancer-associated stroma,0.2327790973871734
+path,4,55,colorectal adenocarcinoma epithelium,0.34144363341443634
