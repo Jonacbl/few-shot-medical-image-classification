@@ -10,8 +10,8 @@ from PIL import Image
 import torch
 from torch.nn.functional import normalize
 
-from agent import candidate_pairs, gaps, route
-from medical_data import load_encoder
+from .agent import candidate_pairs, gaps, route
+from .medical_data import load_encoder
 
 
 def image_feature(image, model, preprocess, device, backbone, size):

@@ -13,9 +13,9 @@ from sklearn.metrics import accuracy_score, confusion_matrix, f1_score, recall_s
 from threadpoolctl import threadpool_limits
 import torch
 
-from agent import (baseline_scores, calibrate, candidate_pairs, gaps, linear_head,
-                   lp_plus_plus_scores, route, trained_cache_scores)
-from medical_data import BIOMED, BIOMED_REVISION, MedicalData, features
+from .agent import (baseline_scores, calibrate, candidate_pairs, gaps, linear_head,
+                    lp_plus_plus_scores, route, trained_cache_scores)
+from .medical_data import BIOMED, BIOMED_REVISION, MedicalData, features
 
 
 GLOBAL = 'Agent global'

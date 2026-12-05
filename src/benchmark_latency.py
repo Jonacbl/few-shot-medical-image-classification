@@ -8,10 +8,10 @@ import numpy as np
 from PIL import Image
 import torch
 
-from agent import candidate_pairs, gaps, route
-from experiment import write_csv
-from medical_data import MedicalData, load_encoder
-from predict import image_feature
+from .agent import candidate_pairs, gaps, route
+from .experiment import write_csv
+from .medical_data import MedicalData, load_encoder
+from .predict import image_feature
 
 
 METHODS = ('Linear', 'Always global', 'Agent global', 'Agent paired')

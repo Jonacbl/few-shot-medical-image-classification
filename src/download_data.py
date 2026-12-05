@@ -8,7 +8,7 @@ import shutil
 import subprocess
 
 
-DATA = Path(__file__).resolve().parent / 'data'
+DATA = Path(__file__).resolve().parents[1] / 'data'
 ZENODO = 'https://zenodo.org/records'
 ARCHIVES = {
     ('path', 28): ('pathmnist.npz', 10519652, 205615438, 'a8b06965200029087d5bd730944a56c1'),

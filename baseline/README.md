@@ -8,8 +8,8 @@
 
 ```powershell
 $prPython = '.\.venv\Scripts\python.exe'
-& $prPython -m baseline.biodpp --output baseline/results/full28-4shot
-& $prPython -m baseline.predict_biodpp '你的病理图像.png' --model baseline/results/full28-4shot/models/path-4shot-seed11.npz
+& $prPython -m src.baseline.biodpp --output baseline/results/full28-4shot
+& $prPython -m src.baseline.predict_biodpp '你的病理图像.png' --model baseline/results/full28-4shot/models/path-4shot-seed11.npz
 ```
 
 默认跑两个数据集的完整测试集，4-shot、五个支持种子、100 轮。`--shots 4 8 16` 可扩展到其他标注预算。已有 DermaMNIST-E 原生 224×224 参考实验时，可指定 `--datasets derma --size 224 --reference results/derma224 --output baseline/results/derma224-4shot`。每轮支持集索引来自 `--reference` 的清单，种子同时控制训练批次顺序和随机裁剪。
@@ -33,4 +33,4 @@ RTX 3060 完成了两个数据集各五个种子、每个种子 100 轮训练。
 - DermaMNIST-E 使用作者的 7 类教师描述，每类 50 条，按项目标签顺序映射。PathMNIST 使用随目录提供的 H&E 教师描述，由类别级描述与表述模板组合生成。两套模板均独立于测试样本。作者教师模板源文件 SHA-256 为 `176e4b0dafc0d9e71da9f9622145eb0d5cebd655a85a70e9b57812b1fabae4ea`。 [作者模板](https://github.com/Miaopingyi/BioDPP/blob/main/trainers/prompt_templates.py)
 - 正式训练使用项目的同预算支持集和固定测试划分，无额外验证标注。训练用 FP32；测试复用项目现有的冻结图像特征，以匹配项目的评测预处理。默认运行的 28×28 源图在输入 BiomedCLIP 前缩放至 224×224。报告应把本目录的结果描述为同预算适配实验。
 
-作者代码及教师模板的许可见 [LICENSE-BioDPP](LICENSE-BioDPP)。
+作者代码及教师模板的许可见 [LICENSE-BioDPP](../src/baseline/LICENSE-BioDPP)。

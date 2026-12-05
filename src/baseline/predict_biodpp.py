@@ -8,8 +8,8 @@ import numpy as np
 from PIL import Image
 import torch
 
-from medical_data import load_encoder
-from predict import image_feature
+from ..medical_data import load_encoder
+from ..predict import image_feature
 
 
 def main():

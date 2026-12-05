@@ -3,8 +3,8 @@
 import argparse
 import subprocess
 
-from download_data import checksum_file, ranged_download
-from medical_data import BIOMED, BIOMED_REVISION, CACHE
+from .download_data import checksum_file, ranged_download
+from .medical_data import BIOMED, BIOMED_REVISION, CACHE
 
 
 WEIGHTS_SHA256 = '52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be'

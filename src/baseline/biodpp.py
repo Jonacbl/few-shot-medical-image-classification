@@ -12,9 +12,8 @@ import torch
 from torch.nn import functional as F
 from torchvision.transforms import Compose, InterpolationMode, RandomResizedCrop, ToTensor
 
-from experiment import measure, write_csv
-from medical_data import BIOMED_REVISION, ROOT, MedicalData, features, load_encoder
-
+from ..experiment import measure, write_csv
+from ..medical_data import BIOMED_REVISION, ROOT, MedicalData, features, load_encoder
 from .biodpp_model import BioDPP, teacher_embeddings
 
 
