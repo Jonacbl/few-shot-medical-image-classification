@@ -44,6 +44,9 @@ DermaMNIST-E 还使用相同的支持索引和测试样本做了原生 224×224 
 │   └── baseline/               # BioDPP 训练、推理及教师描述
 ├── results/                    # 主实验报告与结果
 ├── baseline/                   # BioDPP 运行说明与结果
+├── docs/                       # 文献调研资料
+│   ├── Baseline候选.md          # 候选基线与实验计划
+│   └── 医学图像分类文献调研.xlsx  # 文献调研表
 ├── data/                       # 下载后的数据集，本地生成
 ├── .cache/                     # 权重及特征缓存，本地生成
 ├── setup.ps1                   # 创建环境并安装依赖

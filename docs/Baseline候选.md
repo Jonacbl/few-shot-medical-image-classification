@@ -1,8 +1,23 @@
 # 少样本医学图像分类 Baseline 候选
 
-截至 2026 年 12 月 3 日。**先复现 BioDPP（AAAI 2026）**。它在 10 个生物医学图像数据集上报告了少样本分类结果，发布了训练脚本、配置、数据适配器和预生成的教师描述。分类时运行学习得到的提示策略，训练无需在线 LLM API。BioDPP 论文把可学习提示上下文建模为智能体。如果课程要求 Agent 在推理时实际调用外部工具，优先参考并改造 **TopoAgent** 的公开框架，同时保留 BioDPP 作为分类性能对照。 [BioDPP 论文](https://doi.org/10.1609/aaai.v40i10.37751) · [BioDPP 代码](https://github.com/Miaopingyi/BioDPP) · [TopoAgent 代码](https://github.com/gm3g11/TopoAgent)
+## 本项目选型清单
 
-## 第一轮复现
+课程要求在至少两套公开医学图像数据集上进行少样本评估，与至少五种已有方法比较，并检验能否达到或超过当前先进水平。项目已在 PathMNIST 和 DermaMNIST-E 上完成 BioDPP 的 4-shot 对照，新增候选沿用相同支持集索引和测试集。 [课程任务书](../task.txt) · [项目评估协议](../README.md)
+
+| 编号 | 方法 | 项目状态 | 适合作为什么对照 | 接入成本 |
+| --- | --- | --- | --- | --- |
+| 已有 | **BioDPP（AAAI 2026）** | 已复刻，两套数据各跑 4-shot、5 个支持集种子，源图为 28×28。 | 冻结 BiomedCLIP，用分类和语义奖励训练文字提示，用来对比提示学习与按需检索。 [论文](https://doi.org/10.1609/aaai.v40i10.37751) · [作者代码](https://github.com/Miaopingyi/BioDPP) · [本项目结果](../baseline/README.md) | 已接入 |
+| A | **Evi-Steer（MICCAI 2026）** | 待选，作者提供少样本训练代码。 | 用不确定性调节视觉与文本证据，适合对比我们的按需检索。 [论文](https://papers.miccai.org/miccai-2026/0358-Paper2764.html) · [代码](https://github.com/HealthX-Lab/Evi-Steer) | 较高，需要接入训练器并适配数据 |
+| B | **CLIP-SVD（TMLR 2026）** | 待选，作者提供 BiomedCLIP 少样本实现。 | 微调骨干权重的奇异值，作为近期参数高效适配的性能对照。 [论文](https://openreview.net/forum?id=XYy8pwqwMR) · [代码](https://github.com/HealthX-Lab/CLIP-SVD) | 较高，需要改动骨干内部并训练 |
+| C | **ProKeR（CVPR 2025）** | 待选，作者提供实现。 | 用核方法结合支持集校正零样本预测，适合检验成对近邻规则的作用。 [代码](https://github.com/ybendou/ProKeR) | 较低，可复用图像和文本特征 |
+| D | **BiomedCoOp（CVPR 2025）** | 待选，作者提供医学训练器。 | 用医学描述指导提示学习，与 BioDPP 比较不同提示学习策略。 [论文](https://arxiv.org/abs/2411.15232) · [训练器](https://github.com/HealthX-Lab/BiomedCoOp/tree/main/trainers/BiomedCoOp) | 中，可复用提示编码和支持集读取 |
+| E | **CoCoOp（CVPR 2022）** | 待选，有 BiomedCLIP 适配入口。 | 为每张图生成与输入相关的提示，与按需检索比较逐图适配。 [论文](https://openaccess.thecvf.com/content/CVPR2022/html/Zhou_Conditional_Prompt_Learning_for_Vision-Language_Models_CVPR_2022_paper.html) · [医学训练器](https://github.com/HealthX-Lab/BiomedCoOp/tree/main/trainers/CoCoOp) | 中，需要训练图像条件化提示模块 |
+
+BioDPP 的 4-shot 平均 Macro-F1 / Accuracy 在 PathMNIST 是 **49.99% / 56.11%**，在 DermaMNIST-E 是 **24.01% / 47.17%**。新增方法接入后也报告这两个指标，并沿用两个数据集各自的完整测试集。 [BioDPP 汇总 CSV](../baseline/results/full28-4shot/summary.csv)
+
+若优先补近期强对照，可选 **A**；若优先补实现较快的检索相关对照，可选 **C**；若优先完善提示学习对照，可选 **D**。
+
+## Kvasir 和 OCTMNIST 备选方案
 
 - **数据选 Kvasir 和 OCTMNIST。** 前者是 8 类消化内镜，后者是 4 类视网膜 OCT。两套数据均有 BioDPP、BiomedCoOp、CLIP-SVD 和 Evi-Steer 的数据适配器。4、8、16-shot 的训练量分别是 Kvasir 32、64、128 张和 OCTMNIST 16、32、64 张。首轮单种子可以先跑 8-shot。此前建议的 PathMNIST 与 DermaMNIST-E 可以作为后续主实验选项，接入这些仓库需适配数据划分。病理数据加载器 `CHMNIST` 对应另一套数据。 [BioDPP 数据说明](https://github.com/Miaopingyi/BioDPP/blob/main/docs/DATASETS.md) · [BiomedCoOp 数据和划分](https://github.com/IMPACT-L/BiomedCoOp/blob/main/assets/DATASETS.md) · [CLIP-SVD 数据](https://github.com/HealthX-Lab/CLIP-SVD/blob/main/assets/DATASETS.md) · [Evi-Steer 数据](https://github.com/HealthX-Lab/Evi-Steer/blob/main/assets/DATASETS.md)
 - **先准备图像和固定划分清单。** BioDPP 的数据说明注明仓库未附图像和原始划分。BiomedCoOp 仓库附有 Kvasir 与 OCTMNIST 的 JSON 划分，可作为各方法重新评测时的共同协议。使用这些清单前应核对下载版本、样本路径和划分；BioDPP 在找不到 JSON 时会自行生成划分。 [BioDPP 数据说明](https://github.com/Miaopingyi/BioDPP/blob/main/docs/DATASETS.md) · [Kvasir 划分](https://github.com/IMPACT-L/BiomedCoOp/blob/main/data/Kvasir/split_Kvasir.json) · [OCTMNIST 划分](https://github.com/IMPACT-L/BiomedCoOp/blob/main/data/OCTMNIST/split_OCTMNIST.json)
@@ -19,7 +34,6 @@ bash scripts/fewshot.sh /path/to/data OCTMNIST 8 1
 
 | 候选 | 与课题的匹配程度和复现入口 |
 | --- | --- |
-| **BioDPP，AAAI 2026** | 优先复现。少样本医学图像分类，强化学习训练提示策略；Agent 的动作是生成提示。 [论文](https://doi.org/10.1609/aaai.v40i10.37751) · [训练代码](https://github.com/Miaopingyi/BioDPP) |
 | **Chen 等，ICIC 2025** | 题目最接近。两个 Agent 分别生成疾病属性和图像描述，再对比微调 CLIP，论文摘要明确报告四种医学图像数据集上的少样本分类。查到 Springer 正式出版页，尚未找到公开实现。 [论文](https://doi.org/10.1007/978-981-95-0036-9_40) |
 | **TopoAgent，ECCV 2026** | 最接近可扩展的工具调用骨架。LangGraph 动态选择拓扑描述和参数，在 26 个分类数据集评估。原评估使用交叉验证和每数据集 500–7,500 样本的冻结基准，迁移到本题需替换少样本分类器和评测协议。 [论文](https://arxiv.org/abs/2606.29763) · [代码](https://github.com/gm3g11/TopoAgent) |
 | **DermAgent，MICCAI 2026** | 皮肤病图像多工具 Agent，有 HAM10000 和 SNU 诊断评测脚本。诊断主实验采用零样本，可作为皮肤方向的 Agent 架构对照。 [论文](https://papers.miccai.org/miccai-2026/0263-Paper0286.html) · [代码](https://github.com/YizeezLiu/DermAgent) |
@@ -30,15 +44,10 @@ bash scripts/fewshot.sh /path/to/data OCTMNIST 8 1
 | **Contrastive Agent Reasoning，MICCAI 2026** | 有代码的零样本 Agent 研究，关注视觉相近疾病的识别。适合作为单图推理对照。 [论文及代码](https://papers.miccai.org/miccai-2026/0145-Paper1616.html) |
 | **GMAT，2025** | 多 Agent 生成临床描述，用于全切片图像分类。主要实验报告零样本和微调结果，输入粒度为全切片。 [论文](https://arxiv.org/abs/2508.01293) |
 
-## 少样本医学分类对照
-
-第一轮正式对照可选 **BiomedCoOp、CLIP-SVD、Evi-Steer、Tip-Adapter、LP++ 和标准线性探针**，再加 BioDPP 作为提示策略对照。BiomedCoOp 仓库已提供多种对照训练脚本，因此可以复用其数据设置。 [BiomedCoOp 训练入口](https://github.com/IMPACT-L/BiomedCoOp/blob/main/assets/RUN.md)
+## 其他少样本医学分类对照
 
 | 候选 | 适配方法及入口 |
 | --- | --- |
-| **BiomedCoOp，CVPR 2025** | 医学文本提示学习。公开了多种基线和数据清单，适合统一实验。 [代码](https://github.com/IMPACT-L/BiomedCoOp) |
-| **CLIP-SVD，TMLR 2026** | 对视觉语言编码器作奇异值微调。 [论文](https://openreview.net/forum?id=XYy8pwqwMR) · [代码](https://github.com/HealthX-Lab/CLIP-SVD) |
-| **Evi-Steer，MICCAI 2026** | 用不确定性估计调节视觉和文本特征的融合。提供 4、8、16-shot 脚本，适合做证据融合强对照。 [论文](https://papers.miccai.org/miccai-2026/0358-Paper2764.html) · [代码](https://github.com/HealthX-Lab/Evi-Steer) |
 | **TriCLIP，IJCAI 2026** | 医学提示、视觉证据和跨模态融合三阶段校准。1–16-shot 有公开结果，本次未核实公开训练代码。 [论文](https://ijcai.org/proceedings/2026/183) |
 | **Biomed-DPT，2026** | 同时学习视觉和语言提示。 [论文](https://pubmed.ncbi.nlm.nih.gov/42024940/) · [代码](https://github.com/pengwei222/Biomed-DPT) |
 | **BiomedAP，CVPR Workshop 2026** | 视觉与文本双锚点，门控融合。 [论文](https://openaccess.thecvf.com/content/CVPR2026W/Med-Reasoner/html/Tong_BiomedAP_A_Vision-Informed_Dual-Anchor_Framework_with_Gated_Cross-Modal_Fusion_for_CVPRW_2026_paper.html) · [代码](https://github.com/tongdiedie/BiomedAP) |
